@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-11-29T07:31:20.082387+00:00",
-  "mjerenje_labela": "Nedjelja, 29.11.2026. Visina snijega u    7h (cm)",
+  "updated_at": "2026-11-29T07:46:00.537024+00:00",
+  "mjerenje_labela": "Nedjelja, 29.11.2026. 7h",
   "stations": [
     {
-      "naziv": "Andrijevica",
+      "naziv": "Andrijevica Andrijevica Andrijevica Andrijevica Andrijevica",
       "vrijednost": 1.0
     },
     {
-      "naziv": "Berane",
+      "naziv": "Berane Berane Berane Berane Berane",
       "vrijednost": 2.0
     },
     {
-      "naziv": "Kolašin",
+      "naziv": "Kolašin Kolašin Kolašin Kolašin Kolašin",
       "vrijednost": 2.0
     },
     {
-      "naziv": "Pljevlja",
+      "naziv": "Pljevlja Pljevlja Pljevlja Pljevlja",
       "vrijednost": 12.0
     },
     {
-      "naziv": "Rožaje",
+      "naziv": "Rožaje Rožaje Rožaje Rožaje Rožaje",
       "vrijednost": 3.0
     },
     {
-      "naziv": "Šavnik",
+      "naziv": "Šavnik Šavnik Šavnik Šavnik Šavnik",
       "vrijednost": 3.0
     },
     {
-      "naziv": "Žabljak",
+      "naziv": "Žabljak Žabljak Žabljak Žabljak",
       "vrijednost": 17.0
     }
   ]
