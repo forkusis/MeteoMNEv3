@@ -148270,3 +148270,27 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02DANL20,klimatološka,Danilovgrad,29.11.2026 06:00,9.60,,0.00,,,,,
 02MOKR30,klimatološka,Mokro,29.11.2026 06:00,-2.60,74.3,,,,,,
 02MAMO30,klimatološka,Manastir Morača,29.11.2026 06:00,5.07,53.1,,,,,,
+02PDGR10,glavna,Podgorica,29.11.2026 06:20,7.50,42.0,0.00,11.30,2,,0.6,1011.2
+02BPLJ20,klimatološka,Bijelo Polje,29.11.2026 06:00,-1.28,100.0,,,,,0.05,955.36
+02KOVR30,klimatološka,Kovren,29.11.2026 06:00,-4.94,100.0,0.00,,,,,
+02PLZN20,klimatološka,Pluzine,29.11.2026 06:00,0.21,98.0,0.00,9.10,32,17.60,0.57,936.65
+02UBLI20,klimatološka,Ubli,29.11.2026 06:00,3.19,,,,,,,
+02CTNJ10,glavna,Cetinje,29.11.2026 06:10,1.20,96.0,0.00,0.50,26,,0.6,942.1
+02GRAD30,klimatološka,Gradac,29.11.2026 06:00,-1.87,100.0,,,,,,
+02NIKS10,glavna,Nikšić,29.11.2026 06:20,3.00,53.0,0.00,7.10,32,,0.0,941.9
+02ULCN10,glavna,Ulcinj,29.11.2026 06:20,7.10,60.0,0.00,9.70,6,,0.3,1015.7
+02BERA20,glavna,Berane,29.11.2026 06:00,-2.09,84.7,0.00,1.10,28,3.00,,943.88
+02DDOB30,klimatološka,Donja Dobrilovina,29.11.2026 06:00,-2.06,96.1,,,,,,
+02KOLS10,glavna,Kolašin,29.11.2026 06:20,-3.10,83.0,0.00,4.00,4,,0.9,912.6
+02VELM20,klimatološka,Velimlje,29.11.2026 06:00,2.80,61.0,0.00,5.30,4,10.20,0.0,
+02KOSA30,klimatološka,Kosanica,29.11.2026 06:00,-5.84,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,29.11.2026 05:46,10.10,52.0,,6.80,,10.90,,1019.3
+02IVKO30,klimatološka,Ivanova korita,29.11.2026 06:00,-1.51,83.9,0.00,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,29.11.2026 06:00,-5.84,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,29.11.2026 06:00,1.31,74.5,,,,,,
+02BOAN30,klimatološka,Boan,29.11.2026 06:00,-2.40,87.2,,,,,,
+02HNOV10,glavna,Herceg Novi,29.11.2026 06:10,11.30,56.0,0.00,1.60,6,,0.0,1010.7
+02ZBLJ10,glavna,Žabljak,29.11.2026 06:20,-6.70,93.0,0.00,2.00,30,,0.1,857.2
+02BUDV20,klimatološka,Budva,29.11.2026 06:00,9.63,59.8,,,,,0.0,1014.12
+02PLJV10,glavna,Pljevlja,29.11.2026 06:20,-2.10,85.0,0.00,0.20,24,,0.6,933.7
+02BAR010,glavna,Bar,29.11.2026 06:20,9.40,42.0,0.00,4.50,6,,0.3,1015.1
