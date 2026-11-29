@@ -148988,3 +148988,31 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,29.11.2026 16:50,9.30,67.0,0.00,1.10,22,,0.8,1014.1
 02BAR010,glavna,Bar,29.11.2026 17:00,10.10,42.0,0.00,5.10,4,,0.6,1018.2
 02PDGR10,glavna,Podgorica,29.11.2026 17:00,7.80,44.0,0.00,9.40,2,,0.5,1014.1
+02PLJV10,glavna,Pljevlja,29.11.2026 17:20,-3.10,83.0,0.00,1.60,2,,0.8,935.4
+02UBLI20,klimatološka,Ubli,29.11.2026 17:00,3.96,,,,,,,
+02NIKS10,glavna,Nikšić,29.11.2026 17:20,3.40,58.0,0.00,7.00,32,,0.3,944.8
+02BUDV20,klimatološka,Budva,29.11.2026 17:00,10.22,55.6,,,,,1.19,1017.32
+02SCPO30,klimatološka,Šćepan Polje,29.11.2026 17:00,-0.78,99.6,,,,,,
+02BOAN30,klimatološka,Boan,29.11.2026 17:00,-1.61,87.8,,,,,,
+02HNOV10,glavna,Herceg Novi,29.11.2026 17:10,8.60,64.0,0.00,0.60,26,,0.2,1014.3
+02ULCN10,glavna,Ulcinj,29.11.2026 17:20,6.60,56.0,0.00,11.10,6,,0.3,1019.2
+02KOLS10,glavna,Kolašin,29.11.2026 17:20,-2.90,81.0,0.00,4.40,2,,0.4,914.9
+02STIT30,klimatološka,Štitarica,29.11.2026 17:00,-3.13,90.1,,,,,,
+02IVKO30,klimatološka,Ivanova korita,29.11.2026 17:00,-0.87,79.1,0.00,,,,,
+02VELM20,klimatološka,Velimlje,29.11.2026 17:00,3.50,64.4,0.00,1.30,12,2.30,0.0,
+02PLZN20,klimatološka,Pluzine,29.11.2026 17:00,0.24,100.0,0.00,8.60,2,13.90,0.0,938.03
+02BERA20,glavna,Berane,29.11.2026 17:00,-1.32,73.5,0.00,1.00,2,3.00,,945.77
+02CRKV30,klimatološka,Crkvice,29.11.2026 17:00,1.54,84.1,,,,,,
+02KUKO30,klimatološka,Kučka korita,29.11.2026 17:00,-0.50,74.4,0.00,,,,,
+02KOVR30,klimatološka,Kovren,29.11.2026 17:00,-4.29,100.0,0.00,,,,,
+02KOSA30,klimatološka,Kosanica,29.11.2026 17:00,-5.11,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,29.11.2026 17:00,-5.06,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,29.11.2026 17:00,-0.68,82.1,,,,,0.0,957.21
+02POSC30,klimatološka,Pošćenje,29.11.2026 17:00,-1.68,86.2,,,,,,
+02CTNJ10,glavna,Cetinje,29.11.2026 17:10,1.20,90.0,0.00,0.50,12,,0.6,944.9
+02DDOB30,klimatološka,Donja Dobrilovina,29.11.2026 17:00,-2.20,100.0,,,,,,
+02BAR010,glavna,Bar,29.11.2026 17:20,9.90,43.0,0.00,2.70,2,,0.4,1018.3
+02ZBLJ10,glavna,Žabljak,29.11.2026 17:20,-6.10,92.0,0.00,0.80,16,,1.8,858.8
+02LKOT20,klimatološka,Luka Kotor,29.11.2026 16:46,10.80,49.0,,4.20,,6.10,,1022.1
+02GRAD30,klimatološka,Gradac,29.11.2026 17:00,-2.41,100.0,,,,,,
+02PDGR10,glavna,Podgorica,29.11.2026 17:20,7.70,44.0,0.00,8.80,2,,0.3,1014.2
