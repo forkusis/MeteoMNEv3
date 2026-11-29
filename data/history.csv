@@ -149315,3 +149315,31 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02BAR010,glavna,Bar,29.11.2026 22:00,9.70,43.0,0.00,6.00,4,,0.3,1019.8
 02VIRP20,klimatološka,Virpazar,29.11.2026 22:00,3.60,86.0,0.00,,,,,
 02STAB30,klimatološka,Stabna,29.11.2026 22:00,-0.23,80.8,,,,,,
+02PLJV10,glavna,Pljevlja,29.11.2026 22:20,-4.40,83.0,0.00,0.70,30,,0.0,936.9
+02KOLS10,glavna,Kolašin,29.11.2026 22:20,-3.90,83.0,0.00,5.80,2,,0.6,916.0
+02PLZN20,klimatološka,Pluzine,29.11.2026 22:00,-1.65,100.0,0.00,6.50,2,11.90,0.0,939.72
+02GOBU30,klimatološka,Gornja Bukovica,29.11.2026 22:00,-6.27,100.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,29.11.2026 22:00,-2.02,96.6,,,,,,
+02STIT30,klimatološka,Štitarica,29.11.2026 22:00,-4.38,96.2,,,,,,
+02BAR010,glavna,Bar,29.11.2026 22:20,9.90,44.0,0.00,6.80,4,,0.2,1020.0
+02LKOT20,klimatološka,Luka Kotor,29.11.2026 21:46,8.20,60.0,,0.80,,2.10,,1023.5
+02CTNJ10,glavna,Cetinje,29.11.2026 22:10,-1.40,99.0,0.00,0.30,6,,0.0,946.1
+02IVKO30,klimatološka,Ivanova korita,29.11.2026 22:00,-2.15,88.3,0.00,,,,,
+02KUKO30,klimatološka,Kučka korita,29.11.2026 22:00,1.74,70.9,0.00,,,,,
+02NIKS10,glavna,Nikšić,29.11.2026 22:20,2.40,63.0,0.00,5.70,32,,0.6,945.6
+02BUDV20,klimatološka,Budva,29.11.2026 22:00,7.67,71.8,,,,,1.19,1019.55
+02VELM20,klimatološka,Velimlje,29.11.2026 22:00,-1.10,85.1,0.00,0.90,12,1.20,0.0,
+02DDOB30,klimatološka,Donja Dobrilovina,29.11.2026 22:00,-2.45,96.3,,,,,,
+02PDGR10,glavna,Podgorica,29.11.2026 22:20,7.30,45.0,0.00,5.70,2,16.80,1.1,1015.9
+02KOSA30,klimatološka,Kosanica,29.11.2026 22:00,-7.57,100.0,,,,,,
+02KOVR30,klimatološka,Kovren,29.11.2026 22:00,-6.74,100.0,0.00,,,,,
+02ZBLJ10,glavna,Žabljak,29.11.2026 22:20,-7.50,95.0,0.00,0.60,4,,0.0,859.5
+02GRAD30,klimatološka,Gradac,29.11.2026 22:00,-3.88,100.0,,,,,,
+02BERA20,glavna,Berane,29.11.2026 22:00,-2.10,77.8,0.00,2.20,28,5.60,,946.81
+02BOAN30,klimatološka,Boan,29.11.2026 22:00,-3.39,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,29.11.2026 22:00,-2.07,88.4,,,,,0.0,958.5
+02ULCN10,glavna,Ulcinj,29.11.2026 22:20,5.70,58.0,0.00,8.30,6,,0.1,1021.3
+02POSC30,klimatološka,Pošćenje,29.11.2026 22:00,-2.57,86.5,,,,,,
+02HNOV10,glavna,Herceg Novi,29.11.2026 22:10,6.20,79.0,0.00,1.10,22,,0.5,1016.1
+02UBLI20,klimatološka,Ubli,29.11.2026 22:00,1.48,,,,,,,
+02CRKV30,klimatološka,Crkvice,29.11.2026 22:00,-2.35,100.0,,,,,,
