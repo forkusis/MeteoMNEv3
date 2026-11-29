@@ -1,10 +1,34 @@
 {
-  "updated_at": "2026-11-29T06:01:23.986043+00:00",
-  "mjerenje_labela": "Subota, 28.11.2026. 7h",
+  "updated_at": "2026-11-29T06:16:01.948175+00:00",
+  "mjerenje_labela": "Nedjelja, 29.11.2026. Visina snijega u    7h (cm)",
   "stations": [
     {
-      "naziv": "Žabljak Žabljak Žabljak Žabljak Žabljak",
+      "naziv": "Andrijevica",
       "vrijednost": 1.0
+    },
+    {
+      "naziv": "Berane",
+      "vrijednost": 2.0
+    },
+    {
+      "naziv": "Kolašin",
+      "vrijednost": 2.0
+    },
+    {
+      "naziv": "Pljevlja",
+      "vrijednost": 12.0
+    },
+    {
+      "naziv": "Rožaje",
+      "vrijednost": 3.0
+    },
+    {
+      "naziv": "Šavnik",
+      "vrijednost": 3.0
+    },
+    {
+      "naziv": "Žabljak",
+      "vrijednost": 17.0
     }
   ]
 }
