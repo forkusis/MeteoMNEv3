@@ -148527,3 +148527,31 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02MATE30,klimatološka,Matesevo,29.11.2026 10:00,-2.24,70.2,0.00,,,,,
 02PLJV10,glavna,Pljevlja,29.11.2026 10:00,-2.40,83.0,0.00,1.40,26,,53.8,935.7
 02KOLS10,glavna,Kolašin,29.11.2026 10:00,-3.10,80.0,0.00,5.30,4,,154.9,914.5
+02UBLI20,klimatološka,Ubli,29.11.2026 10:00,3.19,,,,,,,
+02POSC30,klimatološka,Pošćenje,29.11.2026 10:00,-2.72,85.8,,,,,,
+02PDGR10,glavna,Podgorica,29.11.2026 10:20,7.80,41.0,0.00,11.10,2,,335.0,1013.7
+02HNOV10,glavna,Herceg Novi,29.11.2026 10:10,13.50,43.0,0.00,3.00,2,,267.5,1012.4
+02BAR010,glavna,Bar,29.11.2026 10:20,10.10,39.0,0.00,11.20,6,,236.1,1016.9
+02KOLS10,glavna,Kolašin,29.11.2026 10:20,-2.90,80.0,0.00,4.30,2,,120.1,914.7
+02CTNJ10,glavna,Cetinje,29.11.2026 10:10,4.70,64.0,0.00,2.40,26,4.00,157.0,943.9
+02STIT30,klimatološka,Štitarica,29.11.2026 10:00,-3.78,96.5,,,,,,
+02CRKV30,klimatološka,Crkvice,29.11.2026 10:00,1.79,73.8,,,,,,
+02NIKS10,glavna,Nikšić,29.11.2026 10:20,2.80,55.0,0.00,10.60,2,,238.5,944.7
+02ULCN10,glavna,Ulcinj,29.11.2026 10:20,7.90,58.0,0.00,12.60,6,,206.7,1018.0
+02BUDV20,klimatološka,Budva,29.11.2026 10:00,12.58,44.2,,,,,203.34,1016.04
+02PLZN20,klimatološka,Pluzine,29.11.2026 10:00,-0.61,100.0,0.00,12.50,32,20.10,88.51,937.63
+02LKOT20,klimatološka,Luka Kotor,29.11.2026 09:46,10.30,44.0,,6.20,,12.30,,1021.5
+02ZBLJ10,glavna,Žabljak,29.11.2026 10:20,-5.90,88.0,0.00,1.00,2,,31.3,859.0
+02GRAD30,klimatološka,Gradac,29.11.2026 10:00,-2.05,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,29.11.2026 10:00,-0.84,87.8,,,,,20.71,957.25
+02VELM20,klimatološka,Velimlje,29.11.2026 10:00,3.80,59.3,0.00,7.30,4,14.90,158.4,
+02GOBU30,klimatološka,Gornja Bukovica,29.11.2026 10:00,-6.06,100.0,,,,,,
+02BERA20,glavna,Berane,29.11.2026 10:00,-1.26,72.6,0.00,1.50,30,3.80,,945.72
+02DDOB30,klimatološka,Donja Dobrilovina,29.11.2026 10:00,-2.29,92.1,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,29.11.2026 10:00,0.00,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,29.11.2026 10:00,-0.77,72.0,0.00,,,,,
+02IVKO30,klimatološka,Ivanova korita,29.11.2026 10:00,-0.10,76.8,0.00,,,,,
+02PLJV10,glavna,Pljevlja,29.11.2026 10:20,-2.20,80.0,0.00,1.20,30,,52.2,935.7
+02KOSA30,klimatološka,Kosanica,29.11.2026 10:00,-6.24,100.0,,,,,,
+02BOAN30,klimatološka,Boan,29.11.2026 10:00,-2.68,89.0,,,,,,
+02KOVR30,klimatološka,Kovren,29.11.2026 10:00,-4.23,100.0,0.00,,,,,
