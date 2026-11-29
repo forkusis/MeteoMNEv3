@@ -147945,3 +147945,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02MOKR30,klimatološka,Mokro,29.11.2026 01:00,-1.99,78.0,,,,,,
 02HNOV10,glavna,Herceg Novi,29.11.2026 00:50,12.10,39.0,0.00,5.20,6,,0.8,1009.6
 02VIRP20,klimatološka,Virpazar,29.11.2026 01:00,9.40,44.0,0.00,,,,,
+02IVKO30,klimatološka,Ivanova korita,29.11.2026 01:00,-1.20,89.9,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,29.11.2026 01:00,-1.98,92.6,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,29.11.2026 01:00,-4.95,100.0,,,,,,
+02BAR010,glavna,Bar,29.11.2026 01:20,9.40,45.0,0.00,4.00,6,,0.4,1014.1
+02PDGR10,glavna,Podgorica,29.11.2026 01:20,8.20,44.0,0.00,7.70,2,,0.4,1010.1
+02CRKV30,klimatološka,Crkvice,29.11.2026 01:00,1.14,80.9,,,,,,
+02BERA20,glavna,Berane,29.11.2026 01:00,-1.26,96.6,0.00,1.20,28,2.90,,941.86
+02DDOB30,klimatološka,Donja Dobrilovina,29.11.2026 01:00,-1.76,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,29.11.2026 01:00,-4.76,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,29.11.2026 01:00,3.98,,,,,,,
+02LKOT20,klimatološka,Luka Kotor,29.11.2026 00:46,9.80,54.0,,,,,,1017.8
+02STIT30,klimatološka,Štitarica,29.11.2026 01:00,-2.47,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,29.11.2026 01:00,-0.41,100.0,,,,,0.0,953.33
+02BOAN30,klimatološka,Boan,29.11.2026 01:00,-1.79,90.8,,,,,,
+02ULCN10,glavna,Ulcinj,29.11.2026 01:20,8.50,62.0,0.00,10.30,4,,0.1,1014.4
+02PLZN20,klimatološka,Pluzine,29.11.2026 01:00,0.27,100.0,0.00,10.90,2,19.00,0.21,934.78
+02VELM20,klimatološka,Velimlje,29.11.2026 01:00,3.50,60.2,0.00,1.50,6,4.50,0.0,
+02BUDV20,klimatološka,Budva,29.11.2026 01:00,10.86,48.6,,,,,0.0,1013.19
+02GRAD30,klimatološka,Gradac,29.11.2026 01:00,-1.21,100.0,,,,,,
+02PLJV10,glavna,Pljevlja,29.11.2026 01:20,-1.50,87.0,0.00,1.40,24,,0.8,931.8
+02KOVR30,klimatološka,Kovren,29.11.2026 01:00,-3.97,100.0,0.00,,,,,
+02CTNJ10,glavna,Cetinje,29.11.2026 01:10,2.90,91.0,0.00,0.20,8,,0.0,940.9
+02SCPO30,klimatološka,Šćepan Polje,29.11.2026 01:00,0.04,100.0,,,,,,
+02NIKS10,glavna,Nikšić,29.11.2026 01:20,3.10,54.0,0.00,8.80,32,,0.5,940.8
+02KOLS10,glavna,Kolašin,29.11.2026 01:20,-2.00,86.0,0.00,6.80,2,,0.5,911.1
+02HNOV10,glavna,Herceg Novi,29.11.2026 01:10,11.70,43.0,0.00,5.10,4,,0.6,1009.7
+02ZBLJ10,glavna,Žabljak,29.11.2026 01:20,-5.80,92.0,0.00,1.70,30,,0.1,855.6
