@@ -148202,3 +148202,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,29.11.2026 04:50,11.70,40.0,0.00,2.60,4,,1.2,1010.5
 02NIKS10,glavna,Nikšić,29.11.2026 05:00,3.40,52.0,0.00,8.60,32,,0.0,941.4
 02VIRP20,klimatološka,Virpazar,29.11.2026 05:00,8.90,47.0,0.00,,,,,
+02BOAN30,klimatološka,Boan,29.11.2026 05:00,-2.41,90.3,,,,,,
+02LKOT20,klimatološka,Luka Kotor,29.11.2026 04:46,10.30,47.0,,6.00,,11.30,,1018.5
+02BUDV20,klimatološka,Budva,29.11.2026 05:00,9.70,61.0,,,,,0.0,1013.77
+02POSC30,klimatološka,Pošćenje,29.11.2026 05:00,-2.67,86.9,,,,,,
+02BERA20,glavna,Berane,29.11.2026 05:00,-1.85,86.9,0.00,1.00,30,3.50,,943.59
+02GRAD30,klimatološka,Gradac,29.11.2026 05:00,-1.78,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,29.11.2026 05:00,3.77,,,,,,,
+02CTNJ10,glavna,Cetinje,29.11.2026 05:10,1.20,96.0,0.00,0.30,12,,0.3,941.7
+02DDOB30,klimatološka,Donja Dobrilovina,29.11.2026 05:00,-2.09,97.2,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,29.11.2026 05:00,-5.64,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,29.11.2026 05:20,7.40,60.0,0.00,13.70,6,,0.2,1015.1
+02BPLJ20,klimatološka,Bijelo Polje,29.11.2026 05:00,-1.23,100.0,,,,,0.06,955.15
+02KOVR30,klimatološka,Kovren,29.11.2026 05:00,-4.61,100.0,0.00,,,,,
+02NIKS10,glavna,Nikšić,29.11.2026 05:20,3.20,52.0,0.00,7.10,32,,0.2,941.3
+02ZBLJ10,glavna,Žabljak,29.11.2026 05:20,-6.60,92.0,0.00,2.40,2,,0.4,856.9
+02PLJV10,glavna,Pljevlja,29.11.2026 05:20,-2.10,89.0,0.00,0.40,24,,0.2,933.2
+02VELM20,klimatološka,Velimlje,29.11.2026 05:00,3.20,61.4,0.00,3.40,4,9.80,0.0,
+02SCPO30,klimatološka,Šćepan Polje,29.11.2026 05:00,-0.07,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,29.11.2026 05:00,-1.63,84.4,0.00,,,,,
+02KOLS10,glavna,Kolašin,29.11.2026 05:20,-3.00,85.0,0.00,3.50,32,,0.2,912.4
+02STIT30,klimatološka,Štitarica,29.11.2026 05:00,-3.62,100.0,,,,,,
+02BAR010,glavna,Bar,29.11.2026 05:20,9.60,42.0,0.00,4.60,8,,0.4,1014.7
+02CRKV30,klimatološka,Crkvice,29.11.2026 05:00,1.45,77.5,,,,,,
+02HNOV10,glavna,Herceg Novi,29.11.2026 05:10,11.50,40.0,0.00,3.80,2,,0.6,1010.4
+02KOSA30,klimatološka,Kosanica,29.11.2026 05:00,-5.68,100.0,,,,,,
+02PLZN20,klimatološka,Pluzine,29.11.2026 05:00,0.17,100.0,0.00,7.80,2,14.50,0.6,935.95
+02PDGR10,glavna,Podgorica,29.11.2026 05:20,7.80,43.0,0.00,11.30,2,,0.7,1010.7
