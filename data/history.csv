@@ -150402,3 +150402,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,30.11.2026 14:50,13.10,65.0,0.00,1.10,18,,53.0,1016.8
 02STAB30,klimatološka,Stabna,30.11.2026 15:00,-1.58,76.1,,,,,,
 02DANL20,klimatološka,Danilovgrad,30.11.2026 15:00,10.30,,0.00,,,,,
+02PLJV10,glavna,Pljevlja,30.11.2026 15:20,-4.50,80.0,0.00,5.70,2,,26.1,937.7
+02STIT30,klimatološka,Štitarica,30.11.2026 15:00,-4.90,93.1,,,,,,
+02ULCN10,glavna,Ulcinj,30.11.2026 15:20,7.60,50.0,0.00,9.50,6,,136.0,1022.9
+02BPLJ20,klimatološka,Bijelo Polje,30.11.2026 15:00,-1.55,77.4,,,,,7.23,959.25
+02KOLS10,glavna,Kolašin,30.11.2026 15:20,-4.20,79.0,0.00,5.30,4,,36.3,916.9
+02KUKO30,klimatološka,Kučka korita,30.11.2026 15:00,2.65,59.2,0.00,,,,,
+02BERA20,glavna,Berane,30.11.2026 15:00,-1.99,71.9,0.00,0.80,32,3.20,,947.67
+02CTNJ10,glavna,Cetinje,30.11.2026 15:10,5.90,60.0,0.00,0.60,14,,88.6,947.0
+02SCPO30,klimatološka,Šćepan Polje,30.11.2026 15:00,-2.61,91.5,,,,,,
+02PLZN20,klimatološka,Pluzine,30.11.2026 15:00,-2.50,98.6,0.00,9.20,32,14.20,52.4,940.79
+02POSC30,klimatološka,Pošćenje,30.11.2026 15:00,-2.31,78.1,,,,,,
+02PDGR10,glavna,Podgorica,30.11.2026 15:20,9.10,38.0,0.00,4.00,2,,97.0,1017.3
+02ZBLJ10,glavna,Žabljak,30.11.2026 15:20,-7.60,90.0,0.00,1.40,8,,114.4,860.3
+02GOBU30,klimatološka,Gornja Bukovica,30.11.2026 15:00,-6.88,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,30.11.2026 15:10,12.40,68.0,0.00,1.20,22,,26.2,1017.0
+02VELM20,klimatološka,Velimlje,30.11.2026 15:00,7.30,48.5,0.00,4.50,12,7.10,162.6,
+02IVKO30,klimatološka,Ivanova korita,30.11.2026 15:00,0.69,83.1,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,30.11.2026 15:00,3.68,76.4,,,,,,
+02KOSA30,klimatološka,Kosanica,30.11.2026 15:00,-7.01,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,30.11.2026 15:00,4.66,,,,,,,
+02GRAD30,klimatološka,Gradac,30.11.2026 15:00,-3.42,94.2,,,,,,
+02NIKS10,glavna,Nikšić,30.11.2026 15:20,4.60,48.0,0.00,7.40,30,,103.2,946.5
+02DDOB30,klimatološka,Donja Dobrilovina,30.11.2026 15:00,-3.09,87.9,,,,,,
+02BAR010,glavna,Bar,30.11.2026 15:20,12.10,39.0,0.00,4.90,2,,105.6,1021.4
+02BIST20,klimatološka,Bistrica,30.11.2026 15:00,-2.80,77.0,0.00,2.10,28,2.80,36.7,
+02LKOT20,klimatološka,Luka Kotor,30.11.2026 14:46,13.50,60.0,,3.80,,6.60,,1024.3
+02BOAN30,klimatološka,Boan,30.11.2026 15:00,-2.32,83.7,,,,,,
