@@ -149493,3 +149493,14 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ULCN10,glavna,Ulcinj,30.11.2026 00:50,4.80,60.0,0.00,9.00,6,,0.0,1021.8
 02PLJV10,glavna,Pljevlja,30.11.2026 00:50,-5.00,85.0,0.00,0.20,28,,0.1,936.8
 02HNOV10,glavna,Herceg Novi,30.11.2026 00:40,6.10,77.0,0.00,1.30,22,,0.6,1016.7
+02HNOV10,glavna,Herceg Novi,30.11.2026 00:50,6.20,78.0,0.00,0.40,24,,0.8,1016.7
+02MATE30,klimatološka,Matesevo,30.11.2026 01:00,-4.54,84.7,0.00,,,,,
+02CTNJ10,glavna,Cetinje,30.11.2026 00:50,-2.10,99.0,0.00,0.40,10,,0.5,947.0
+02LKOT20,klimatološka,Luka Kotor,30.11.2026 00:31,10.70,46.0,,4.80,,9.70,,1024.3
+02STAB30,klimatološka,Stabna,30.11.2026 01:00,-1.51,88.5,,,,,,
+02MOKR30,klimatološka,Mokro,30.11.2026 01:00,-6.19,87.1,,,,,,
+02VELK30,klimatološka,Velika,30.11.2026 01:00,-5.25,100.0,,,,,,
+02VIRP20,klimatološka,Virpazar,30.11.2026 01:00,2.40,92.0,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,30.11.2026 01:00,1.15,73.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,30.11.2026 01:00,1.00,,0.00,,,,,
+02NJGV30,klimatološka,Njegovuđa,30.11.2026 01:00,-7.62,100.0,,,,,,
