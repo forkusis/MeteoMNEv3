@@ -150647,3 +150647,33 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,30.11.2026 18:16,10.40,49.0,,4.00,,10.10,,1026.1
 02KOLS10,glavna,Kolašin,30.11.2026 18:50,-4.50,83.0,0.00,3.60,32,,0.1,918.3
 02NIKS10,glavna,Nikšić,30.11.2026 18:50,0.30,60.0,0.00,4.10,32,,0.0,948.5
+02LKOT20,klimatološka,Luka Kotor,30.11.2026 18:31,10.10,47.0,,6.20,,10.20,,1026.3
+02STAB30,klimatološka,Stabna,30.11.2026 19:00,-3.12,81.1,,,,,,
+02HNOV10,glavna,Herceg Novi,30.11.2026 18:50,7.40,75.0,0.00,0.50,26,,0.3,1018.6
+02PLJV10,glavna,Pljevlja,30.11.2026 19:00,-4.70,81.0,0.00,3.70,2,,0.0,938.5
+02KOVR30,klimatološka,Kovren,30.11.2026 19:00,-6.72,100.0,0.00,,,,,
+02PDGR10,glavna,Podgorica,30.11.2026 19:00,5.30,46.0,0.00,3.10,32,,0.5,1019.8
+02DANL20,klimatološka,Danilovgrad,30.11.2026 19:00,4.60,,0.00,,,,,
+02MATE30,klimatološka,Matesevo,30.11.2026 19:00,-4.60,82.0,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,30.11.2026 19:00,-2.86,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,30.11.2026 19:00,-1.05,71.0,0.00,,,,,
+02BOAN30,klimatološka,Boan,30.11.2026 19:00,-5.83,100.0,,,,,,
+02MOKR30,klimatološka,Mokro,30.11.2026 19:00,-5.52,81.6,,,,,,
+02KOSA30,klimatološka,Kosanica,30.11.2026 19:00,-7.75,100.0,,,,,,
+02BERA20,glavna,Berane,30.11.2026 19:00,-2.45,77.1,0.00,2.10,32,4.60,,948.69
+02GOBU30,klimatološka,Gornja Bukovica,30.11.2026 19:00,-7.81,100.0,,,,,,
+02VELK30,klimatološka,Velika,30.11.2026 19:00,-5.02,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,30.11.2026 18:50,-1.40,92.0,0.00,0.40,4,,0.3,949.0
+02NIKS10,glavna,Nikšić,30.11.2026 19:00,0.30,60.0,0.00,3.90,32,,0.2,948.6
+02NJGV30,klimatološka,Njegovuđa,30.11.2026 19:00,-8.15,100.0,,,,,,
+02BAR010,glavna,Bar,30.11.2026 19:00,8.40,48.0,0.00,6.60,4,,0.4,1023.3
+02PLZN20,klimatološka,Pluzine,30.11.2026 19:00,-3.15,100.0,0.00,7.50,32,13.00,0.25,941.99
+02ULCN10,glavna,Ulcinj,30.11.2026 19:00,4.80,56.0,0.00,7.10,6,,0.1,1024.9
+02IVKO30,klimatološka,Ivanova korita,30.11.2026 19:00,-1.16,88.1,0.00,,,,,
+02VELM20,klimatološka,Velimlje,30.11.2026 19:00,-0.80,74.1,0.00,0.80,14,1.10,0.8,
+02VIRP20,klimatološka,Virpazar,30.11.2026 19:00,6.40,50.0,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,30.11.2026 19:00,-0.71,85.0,,,,,,
+02GRAD30,klimatološka,Gradac,30.11.2026 19:00,-4.54,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,30.11.2026 19:00,-2.16,77.8,,,,,0.0,960.37
+02ZBLJ10,glavna,Žabljak,30.11.2026 19:00,-8.90,93.0,0.00,1.50,4,,0.7,861.1
+02KOLS10,glavna,Kolašin,30.11.2026 19:00,-4.60,83.0,0.00,6.10,2,,0.4,918.2
