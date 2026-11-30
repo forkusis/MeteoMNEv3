@@ -150076,3 +150076,32 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02VELK30,klimatološka,Velika,30.11.2026 10:00,-3.84,99.1,,,,,,
 02VIRP20,klimatološka,Virpazar,30.11.2026 10:00,8.20,55.0,0.00,,,,,
 02STAB30,klimatološka,Stabna,30.11.2026 10:00,-0.10,71.8,,,,,,
+02PLZN20,klimatološka,Pluzine,30.11.2026 10:00,-2.60,97.9,0.00,7.10,2,11.80,90.79,940.74
+02PLJV10,glavna,Pljevlja,30.11.2026 10:20,-4.10,74.0,0.00,2.40,4,,160.3,937.8
+02CTNJ10,glavna,Cetinje,30.11.2026 10:10,3.70,74.0,0.00,0.80,12,,188.0,947.6
+02PDGR10,glavna,Podgorica,30.11.2026 10:20,8.60,40.0,0.00,4.00,2,,383.6,1018.2
+02KOSA30,klimatološka,Kosanica,30.11.2026 10:00,-7.14,100.0,,,,,,
+02STIT30,klimatološka,Štitarica,30.11.2026 10:00,-5.95,98.2,,,,,,
+02BUDV20,klimatološka,Budva,30.11.2026 10:00,14.13,45.1,,,,,401.71,1021.22
+02LKOT20,klimatološka,Luka Kotor,30.11.2026 09:46,13.20,43.0,,0.60,,1.10,,1025.3
+02BERA20,glavna,Berane,30.11.2026 10:00,-2.41,72.5,0.00,1.40,28,3.50,,948.17
+02KOVR30,klimatološka,Kovren,30.11.2026 10:00,-6.87,100.0,0.00,,,,,
+02UBLI20,klimatološka,Ubli,30.11.2026 10:00,3.77,,,,,,,
+02CRKV30,klimatološka,Crkvice,30.11.2026 10:00,1.87,88.8,,,,,,
+02ULCN10,glavna,Ulcinj,30.11.2026 10:20,7.90,49.0,0.00,11.50,6,,422.9,1023.3
+02VELM20,klimatološka,Velimlje,30.11.2026 10:00,3.30,69.9,0.00,0.70,4,0.80,272.2,
+02NIKS10,glavna,Nikšić,30.11.2026 10:20,4.90,51.0,0.00,4.20,30,,383.4,947.1
+02KOLS10,glavna,Kolašin,30.11.2026 10:20,-4.80,80.0,0.00,7.70,2,,412.7,916.8
+02SCPO30,klimatološka,Šćepan Polje,30.11.2026 10:00,-3.05,94.8,,,,,,
+02IVKO30,klimatološka,Ivanova korita,30.11.2026 10:00,3.04,67.2,0.00,,,,,
+02BOAN30,klimatološka,Boan,30.11.2026 10:00,-1.98,86.6,,,,,,
+02HNOV10,glavna,Herceg Novi,30.11.2026 10:10,13.80,48.0,0.00,1.10,10,2.50,374.8,1017.5
+02KUKO30,klimatološka,Kučka korita,30.11.2026 10:00,3.11,62.3,0.00,,,,,
+02BAR010,glavna,Bar,30.11.2026 10:20,10.60,40.0,0.00,5.30,6,,388.9,1022.2
+02BPLJ20,klimatološka,Bijelo Polje,30.11.2026 10:00,-2.69,76.8,,,,,47.62,959.86
+02GRAD30,klimatološka,Gradac,30.11.2026 10:00,-3.43,98.7,,,,,,
+02BIST20,klimatološka,Bistrica,30.11.2026 10:00,-3.60,74.9,0.00,1.80,32,3.30,136.5,
+02GOBU30,klimatološka,Gornja Bukovica,30.11.2026 10:00,-7.59,100.0,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,30.11.2026 10:00,-3.92,89.3,,,,,,
+02POSC30,klimatološka,Pošćenje,30.11.2026 10:00,-0.71,74.4,,,,,,
+02ZBLJ10,glavna,Žabljak,30.11.2026 10:20,-7.70,92.0,0.00,0.80,6,,130.9,860.1
