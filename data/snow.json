@@ -1,34 +1,22 @@
 {
-  "updated_at": "2026-12-01T06:01:29.091498+00:00",
-  "mjerenje_labela": "Ponedjeljak, 30.11.2026. Visina snijega u    7h (cm)",
+  "updated_at": "2026-12-01T06:16:00.391058+00:00",
+  "mjerenje_labela": "Utorak, 01.12.2026. 7h",
   "stations": [
-    {
-      "naziv": "Berane",
-      "vrijednost": 2.0
-    },
     {
       "naziv": "Kolašin",
       "vrijednost": 2.0
     },
     {
       "naziv": "Pljevlja",
-      "vrijednost": 12.0
-    },
-    {
-      "naziv": "Plužine",
-      "vrijednost": 1.0
+      "vrijednost": 9.0
     },
     {
       "naziv": "Rožaje",
-      "vrijednost": 4.0
-    },
-    {
-      "naziv": "Šavnik",
-      "vrijednost": 1.0
+      "vrijednost": 3.0
     },
     {
       "naziv": "Žabljak",
-      "vrijednost": 17.0
+      "vrijednost": 12.0
     }
   ]
 }
