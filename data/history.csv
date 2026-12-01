@@ -151115,3 +151115,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02NIKS10,glavna,Nikšić,01.12.2026 02:00,-1.20,59.0,0.00,5.40,32,,0.3,949.4
 02LKOT20,klimatološka,Luka Kotor,01.12.2026 01:31,8.20,49.0,,1.80,,4.10,,1027.4
 02STAB30,klimatološka,Stabna,01.12.2026 02:00,-5.80,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,01.12.2026 02:00,-5.15,91.0,0.00,,,,,
+02BOAN30,klimatološka,Boan,01.12.2026 02:00,-9.44,100.0,,,,,,
+02BERA20,glavna,Berane,01.12.2026 02:00,-3.25,77.2,0.00,1.70,30,3.90,,949.27
+02CTNJ10,glavna,Cetinje,01.12.2026 02:10,-4.10,97.0,0.00,0.20,16,,0.7,950.0
+02ULCN10,glavna,Ulcinj,01.12.2026 02:20,3.80,59.0,0.00,9.60,6,,0.2,1026.0
+02GOBU30,klimatološka,Gornja Bukovica,01.12.2026 02:00,-8.38,100.0,,,,,,
+02KOVR30,klimatološka,Kovren,01.12.2026 02:00,-7.75,100.0,0.00,,,,,
+02SCPO30,klimatološka,Šćepan Polje,01.12.2026 02:00,-3.35,95.4,,,,,,
+02UBLI20,klimatološka,Ubli,01.12.2026 02:00,-3.81,,,,,,,
+02GRAD30,klimatološka,Gradac,01.12.2026 02:00,-4.39,100.0,,,,,,
+02PLZN20,klimatološka,Pluzine,01.12.2026 02:00,-3.46,100.0,0.00,6.60,2,11.20,0.25,942.56
+02POSC30,klimatološka,Pošćenje,01.12.2026 02:00,-8.35,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,01.12.2026 02:20,-9.30,91.0,0.00,0.90,6,,0.7,861.2
+02LKOT20,klimatološka,Luka Kotor,01.12.2026 01:46,8.90,47.0,,3.70,,6.10,,1027.5
+02STIT30,klimatološka,Štitarica,01.12.2026 02:00,-6.40,100.0,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,01.12.2026 02:00,-4.55,92.4,,,,,,
+02KOSA30,klimatološka,Kosanica,01.12.2026 02:00,-8.42,100.0,,,,,,
+02PDGR10,glavna,Podgorica,01.12.2026 02:20,3.90,47.0,0.00,3.30,32,,0.1,1021.2
+02KOLS10,glavna,Kolašin,01.12.2026 02:20,-5.90,85.0,0.00,6.70,4,,0.4,918.5
+02HNOV10,glavna,Herceg Novi,01.12.2026 02:10,5.00,80.0,0.00,0.30,22,,0.0,1019.8
+02KUKO30,klimatološka,Kučka korita,01.12.2026 02:00,-3.15,60.0,0.00,,,,,
+02PLJV10,glavna,Pljevlja,01.12.2026 02:20,-4.70,75.0,0.00,2.40,8,,0.2,938.8
+02VELM20,klimatološka,Velimlje,01.12.2026 02:00,-6.10,93.2,0.00,0.30,32,0.50,0.0,
+02NIKS10,glavna,Nikšić,01.12.2026 02:20,-1.60,61.0,0.00,5.20,32,,0.5,949.4
+02BPLJ20,klimatološka,Bijelo Polje,01.12.2026 02:00,-3.14,76.9,,,,,0.0,960.99
+02CRKV30,klimatološka,Crkvice,01.12.2026 02:00,-6.52,100.0,,,,,,
+02BAR010,glavna,Bar,01.12.2026 02:20,7.70,41.0,0.00,6.10,6,,0.9,1024.2
