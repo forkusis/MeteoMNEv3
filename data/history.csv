@@ -153676,3 +153676,21 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PDGR10,glavna,Podgorica,02.12.2026 18:00,9.50,19.0,0.00,2.60,2,,0.0,1021.5
 02MAMO30,klimatološka,Manastir Morača,02.12.2026 18:00,-1.01,81.8,,,,,,
 02MATE30,klimatološka,Matesevo,02.12.2026 18:00,-3.15,64.3,0.00,,,,,
+02BUDV20,klimatološka,Budva,02.12.2026 18:00,6.95,87.4,,,,,0.0,1026.25
+02UBLI20,klimatološka,Ubli,02.12.2026 18:00,5.89,,,,,,,
+02BAR010,glavna,Bar,02.12.2026 18:20,6.80,52.0,0.00,1.40,30,,0.3,1027.0
+02PLJV10,glavna,Pljevlja,02.12.2026 18:10,-6.90,90.0,0.00,0.40,28,,0.2,940.3
+02CTNJ10,glavna,Cetinje,02.12.2026 18:10,-2.20,80.0,0.00,0.20,24,,0.4,952.1
+02ZBLJ10,glavna,Žabljak,02.12.2026 18:20,-7.60,91.0,0.00,1.50,22,,0.5,863.6
+02PLZN20,klimatološka,Pluzine,02.12.2026 18:00,-1.69,75.4,0.00,6.60,4,15.30,0.0,943.81
+02HNOV10,glavna,Herceg Novi,02.12.2026 18:10,5.80,76.0,0.00,1.30,24,,0.8,1022.8
+02KOLS10,glavna,Kolašin,02.12.2026 18:20,-4.10,67.0,0.00,0.90,4,,0.0,920.1
+02POSC30,klimatološka,Pošćenje,02.12.2026 18:00,-0.08,41.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,02.12.2026 18:00,-7.21,89.8,,,,,0.0,963.08
+02STIT30,klimatološka,Štitarica,02.12.2026 18:00,-9.81,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,02.12.2026 18:20,6.80,36.0,0.00,5.50,4,,0.5,1027.2
+02NIKS10,glavna,Nikšić,02.12.2026 18:20,4.50,25.0,0.00,3.90,32,,0.1,951.6
+02PDGR10,glavna,Podgorica,02.12.2026 18:20,9.70,18.0,0.00,3.30,2,,0.4,1021.7
+02SCPO30,klimatološka,Šćepan Polje,02.12.2026 18:00,-7.37,100.0,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,02.12.2026 18:00,-7.54,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,02.12.2026 17:46,5.90,85.0,,0.80,,2.50,,1030.2
