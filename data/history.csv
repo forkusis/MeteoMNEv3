@@ -153879,3 +153879,21 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,02.12.2026 21:50,-8.90,90.0,0.00,0.60,28,,0.0,941.3
 02ULCN10,glavna,Ulcinj,02.12.2026 21:50,6.20,40.0,0.00,6.60,4,8.80,0.6,1027.9
 02LKOT20,klimatološka,Luka Kotor,02.12.2026 21:16,8.80,41.0,,2.10,,4.20,,1030.6
+02VIRP20,klimatološka,Virpazar,02.12.2026 22:00,0.00,83.0,0.00,,,,,
+02DANL20,klimatološka,Danilovgrad,02.12.2026 22:00,2.70,,0.00,,,,,
+02ULCN10,glavna,Ulcinj,02.12.2026 22:00,5.90,36.0,0.00,6.60,4,,0.0,1028.0
+02MAMO30,klimatološka,Manastir Morača,02.12.2026 22:00,-3.02,92.5,,,,,,
+02ZBLJ10,glavna,Žabljak,02.12.2026 22:00,-7.80,89.0,0.00,1.40,22,,0.7,864.2
+02MATE30,klimatološka,Matesevo,02.12.2026 22:00,-5.37,73.7,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,02.12.2026 21:31,8.60,40.0,,0.90,,2.60,,1030.7
+02STAB30,klimatološka,Stabna,02.12.2026 22:00,-6.26,100.0,,,,,,
+02KOLS10,glavna,Kolašin,02.12.2026 22:00,-4.90,73.0,0.00,2.10,6,,0.1,920.9
+02BAR010,glavna,Bar,02.12.2026 22:00,7.80,40.0,0.00,1.20,32,,0.2,1027.5
+02PLJV10,glavna,Pljevlja,02.12.2026 22:00,-8.80,90.0,0.00,0.00,26,,1.0,941.5
+02SCPO30,klimatološka,Šćepan Polje,02.12.2026 22:00,-7.74,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,02.12.2026 22:00,-13.21,100.0,,,,,,
+02MOKR30,klimatološka,Mokro,02.12.2026 22:00,-7.46,83.2,,,,,,
+02STIT30,klimatološka,Štitarica,02.12.2026 22:00,-11.24,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,02.12.2026 22:00,-4.16,67.7,,,,,,
+02VELK30,klimatološka,Velika,02.12.2026 22:00,-8.54,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,02.12.2026 21:50,6.00,70.0,0.00,1.30,22,4.30,0.8,1023.3
