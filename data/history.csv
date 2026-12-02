@@ -152694,3 +152694,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02KOLS10,glavna,Kolašin,02.12.2026 03:00,-8.50,84.0,0.00,0.90,6,,0.0,919.6
 02VELK30,klimatološka,Velika,02.12.2026 03:00,-10.82,100.0,,,,,,
 02MAMO30,klimatološka,Manastir Morača,02.12.2026 03:00,-5.13,99.8,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,02.12.2026 03:00,-5.56,100.0,,,,,,
+02BAR010,glavna,Bar,02.12.2026 03:20,3.20,51.0,0.00,1.30,12,,0.8,1026.6
+02ZBLJ10,glavna,Žabljak,02.12.2026 03:20,-10.40,89.0,0.00,2.10,22,,0.7,862.1
+02KOVR30,klimatološka,Kovren,02.12.2026 03:00,-11.25,100.0,0.00,,,,,
+02BUDV20,klimatološka,Budva,02.12.2026 03:00,3.35,66.5,,,,,0.0,1025.77
+02DDOB30,klimatološka,Donja Dobrilovina,02.12.2026 03:00,-10.53,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,02.12.2026 03:00,-7.28,94.2,,,,,0.0,962.81
+02GRAD30,klimatološka,Gradac,02.12.2026 03:00,-8.69,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,02.12.2026 03:00,-6.15,70.9,,,,,,
+02PLZN20,klimatološka,Pluzine,02.12.2026 03:00,-6.67,100.0,0.00,1.10,18,2.20,0.0,943.8
+02KOLS10,glavna,Kolašin,02.12.2026 03:20,-8.20,82.0,0.00,2.80,4,,0.4,919.6
+02CTNJ10,glavna,Cetinje,02.12.2026 03:10,-7.80,94.0,0.00,0.20,32,,0.1,951.3
+02BIST20,klimatološka,Bistrica,02.12.2026 03:00,-11.00,89.6,0.00,0.10,30,0.20,0.6,
+02PLJV10,glavna,Pljevlja,02.12.2026 03:10,-11.60,84.0,0.00,0.70,2,,1.0,940.5
+02UBLI20,klimatološka,Ubli,02.12.2026 03:00,-2.26,,,,,,,
+02KOSA30,klimatološka,Kosanica,02.12.2026 03:00,-23.68,100.0,,,,,,
+02BOAN30,klimatološka,Boan,02.12.2026 03:00,-10.49,95.6,,,,,,
+02ULCN10,glavna,Ulcinj,02.12.2026 03:20,1.70,50.0,0.00,6.10,4,,0.9,1027.8
+02PDGR10,glavna,Podgorica,02.12.2026 03:20,-2.20,88.0,0.00,1.30,4,,0.7,1022.6
+02NIKS10,glavna,Nikšić,02.12.2026 03:20,-6.00,68.0,0.00,0.20,4,,0.4,950.6
+02BERA20,glavna,Berane,02.12.2026 03:00,-10.60,89.9,0.00,0.70,8,1.70,,951.29
+02STIT30,klimatološka,Štitarica,02.12.2026 03:00,-13.61,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,02.12.2026 02:46,2.70,65.0,,0.00,,0.80,,1030.1
+02HNOV10,glavna,Herceg Novi,02.12.2026 03:10,3.50,66.0,0.00,0.50,24,,0.4,1022.5
+02KUKO30,klimatološka,Kučka korita,02.12.2026 03:00,-1.53,25.2,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,02.12.2026 03:00,-12.49,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,02.12.2026 03:00,-6.03,45.6,0.00,,,,,
