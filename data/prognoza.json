@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-04T11:46:05.515798+00:00",
+  "updated_at": "2026-12-04T12:01:31.517145+00:00",
   "dani": [
     {
-      "naslov": "Petak, 04.12.2026.",
-      "azurirano": "04.12.2026. 07:38 CET",
-      "tekst": "Pretežno sunčano uz malu do umjerenu mjestimičnu oblačnost u sjevernim oblastima. Na sjeveru tokom jutra umjeren do jak mraz, ponegdje sa maglom ili povećanom niskom oblačnošću u nižim predjelima. Vjetar slab do umjeren, tokom noći u pojačanju, pretežno sjeverni i sjeveroistočni. Najviša dnevna temperatura vazduha od 1 do 17 stepeni.",
+      "naslov": "Subota, 05.12.2026.",
+      "azurirano": "04.12.2026. 13:00 CET",
+      "tekst": "Pretežno sunčano uz malu do umjerenu mjestimičnu oblačnost u sjevernim predjelima. Na sjeveru, ujutru umjeren do jak mraz, sa uslovima za mjestimičnu pojavu magle ili niske oblačnosti u nižim predjelima. Vjetar tokom dana mjestimično umjeren do jak, sjeverni i sjeveroistočni. Jutarnja temperatura vazduha od -9 do 8, najviša dnevna od -2 do 16 stepeni.",
       "podgorica": "Podgorica: Pretežno sunčano, uz slab do umjeren razvoj oblačnosti. Vjetar uglavnom slab do umjeren, promjenljivog smjera. Jutarnja temperatura vazduha oko 20, najviša dnevna oko 33 stepena."
     },
     {
-      "naslov": "Subota, 05.12.2026.",
+      "naslov": "Nedjelja, 06.12.2026.",
       "azurirano": "03.12.2026. 12:01 CET",
       "tekst": "U južnim i centralnim predjelima pretežno sunčano. Na sjeveru, ujutru umjeren do jak mraz, po kotlinama mjestimično magla ili niski oblaci, tokom dana sunčani intervali. Vjetar prijepodne uglavnom umjeren, u drugom dijelu dana i tokom noći pojačan i jak, sjeverni i sjeveroistočni. Jutarnja temperatura vazduha od -8 do 8, najviša dnevna od -2 do 16 stepeni.",
       "podgorica": "Podgorica: Sunčano, krajem dana i tokom noći malo do umjereno oblačno. Vjetar slab do umjeren, poslijepodne ili krajem dana u pojačanju, sjeverni i sjeveroistočni. Jutarnja temperatura vazduha oko 5, najviša dnevna oko 14 stepeni."
@@ -16,8 +16,8 @@
   ],
   "pomorci": {
     "naslov": "Za pomorce",
-    "azurirano": "04.12.2026. 06:42 CET",
-    "tekst": "UPOZORENJE: Na jugoistoku akvatorijuma mogući udari NE vjetra 22 do 32 čvora. SINOPTIČKA SITUACIJA: Jadransko more se nalazi pod uticajem prostranog anticiklona sa centrom iznad centralnih oblasti Evrope. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar na otvorenom moru N i NW, 6 do 16 čvorova, na jugoistoku akvatorijuma NE, 12 do 22 čvora, sa udarima 22 do 32 čvora. More na otvorenom 3, krajem prognostičkog perioda 3 do 4. Vidljivost 20 km. Pretežno vedro. Najviša dnevna temperatura vazduha od 14 do 17 stepeni.",
+    "azurirano": "04.12.2026. 12:59 CET",
+    "tekst": "UPOZORENJE: Na jugoistoku akvatorijuma mogući udari NE vjetra 25 do 35 čvora. SINOPTIČKA SITUACIJA: Jadransko more se nalazi pod uticajem prostranog anticiklona sa centrom iznad centralnih oblasti Evrope. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar na otvorenom moru N i NW, 6 do 16 čvorova, na jugoistoku akvatorijuma NE, 12 do 22 čvora, u drugom dijelu prognostičkog perioda sa udarima 25 do 35 čvora. More na otvorenom 3, tokom prognostičkog perioda u pojačanju na 3 do 4. Vidljivost 20 km. Pretežno vedro. Jutarnja temperatura vazduha od 5 do 9, najviša dnevna 14 do 16 stepeni.",
     "podgorica": ""
   }
 }
