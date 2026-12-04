@@ -155800,3 +155800,31 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,04.12.2026 17:50,8.70,66.0,0.00,1.20,24,,0.6,1022.4
 02VELK30,klimatološka,Velika,04.12.2026 18:00,-1.37,93.3,,,,,,
 02LKOT20,klimatološka,Luka Kotor,04.12.2026 17:31,6.60,84.0,,0.70,,1.70,,1030.1
+02BOAN30,klimatološka,Boan,04.12.2026 18:00,0.48,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,04.12.2026 17:46,7.00,82.0,,0.60,,1.00,,1030.0
+02PLJV10,glavna,Pljevlja,04.12.2026 18:20,-1.80,85.0,0.00,0.30,4,,1.6,940.7
+02GOBU30,klimatološka,Gornja Bukovica,04.12.2026 18:00,0.92,100.0,,,,,,
+02BERA20,glavna,Berane,04.12.2026 18:00,-0.86,77.3,0.00,0.40,30,1.20,,951.49
+02HNOV10,glavna,Herceg Novi,04.12.2026 18:10,8.50,67.0,0.00,0.40,20,,0.0,1022.4
+02BAR010,glavna,Bar,04.12.2026 18:20,8.70,65.0,0.00,1.60,6,,0.3,1026.5
+02ZBLJ10,glavna,Žabljak,04.12.2026 18:20,-2.40,91.0,0.00,0.20,24,,0.9,864.6
+02UBLI20,klimatološka,Ubli,04.12.2026 18:00,6.33,,,,,,,
+02NIKS10,glavna,Nikšić,04.12.2026 18:20,8.20,55.0,0.00,5.30,30,,1.0,951.6
+02KOSA30,klimatološka,Kosanica,04.12.2026 18:00,-1.88,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,04.12.2026 18:00,6.51,72.4,,,,,,
+02KUKO30,klimatološka,Kučka korita,04.12.2026 18:00,2.33,68.1,0.00,,,,,
+02VELM20,klimatološka,Velimlje,04.12.2026 18:00,5.00,50.4,0.00,0.40,4,0.80,0.0,
+02POSC30,klimatološka,Pošćenje,04.12.2026 18:00,3.44,93.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,04.12.2026 18:00,-2.53,99.4,,,,,,
+02CTNJ10,glavna,Cetinje,04.12.2026 18:10,-0.60,77.0,0.00,0.30,32,,0.3,952.1
+02BIST20,klimatološka,Bistrica,04.12.2026 18:00,-0.10,83.9,0.00,0.60,2,0.70,0.6,
+02GRAD30,klimatološka,Gradac,04.12.2026 18:00,-1.78,100.0,,,,,,
+02BUDV20,klimatološka,Budva,04.12.2026 18:00,9.87,81.9,,,,,1.46,1025.98
+02DDOB30,klimatološka,Donja Dobrilovina,04.12.2026 18:00,-1.48,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,04.12.2026 18:20,6.20,46.0,0.00,2.00,32,,0.0,1027.0
+02PDGR10,glavna,Podgorica,04.12.2026 18:20,6.00,57.0,0.00,0.70,14,,0.8,1021.3
+02STIT30,klimatološka,Štitarica,04.12.2026 18:00,-0.97,92.5,,,,,,
+02KOLS10,glavna,Kolašin,04.12.2026 18:20,0.90,61.0,0.00,1.70,2,,0.0,920.8
+02PLZN20,klimatološka,Pluzine,04.12.2026 18:00,0.84,99.9,0.00,2.40,32,8.70,0.0,944.66
+02IVKO30,klimatološka,Ivanova korita,04.12.2026 18:00,2.19,43.5,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,04.12.2026 18:00,-1.89,83.3,,,,,0.0,962.96
