@@ -155672,3 +155672,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PDGR10,glavna,Podgorica,04.12.2026 16:00,11.30,32.0,0.00,0.10,14,,12.9,1021.2
 02VELK30,klimatološka,Velika,04.12.2026 16:00,-0.74,75.0,,,,,,
 02MATE30,klimatološka,Matesevo,04.12.2026 16:00,0.82,61.1,0.00,,,,,
+02BERA20,glavna,Berane,04.12.2026 16:00,-0.52,74.7,0.00,0.90,30,2.30,,951.54
+02ULCN10,glavna,Ulcinj,04.12.2026 16:20,10.40,44.0,0.00,2.10,4,2.30,5.6,1027.0
+02GOBU30,klimatološka,Gornja Bukovica,04.12.2026 16:00,1.69,100.0,,,,,,
+02BUDV20,klimatološka,Budva,04.12.2026 16:00,12.65,70.3,,,,,4.9,1026.11
+02CTNJ10,glavna,Cetinje,04.12.2026 16:10,3.30,62.0,0.00,0.20,22,,6.4,951.9
+02DDOB30,klimatološka,Donja Dobrilovina,04.12.2026 16:00,-0.69,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,04.12.2026 16:00,11.40,,,,,,,
+02PDGR10,glavna,Podgorica,04.12.2026 16:20,10.10,39.0,0.00,0.20,4,,5.2,1021.2
+02HNOV10,glavna,Herceg Novi,04.12.2026 16:10,11.10,49.0,0.00,1.20,28,,9.5,1022.4
+02VELM20,klimatološka,Velimlje,04.12.2026 16:00,9.10,30.5,0.00,2.10,20,2.70,10.1,
+02PLZN20,klimatološka,Pluzine,04.12.2026 16:00,0.98,86.8,0.00,4.00,4,8.30,9.43,944.65
+02BPLJ20,klimatološka,Bijelo Polje,04.12.2026 16:00,-2.07,81.6,,,,,2.02,963.15
+02KOLS10,glavna,Kolašin,04.12.2026 16:20,1.70,66.0,0.00,2.80,2,,4.5,920.6
+02BOAN30,klimatološka,Boan,04.12.2026 16:00,3.10,83.8,,,,,,
+02LKOT20,klimatološka,Luka Kotor,04.12.2026 15:46,8.00,75.0,,0.40,,1.10,,1029.9
+02IVKO30,klimatološka,Ivanova korita,04.12.2026 16:00,3.79,39.1,0.00,,,,,
+02BAR010,glavna,Bar,04.12.2026 16:20,13.80,51.0,0.00,1.40,30,,4.5,1026.7
+02PLJV10,glavna,Pljevlja,04.12.2026 16:20,-0.50,78.0,0.00,0.50,18,,2.7,940.6
+02KUKO30,klimatološka,Kučka korita,04.12.2026 16:00,6.53,54.2,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,04.12.2026 16:00,8.08,45.2,,,,,,
+02GRAD30,klimatološka,Gradac,04.12.2026 16:00,-0.24,93.6,,,,,,
+02NIKS10,glavna,Nikšić,04.12.2026 16:20,10.60,46.0,0.00,4.10,30,,8.0,951.3
+02BIST20,klimatološka,Bistrica,04.12.2026 16:00,0.50,73.9,0.00,0.30,20,0.50,10.2,
+02ZBLJ10,glavna,Žabljak,04.12.2026 16:20,0.30,80.0,0.00,0.70,24,,3.8,864.8
+02KOSA30,klimatološka,Kosanica,04.12.2026 16:00,-0.44,100.0,,,,,,
