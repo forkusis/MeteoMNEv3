@@ -156502,3 +156502,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02CTNJ10,glavna,Cetinje,05.12.2026 04:50,-4.90,92.0,0.00,0.30,28,,0.7,950.0
 02MATE30,klimatološka,Matesevo,05.12.2026 05:00,-6.25,92.9,0.00,,,,,
 02MAMO30,klimatološka,Manastir Morača,05.12.2026 05:00,-2.61,100.0,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,05.12.2026 05:00,-6.67,100.0,,,,,,
+02KOVR30,klimatološka,Kovren,05.12.2026 05:00,-4.34,100.0,0.00,,,,,
+02BIST20,klimatološka,Bistrica,05.12.2026 05:00,-6.60,91.9,0.00,1.20,16,1.90,0.5,
+02VELM20,klimatološka,Velimlje,05.12.2026 05:00,-6.10,93.6,0.00,1.10,22,1.30,0.0,
+02BUDV20,klimatološka,Budva,05.12.2026 05:00,5.79,87.8,,,,,0.0,1023.42
+02NIKS10,glavna,Nikšić,05.12.2026 05:20,3.70,34.0,0.00,7.00,30,,1.0,949.4
+02GOBU30,klimatološka,Gornja Bukovica,05.12.2026 05:00,-6.60,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,05.12.2026 04:46,11.90,24.0,,1.80,,3.90,,1027.4
+02ZBLJ10,glavna,Žabljak,05.12.2026 05:20,-8.60,88.0,0.00,1.90,22,,0.1,862.2
+02ULCN10,glavna,Ulcinj,05.12.2026 05:20,5.00,58.0,0.00,4.10,4,,0.3,1025.2
+02PLZN20,klimatološka,Pluzine,05.12.2026 05:00,-1.91,98.4,0.00,3.80,2,8.10,0.0,943.02
+02HNOV10,glavna,Herceg Novi,05.12.2026 05:10,6.40,65.0,0.00,0.80,22,,0.0,1020.0
+02CRKV30,klimatološka,Crkvice,05.12.2026 05:00,-2.04,57.7,,,,,,
+02KOLS10,glavna,Kolašin,05.12.2026 05:20,-2.70,82.0,0.00,2.30,2,,0.1,918.8
+02PLJV10,glavna,Pljevlja,05.12.2026 05:20,-5.30,91.0,0.00,0.20,16,,0.5,939.5
+02IVKO30,klimatološka,Ivanova korita,05.12.2026 05:00,-1.48,39.7,0.00,,,,,
+02BAR010,glavna,Bar,05.12.2026 05:20,10.80,22.0,0.00,5.00,6,,0.7,1024.1
+02BPLJ20,klimatološka,Bijelo Polje,05.12.2026 05:00,-2.93,95.7,,,,,0.0,961.11
+02CTNJ10,glavna,Cetinje,05.12.2026 05:10,-4.90,92.0,0.00,0.50,10,,0.4,950.0
+02GRAD30,klimatološka,Gradac,05.12.2026 05:00,-5.54,100.0,,,,,,
+02BOAN30,klimatološka,Boan,05.12.2026 05:00,-7.97,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,05.12.2026 05:00,0.90,22.4,0.00,,,,,
+02UBLI20,klimatološka,Ubli,05.12.2026 05:00,0.67,,,,,,,
+02PDGR10,glavna,Podgorica,05.12.2026 05:20,2.40,72.0,0.00,0.60,18,,0.6,1020.1
+02BERA20,glavna,Berane,05.12.2026 05:00,-1.73,87.2,0.00,0.90,32,2.90,,949.6
+02KOSA30,klimatološka,Kosanica,05.12.2026 05:00,-9.21,100.0,,,,,,
