@@ -156481,3 +156481,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,05.12.2026 04:50,-5.20,90.0,0.00,0.50,26,,0.4,939.4
 02HNOV10,glavna,Herceg Novi,05.12.2026 04:40,6.60,67.0,0.00,0.70,24,,0.3,1020.0
 02LKOT20,klimatološka,Luka Kotor,05.12.2026 04:16,13.00,24.0,,3.10,,7.90,,1027.5
+02PLJV10,glavna,Pljevlja,05.12.2026 05:00,-5.20,90.0,0.00,0.10,24,,0.9,939.4
+02STIT30,klimatološka,Štitarica,05.12.2026 05:00,-7.15,100.0,,,,,,
+02PDGR10,glavna,Podgorica,05.12.2026 05:00,2.20,73.0,0.00,1.20,12,,0.8,1020.0
+02BAR010,glavna,Bar,05.12.2026 05:00,11.10,22.0,0.00,4.50,6,,0.6,1024.1
+02ZBLJ10,glavna,Žabljak,05.12.2026 05:00,-8.80,86.0,0.00,2.30,22,,0.7,862.4
+02SCPO30,klimatološka,Šćepan Polje,05.12.2026 05:00,-5.08,100.0,,,,,,
+02NIKS10,glavna,Nikšić,05.12.2026 05:00,4.10,31.0,0.00,3.70,30,,0.4,949.4
+02ULCN10,glavna,Ulcinj,05.12.2026 05:00,5.20,57.0,0.00,3.10,2,,0.2,1025.3
+02VELK30,klimatološka,Velika,05.12.2026 05:00,-4.61,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,05.12.2026 05:00,-12.65,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,05.12.2026 05:00,-7.98,100.0,,,,,,
+02KOLS10,glavna,Kolašin,05.12.2026 05:00,-2.70,83.0,0.00,3.40,2,,0.2,918.7
+02LKOT20,klimatološka,Luka Kotor,05.12.2026 04:31,11.00,33.0,,2.20,,4.10,,1027.4
+02HNOV10,glavna,Herceg Novi,05.12.2026 04:50,6.30,67.0,0.00,1.70,30,,0.3,1020.0
+02DANL20,klimatološka,Danilovgrad,05.12.2026 05:00,-1.90,,0.00,,,,,
+02MOKR30,klimatološka,Mokro,05.12.2026 05:00,-8.82,93.0,,,,,,
+02VIRP20,klimatološka,Virpazar,05.12.2026 05:00,-1.00,97.0,0.00,,,,,
+02STAB30,klimatološka,Stabna,05.12.2026 05:00,-5.98,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,05.12.2026 04:50,-4.90,92.0,0.00,0.30,28,,0.7,950.0
+02MATE30,klimatološka,Matesevo,05.12.2026 05:00,-6.25,92.9,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,05.12.2026 05:00,-2.61,100.0,,,,,,
