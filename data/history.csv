@@ -157410,3 +157410,21 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02KOSA30,klimatološka,Kosanica,05.12.2026 19:00,-9.40,100.0,,,,,,
 02MATE30,klimatološka,Matesevo,05.12.2026 19:00,-2.07,68.5,0.00,,,,,
 02BIST20,klimatološka,Bistrica,05.12.2026 19:00,-5.70,92.5,0.00,1.10,14,1.40,0.6,
+02HNOV10,glavna,Herceg Novi,05.12.2026 19:10,7.60,38.0,0.00,2.80,6,,0.0,1019.6
+02ZBLJ10,glavna,Žabljak,05.12.2026 19:20,-7.20,80.0,0.00,2.80,22,,0.6,861.5
+02BAR010,glavna,Bar,05.12.2026 19:20,10.30,25.0,0.00,3.70,6,,0.9,1024.1
+02PLJV10,glavna,Pljevlja,05.12.2026 19:20,-4.60,86.0,0.00,1.30,2,,0.9,939.1
+02BUDV20,klimatološka,Budva,05.12.2026 19:00,9.20,49.5,,,,,0.63,1023.11
+02DDOB30,klimatološka,Donja Dobrilovina,05.12.2026 19:00,-5.08,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,05.12.2026 19:00,-0.82,62.5,,,,,,
+02UBLI20,klimatološka,Ubli,05.12.2026 19:00,1.07,,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,05.12.2026 19:00,-4.52,94.5,,,,,0.0,960.49
+02LKOT20,klimatološka,Luka Kotor,05.12.2026 18:46,11.60,27.0,,2.90,,7.00,,1027.9
+02ULCN10,glavna,Ulcinj,05.12.2026 19:20,4.10,56.0,0.00,5.60,6,,0.4,1025.5
+02CTNJ10,glavna,Cetinje,05.12.2026 19:10,-1.90,72.0,0.00,0.60,20,,0.0,950.0
+02STIT30,klimatološka,Štitarica,05.12.2026 19:00,-7.54,100.0,,,,,,
+02NIKS10,glavna,Nikšić,05.12.2026 19:20,3.70,40.0,0.00,7.60,32,,0.2,949.7
+02GOBU30,klimatološka,Gornja Bukovica,05.12.2026 19:00,-4.33,81.9,,,,,,
+02KOLS10,glavna,Kolašin,05.12.2026 19:20,-2.30,71.0,0.00,3.70,2,,0.2,917.7
+02SCPO30,klimatološka,Šćepan Polje,05.12.2026 19:00,-2.31,98.6,,,,,,
+02PDGR10,glavna,Podgorica,05.12.2026 19:20,9.50,29.0,0.00,6.20,32,,0.5,1019.6
