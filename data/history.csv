@@ -158584,3 +158584,7 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02KOVR30,klimatološka,Kovren,06.12.2026 14:00,-7.10,100.0,0.00,,,,,
 02DDOB30,klimatološka,Donja Dobrilovina,06.12.2026 14:00,-4.25,82.7,,,,,,
 02BUDV20,klimatološka,Budva,06.12.2026 14:00,12.84,29.4,,,,,316.95,1025.94
+02LKOT20,klimatološka,Luka Kotor,06.12.2026 14:01,10.10,35.0,,0.80,,2.50,,1030.1
+02NIKS10,glavna,Nikšić,06.12.2026 14:30,2.10,40.0,0.00,7.70,30,,232.2,951.9
+02CTNJ10,glavna,Cetinje,06.12.2026 14:20,4.90,42.0,0.00,1.30,12,,229.7,951.6
+02ZBLJ10,glavna,Žabljak,06.12.2026 14:30,-9.60,89.0,0.00,0.40,2,,72.8,863.5
