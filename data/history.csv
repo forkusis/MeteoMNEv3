@@ -158823,3 +158823,31 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02CTNJ10,glavna,Cetinje,06.12.2026 18:50,-4.60,82.0,0.00,0.40,10,,0.8,953.6
 02KOLS10,glavna,Kolašin,06.12.2026 19:00,-5.60,74.0,0.00,3.70,2,,0.5,922.1
 02VIRP20,klimatološka,Virpazar,06.12.2026 19:00,2.40,50.0,0.00,,,,,
+02BOAN30,klimatološka,Boan,06.12.2026 19:00,-6.52,83.9,,,,,,
+02KUKO30,klimatološka,Kučka korita,06.12.2026 19:00,-4.60,35.3,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,06.12.2026 19:00,-3.14,68.0,,,,,0.0,964.53
+02CTNJ10,glavna,Cetinje,06.12.2026 19:10,-4.90,82.0,0.00,0.40,22,,0.5,953.6
+02BUDV20,klimatološka,Budva,06.12.2026 19:00,6.09,34.6,,,,,0.0,1027.27
+02IVKO30,klimatološka,Ivanova korita,06.12.2026 19:00,-5.34,54.0,0.00,,,,,
+02UBLI20,klimatološka,Ubli,06.12.2026 19:00,-0.67,,,,,,,
+02VELM20,klimatološka,Velimlje,06.12.2026 19:00,-5.60,62.9,0.00,2.20,4,3.40,0.0,
+02PDGR10,glavna,Podgorica,06.12.2026 19:20,3.40,38.0,0.00,5.50,2,,0.9,1025.4
+02GRAD30,klimatološka,Gradac,06.12.2026 19:00,-4.21,94.0,,,,,,
+02BERA20,glavna,Berane,06.12.2026 19:00,-3.74,67.6,0.00,1.80,30,3.90,,952.83
+02PLZN20,klimatološka,Pluzine,06.12.2026 19:00,-3.63,94.6,0.00,8.20,32,14.00,0.0,946.12
+02SCPO30,klimatološka,Šćepan Polje,06.12.2026 19:00,-2.30,80.9,,,,,,
+02KOVR30,klimatološka,Kovren,06.12.2026 19:00,-7.60,100.0,0.00,,,,,
+02KOSA30,klimatološka,Kosanica,06.12.2026 19:00,-9.13,100.0,,,,,,
+02KOLS10,glavna,Kolašin,06.12.2026 19:20,-5.60,74.0,0.00,2.50,2,,0.0,922.1
+02STIT30,klimatološka,Štitarica,06.12.2026 19:00,-6.58,92.8,,,,,,
+02BAR010,glavna,Bar,06.12.2026 19:20,5.50,28.0,0.00,7.30,6,,0.3,1028.6
+02ULCN10,glavna,Ulcinj,06.12.2026 19:20,2.50,51.0,0.00,9.80,6,,0.0,1030.2
+02LKOT20,klimatološka,Luka Kotor,06.12.2026 18:46,6.20,36.0,,6.70,,10.30,,1032.3
+02CRKV30,klimatološka,Crkvice,06.12.2026 19:00,-5.41,66.7,,,,,,
+02PLJV10,glavna,Pljevlja,06.12.2026 19:20,-4.30,72.0,0.00,0.40,32,,0.0,942.5
+02NIKS10,glavna,Nikšić,06.12.2026 19:20,-2.00,47.0,0.00,3.30,32,,0.0,953.8
+02DDOB30,klimatološka,Donja Dobrilovina,06.12.2026 19:00,-4.87,81.8,,,,,,
+02ZBLJ10,glavna,Žabljak,06.12.2026 19:20,-10.20,90.0,0.00,1.60,2,,0.0,864.4
+02BIST20,klimatološka,Bistrica,06.12.2026 19:00,-4.50,66.4,0.00,6.00,2,7.80,0.6,
+02POSC30,klimatološka,Pošćenje,06.12.2026 19:00,-6.81,83.1,,,,,,
+02HNOV10,glavna,Herceg Novi,06.12.2026 19:10,3.50,52.0,0.00,1.70,24,,0.0,1024.2
