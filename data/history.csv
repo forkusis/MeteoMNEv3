@@ -158385,3 +158385,18 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ZBLJ10,glavna,Žabljak,06.12.2026 10:50,-9.60,90.0,0.00,0.70,30,,107.3,864.2
 02NIKS10,glavna,Nikšić,06.12.2026 10:50,2.00,43.0,0.00,7.40,2,,431.4,952.6
 02PDGR10,glavna,Podgorica,06.12.2026 10:50,6.00,37.0,0.00,5.30,2,,404.6,1024.2
+02MAMO30,klimatološka,Manastir Morača,06.12.2026 11:00,3.67,47.7,,,,,,
+02DANL20,klimatološka,Danilovgrad,06.12.2026 11:00,11.60,,0.00,,,,,
+02MOKR30,klimatološka,Mokro,06.12.2026 11:00,-4.84,70.9,,,,,,
+02STAB30,klimatološka,Stabna,06.12.2026 11:00,-2.35,67.8,,,,,,
+02KOLS10,glavna,Kolašin,06.12.2026 11:00,-5.50,78.0,0.00,3.90,30,,176.3,921.8
+02NIKS10,glavna,Nikšić,06.12.2026 11:00,1.90,39.0,0.00,4.20,2,,438.5,952.5
+02PDGR10,glavna,Podgorica,06.12.2026 11:00,6.10,37.0,0.00,5.00,2,,412.4,1024.1
+02MATE30,klimatološka,Matesevo,06.12.2026 11:00,-5.45,78.8,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,06.12.2026 10:31,10.20,33.0,,7.10,,12.80,,1030.9
+02NJGV30,klimatološka,Njegovuđa,06.12.2026 11:00,-9.38,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,06.12.2026 11:00,-9.60,90.0,0.00,2.00,30,,112.3,864.1
+02VELK30,klimatološka,Velika,06.12.2026 11:00,-5.20,92.4,,,,,,
+02VIRP20,klimatološka,Virpazar,06.12.2026 11:00,6.90,39.0,0.00,,,,,
+02CTNJ10,glavna,Cetinje,06.12.2026 10:50,2.30,53.0,0.00,0.80,18,,202.7,952.9
+02PLJV10,glavna,Pljevlja,06.12.2026 11:00,-4.50,74.0,0.00,0.40,2,,61.9,942.2
