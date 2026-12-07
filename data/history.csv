@@ -159385,3 +159385,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,07.12.2026 03:16,4.90,35.0,,4.10,,11.60,,1033.6
 02ULCN10,glavna,Ulcinj,07.12.2026 03:50,2.10,47.0,0.00,11.30,6,,0.3,1031.1
 02PLJV10,glavna,Pljevlja,07.12.2026 03:50,-4.70,72.0,0.00,0.30,26,,0.3,942.2
+02ZBLJ10,glavna,Žabljak,07.12.2026 04:00,-10.40,89.0,0.00,0.30,28,,0.0,864.3
+02CTNJ10,glavna,Cetinje,07.12.2026 03:50,-8.80,86.0,0.00,0.50,32,,1.0,954.5
+02KOLS10,glavna,Kolašin,07.12.2026 04:00,-5.60,75.0,0.00,3.30,6,,0.3,921.9
+02VELK30,klimatološka,Velika,07.12.2026 04:00,-7.14,94.7,,,,,,
+02BAR010,glavna,Bar,07.12.2026 04:00,3.60,37.0,0.00,8.80,6,13.10,0.6,1030.1
+02PLJV10,glavna,Pljevlja,07.12.2026 04:00,-4.70,72.0,0.00,0.00,26,,0.0,942.3
+02SCPO30,klimatološka,Šćepan Polje,07.12.2026 04:00,-2.94,90.8,,,,,,
+02MOKR30,klimatološka,Mokro,07.12.2026 04:00,-6.53,70.3,,,,,,
+02DANL20,klimatološka,Danilovgrad,07.12.2026 04:00,1.50,,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,07.12.2026 03:31,4.50,36.0,,6.90,,14.40,,1033.1
+02ULCN10,glavna,Ulcinj,07.12.2026 04:00,2.40,47.0,0.00,9.00,4,,0.1,1031.0
+02VIRP20,klimatološka,Virpazar,07.12.2026 04:00,-3.70,84.0,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,07.12.2026 04:00,-6.66,81.1,,,,,,
+02PDGR10,glavna,Podgorica,07.12.2026 04:00,2.80,41.0,0.00,6.00,2,,0.7,1026.0
+02STAB30,klimatološka,Stabna,07.12.2026 04:00,-4.43,70.2,,,,,,
+02STIT30,klimatološka,Štitarica,07.12.2026 04:00,-6.22,87.4,,,,,,
+02MATE30,klimatološka,Matesevo,07.12.2026 04:00,-6.06,71.6,0.00,,,,,
+02NJGV30,klimatološka,Njegovuđa,07.12.2026 04:00,-9.71,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,07.12.2026 03:50,1.30,52.0,0.00,1.00,22,,0.1,1025.1
+02NIKS10,glavna,Nikšić,07.12.2026 04:00,-2.50,50.0,0.00,7.40,32,,0.2,954.0
+02MAMO30,klimatološka,Manastir Morača,07.12.2026 04:00,-1.98,67.8,,,,,,
