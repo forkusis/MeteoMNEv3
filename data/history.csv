@@ -159319,3 +159319,21 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,07.12.2026 02:16,5.60,31.0,,7.50,,11.20,,1033.5
 02PLJV10,glavna,Pljevlja,07.12.2026 02:50,-4.60,73.0,0.00,0.30,32,,0.0,942.4
 02PDGR10,glavna,Podgorica,07.12.2026 02:50,3.00,40.0,0.00,10.90,2,,0.4,1025.9
+02MAMO30,klimatološka,Manastir Morača,07.12.2026 03:00,-2.09,66.0,,,,,,
+02MOKR30,klimatološka,Mokro,07.12.2026 03:00,-6.65,70.5,,,,,,
+02DANL20,klimatološka,Danilovgrad,07.12.2026 03:00,0.40,,0.00,,,,,
+02BAR010,glavna,Bar,07.12.2026 03:00,3.70,36.0,0.00,4.00,6,,0.4,1030.1
+02STAB30,klimatološka,Stabna,07.12.2026 03:00,-5.96,79.3,,,,,,
+02HNOV10,glavna,Herceg Novi,07.12.2026 02:50,1.60,51.0,0.00,1.40,24,,0.1,1025.2
+02ULCN10,glavna,Ulcinj,07.12.2026 03:00,2.30,50.0,0.00,8.70,6,,0.1,1031.2
+02NIKS10,glavna,Nikšić,07.12.2026 03:00,-2.60,50.0,0.00,3.50,32,,0.1,954.2
+02ZBLJ10,glavna,Žabljak,07.12.2026 03:00,-10.40,89.0,0.00,0.40,28,,0.0,864.5
+02PLJV10,glavna,Pljevlja,07.12.2026 03:00,-4.60,73.0,0.00,0.20,22,,0.0,942.3
+02VIRP20,klimatološka,Virpazar,07.12.2026 03:00,-3.10,81.0,0.00,,,,,
+02CTNJ10,glavna,Cetinje,07.12.2026 02:50,-8.10,84.0,0.00,0.00,4,,0.0,954.5
+02LKOT20,klimatološka,Luka Kotor,07.12.2026 02:31,5.50,31.0,,7.30,,10.50,,1033.3
+02VELK30,klimatološka,Velika,07.12.2026 03:00,-7.61,98.2,,,,,,
+02NJGV30,klimatološka,Njegovuđa,07.12.2026 03:00,-9.76,100.0,,,,,,
+02MATE30,klimatološka,Matesevo,07.12.2026 03:00,-6.04,73.1,0.00,,,,,
+02PDGR10,glavna,Podgorica,07.12.2026 03:00,2.90,40.0,0.00,9.10,2,,0.5,1025.9
+02KOLS10,glavna,Kolašin,07.12.2026 03:00,-5.60,74.0,0.00,1.90,4,,0.4,921.9
