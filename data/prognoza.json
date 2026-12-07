@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07T04:01:20.918743+00:00",
+  "updated_at": "2026-12-07T04:16:00.906046+00:00",
   "dani": [
     {
       "naslov": "Ponedjeljak, 07.12.2026.",
-      "azurirano": "06.12.2026. 12:50 CET",
-      "tekst": "U južnim i centralnim predjelima pretežno sunčano, povremeno uz slabu i umjerenu oblačnost. Na sjeveru, ujutru umjeren do jak mraz i povećana oblačnost, tokom dana sunčani intervali i uglavnom suvo. Vjetar slab do umjeren, ponegdje i pojačan, prvenstveno na jugoistoku, najčešće sjeverni i sjeveroistočni. Jutarnja temperatura vazduha od -12 do 5, najviša dnevna od -4 do 12 stepeni.",
+      "azurirano": "07.12.2026. 05:01 CET",
+      "tekst": "U južnim i centralnim predjelima sunčano, povremeno uz slabu ili umjerenu oblačnost. Na sjeveru prijepodne povećana oblačnost ili magla, tokom dana sunčani periodi. Vjetar sjeverni i sjeveroistočni, mjestimično umjeren do jak, sredinom dana će oslabiti. Najviša dnevna temperatura vazduha od -4 do 12 stepeni.",
       "podgorica": "Podgorica: Pretežno sunčano, uz slab do umjeren razvoj oblačnosti. Vjetar uglavnom slab do umjeren, promjenljivog smjera. Jutarnja temperatura vazduha oko 20, najviša dnevna oko 33 stepena."
     },
     {
@@ -16,8 +16,8 @@
   ],
   "pomorci": {
     "naslov": "Za pomorce",
-    "azurirano": "06.12.2026. 13:40 CET",
-    "tekst": "UPOZORENJE: Mjestimično udari NE vjetra 25 do 55 čvorova, more ponegdje talasasto do jače talasasto. SINOPTIČKA SITUACIJA: Jadran je pod uticajem prostranog anticiklona sa sjevera Evrope. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar dominantno NE i N, 10 do 28, sa udarima mjestimično 25 do 55 čvorova, u drugom dijelu prognostičkog perioda postepeno će slabiti. More 2 do 4, na otvorenom još ponegdje moguće 4-5. Vidljivost 20 km. Pretežno vedro, ponegdje uz slabu i umjerenu oblačnost.Jutarnja temperatura vazduha od 1 do 5, najviša dnevna 10 do 12 stepeni.",
+    "azurirano": "07.12.2026. 05:02 CET",
+    "tekst": "UPOZORENJE: Mjestimično udari NE vjetra 25 do 35 čvorova, more umjereno talasasto do talasasto. SINOPTIČKA SITUACIJA: Jadran je pod uticajem prostranog anticiklona. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar NE i N, 10 do 20, ponegdje sa udarima mjestimično 25 do 35 čvorova, do sredine dana će oslabiti i ponegdje prolazno skrenuti na NW smjer. More 2 do 3, na otvorenom ponegdje moguće 4. Vidljivost 20 km. Vedro, ponegdje uz slabu i umjerenu oblačnost. Najviša dnevna temperatura vazduha od 10 do 12 stepeni.",
     "podgorica": ""
   }
 }
