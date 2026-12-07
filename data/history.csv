@@ -159337,3 +159337,31 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02MATE30,klimatološka,Matesevo,07.12.2026 03:00,-6.04,73.1,0.00,,,,,
 02PDGR10,glavna,Podgorica,07.12.2026 03:00,2.90,40.0,0.00,9.10,2,,0.5,1025.9
 02KOLS10,glavna,Kolašin,07.12.2026 03:00,-5.60,74.0,0.00,1.90,4,,0.4,921.9
+02SCPO30,klimatološka,Šćepan Polje,07.12.2026 03:00,-2.99,92.9,,,,,,
+02NIKS10,glavna,Nikšić,07.12.2026 03:20,-2.50,49.0,0.00,4.60,32,,0.3,954.0
+02IVKO30,klimatološka,Ivanova korita,07.12.2026 03:00,-7.93,60.9,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,07.12.2026 03:00,-2.80,42.3,,,,,,
+02GRAD30,klimatološka,Gradac,07.12.2026 03:00,-4.74,100.0,,,,,,
+02BOAN30,klimatološka,Boan,07.12.2026 03:00,-6.33,83.0,,,,,,
+02BERA20,glavna,Berane,07.12.2026 03:00,-3.71,71.3,0.00,2.00,30,4.50,,952.52
+02DDOB30,klimatološka,Donja Dobrilovina,07.12.2026 03:00,-4.78,80.6,,,,,,
+02KOSA30,klimatološka,Kosanica,07.12.2026 03:00,-8.86,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,07.12.2026 03:10,-8.40,85.0,0.00,0.30,28,,0.1,954.5
+02BIST20,klimatološka,Bistrica,07.12.2026 03:00,-4.50,68.1,0.00,2.60,4,4.40,0.6,
+02PLJV10,glavna,Pljevlja,07.12.2026 03:20,-4.60,72.0,0.00,0.60,32,,0.0,942.3
+02KUKO30,klimatološka,Kučka korita,07.12.2026 03:00,-8.33,66.8,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,07.12.2026 02:46,5.50,29.0,,6.00,,10.30,,1033.4
+02UBLI20,klimatološka,Ubli,07.12.2026 03:00,-1.07,,,,,,,
+02ULCN10,glavna,Ulcinj,07.12.2026 03:20,2.40,49.0,0.00,8.60,6,,0.0,1031.1
+02BPLJ20,klimatološka,Bijelo Polje,07.12.2026 03:00,-3.63,84.1,,,,,0.0,964.24
+02ZBLJ10,glavna,Žabljak,07.12.2026 03:20,-10.40,89.0,0.00,1.30,20,,0.0,864.3
+02STIT30,klimatološka,Štitarica,07.12.2026 03:00,-6.20,86.5,,,,,,
+02BUDV20,klimatološka,Budva,07.12.2026 03:00,6.04,28.1,,,,,0.0,1028.57
+02HNOV10,glavna,Herceg Novi,07.12.2026 03:10,1.50,51.0,0.00,0.70,24,,0.0,1025.1
+02KOVR30,klimatološka,Kovren,07.12.2026 03:00,-7.54,100.0,0.00,,,,,
+02VELM20,klimatološka,Velimlje,07.12.2026 03:00,-9.00,74.1,0.00,0.20,4,0.40,0.0,
+02BAR010,glavna,Bar,07.12.2026 03:20,3.70,36.0,0.00,6.80,6,,0.3,1029.9
+02KOLS10,glavna,Kolašin,07.12.2026 03:20,-5.60,75.0,0.00,1.80,2,,0.1,921.9
+02PLZN20,klimatološka,Pluzine,07.12.2026 03:00,-4.04,82.7,0.00,8.30,2,15.70,0.0,945.94
+02POSC30,klimatološka,Pošćenje,07.12.2026 03:00,-7.11,81.7,,,,,,
+02PDGR10,glavna,Podgorica,07.12.2026 03:20,2.90,41.0,0.00,5.00,2,,0.5,1025.9
