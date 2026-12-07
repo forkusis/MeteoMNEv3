@@ -159406,3 +159406,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,07.12.2026 03:50,1.30,52.0,0.00,1.00,22,,0.1,1025.1
 02NIKS10,glavna,Nikšić,07.12.2026 04:00,-2.50,50.0,0.00,7.40,32,,0.2,954.0
 02MAMO30,klimatološka,Manastir Morača,07.12.2026 04:00,-1.98,67.8,,,,,,
+02KOSA30,klimatološka,Kosanica,07.12.2026 04:00,-8.86,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,07.12.2026 04:00,-9.20,73.2,0.00,0.90,6,1.70,1.5,
+02HNOV10,glavna,Herceg Novi,07.12.2026 04:10,1.20,63.0,0.00,0.70,22,,0.3,1025.2
+02BIST20,klimatološka,Bistrica,07.12.2026 04:00,-4.50,69.0,0.00,3.50,4,4.90,0.6,
+02IVKO30,klimatološka,Ivanova korita,07.12.2026 04:00,-7.66,56.6,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,07.12.2026 03:46,4.50,36.0,,4.60,,11.90,,1033.4
+02NIKS10,glavna,Nikšić,07.12.2026 04:20,-2.40,50.0,0.00,3.10,4,,0.0,954.1
+02BPLJ20,klimatološka,Bijelo Polje,07.12.2026 04:00,-3.73,84.4,,,,,0.0,964.26
+02DDOB30,klimatološka,Donja Dobrilovina,07.12.2026 04:00,-4.88,82.4,,,,,,
+02KOVR30,klimatološka,Kovren,07.12.2026 04:00,-7.46,100.0,0.00,,,,,
+02PDGR10,glavna,Podgorica,07.12.2026 04:20,2.90,40.0,0.00,4.00,32,,0.3,1026.1
+02GRAD30,klimatološka,Gradac,07.12.2026 04:00,-4.85,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,07.12.2026 04:00,-9.19,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,07.12.2026 04:00,-1.45,,,,,,,
+02KOLS10,glavna,Kolašin,07.12.2026 04:20,-5.60,73.0,0.00,5.30,2,,0.5,921.9
+02PLJV10,glavna,Pljevlja,07.12.2026 04:20,-4.70,71.0,0.00,0.40,26,,0.0,942.3
+02CTNJ10,glavna,Cetinje,07.12.2026 04:10,-9.00,87.0,0.00,0.50,16,,0.1,954.4
+02ZBLJ10,glavna,Žabljak,07.12.2026 04:20,-10.40,88.0,0.00,1.10,26,,1.4,864.4
+02PLZN20,klimatološka,Pluzine,07.12.2026 04:00,-3.87,85.5,0.00,9.30,30,16.30,0.0,945.83
+02CRKV30,klimatološka,Crkvice,07.12.2026 04:00,-3.55,51.5,,,,,,
+02BAR010,glavna,Bar,07.12.2026 04:20,3.50,38.0,0.00,6.00,6,,0.6,1030.1
+02KUKO30,klimatološka,Kučka korita,07.12.2026 04:00,-7.15,53.8,0.00,,,,,
+02BUDV20,klimatološka,Budva,07.12.2026 04:00,4.53,31.5,,,,,0.0,1028.55
+02BERA20,glavna,Berane,07.12.2026 04:00,-3.79,73.3,0.00,1.80,30,3.70,,952.56
+02BOAN30,klimatološka,Boan,07.12.2026 04:00,-6.31,83.0,,,,,,
+02ULCN10,glavna,Ulcinj,07.12.2026 04:20,2.20,49.0,0.00,6.60,4,,0.0,1031.1
