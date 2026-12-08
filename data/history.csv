@@ -161317,3 +161317,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ULCN10,glavna,Ulcinj,08.12.2026 10:50,7.60,49.0,0.00,4.20,6,,427.3,1029.2
 02PLJV10,glavna,Pljevlja,08.12.2026 10:50,-5.40,75.0,0.00,1.10,18,,383.7,937.7
 02LKOT20,klimatološka,Luka Kotor,08.12.2026 10:16,7.40,55.0,,0.50,,1.20,,1031.8
+02NIKS10,glavna,Nikšić,08.12.2026 11:00,6.40,32.0,0.00,0.90,18,,408.8,950.7
+02MOKR30,klimatološka,Mokro,08.12.2026 11:00,-0.54,56.2,,,,,,
+02ZBLJ10,glavna,Žabljak,08.12.2026 11:00,0.80,41.0,0.00,1.10,10,,297.7,860.9
+02VIRP20,klimatološka,Virpazar,08.12.2026 11:00,4.90,59.0,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,08.12.2026 11:00,-0.42,63.8,,,,,,
+02MAMO30,klimatološka,Manastir Morača,08.12.2026 11:00,4.87,47.7,,,,,,
+02LKOT20,klimatološka,Luka Kotor,08.12.2026 10:31,6.90,58.0,,0.70,,1.20,,1031.7
+02STAB30,klimatološka,Stabna,08.12.2026 11:00,-3.29,83.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,08.12.2026 11:00,7.20,,0.00,,,,,
+02PLJV10,glavna,Pljevlja,08.12.2026 11:00,-4.90,72.0,0.00,1.60,18,,385.9,937.5
+02KOLS10,glavna,Kolašin,08.12.2026 11:00,-2.90,71.0,0.00,1.90,4,,54.7,918.1
+02STIT30,klimatološka,Štitarica,08.12.2026 11:00,-4.22,96.9,,,,,,
+02MATE30,klimatološka,Matesevo,08.12.2026 11:00,-1.92,67.8,0.00,,,,,
+02HNOV10,glavna,Herceg Novi,08.12.2026 10:50,9.90,55.0,0.00,0.50,10,,405.0,1023.9
+02VELK30,klimatološka,Velika,08.12.2026 11:00,0.33,73.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,08.12.2026 11:00,-4.14,96.0,,,,,,
+02ULCN10,glavna,Ulcinj,08.12.2026 11:00,8.00,47.0,0.00,4.70,6,,436.2,1029.1
+02PDGR10,glavna,Podgorica,08.12.2026 11:00,6.20,47.0,0.00,0.30,18,,385.9,1023.0
+02CTNJ10,glavna,Cetinje,08.12.2026 10:50,2.80,53.0,0.00,0.50,16,,188.1,951.7
+02BAR010,glavna,Bar,08.12.2026 11:00,10.30,63.0,0.00,1.30,20,,258.2,1028.4
+02NJGV30,klimatološka,Njegovuđa,08.12.2026 11:00,-0.52,77.1,,,,,,
