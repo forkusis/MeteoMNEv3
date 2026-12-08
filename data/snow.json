@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T06:01:19.630791+00:00",
-  "mjerenje_labela": "Ponedjeljak, 07.12.2026. 7h",
+  "updated_at": "2026-12-08T06:39:27.611524+00:00",
+  "mjerenje_labela": "Utorak, 08.12.2026. Visina snijega u    7h (cm)",
   "stations": [
     {
       "naziv": "Kolašin",
@@ -8,7 +8,7 @@
     },
     {
       "naziv": "Pljevlja",
-      "vrijednost": 3.0
+      "vrijednost": 2.0
     },
     {
       "naziv": "Žabljak",

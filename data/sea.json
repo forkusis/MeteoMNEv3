@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08T06:01:19.630629+00:00",
-  "mjerenje_labela": "Ponedjeljak, 07.12.2026. u   13h",
+  "updated_at": "2026-12-08T06:39:27.611141+00:00",
+  "mjerenje_labela": "Utorak, 08.12.2026. Temperatura mora u    7h (°C)",
   "stations": [
     {
       "naziv": "Herceg Novi",
-      "vrijednost": 17.0
+      "vrijednost": 15.0
     },
     {
       "naziv": "Bar",
@@ -12,7 +12,7 @@
     },
     {
       "naziv": "Ulcinj",
-      "vrijednost": 15.0
+      "vrijednost": 14.0
     }
   ]
 }
