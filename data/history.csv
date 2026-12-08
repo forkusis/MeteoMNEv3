@@ -161400,3 +161400,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02MATE30,klimatološka,Matesevo,08.12.2026 12:00,1.28,52.6,0.00,,,,,
 02ZBLJ10,glavna,Žabljak,08.12.2026 12:00,2.60,39.0,0.00,1.40,6,,456.5,860.3
 02NJGV30,klimatološka,Njegovuđa,08.12.2026 12:00,0.60,76.6,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,08.12.2026 12:00,-2.41,68.6,,,,,252.31,958.88
+02LKOT20,klimatološka,Luka Kotor,08.12.2026 11:46,6.40,62.0,,1.90,,2.60,,1030.6
+02VELM20,klimatološka,Velimlje,08.12.2026 12:00,7.40,30.0,0.00,1.00,32,1.50,434.0,
+02ZBLJ10,glavna,Žabljak,08.12.2026 12:20,4.60,41.0,0.00,2.10,30,,455.5,860.1
+02HNOV10,glavna,Herceg Novi,08.12.2026 12:10,10.80,54.0,0.00,1.60,10,,81.0,1023.1
+02PLJV10,glavna,Pljevlja,08.12.2026 12:20,-2.20,68.0,0.00,1.40,18,2.80,403.5,936.1
+02UBLI20,klimatološka,Ubli,08.12.2026 12:00,5.66,,,,,,,
+02IVKO30,klimatološka,Ivanova korita,08.12.2026 12:00,1.60,77.7,0.00,,,,,
+02ULCN10,glavna,Ulcinj,08.12.2026 12:20,9.60,41.0,0.00,3.10,8,,443.0,1028.2
+02DDOB30,klimatološka,Donja Dobrilovina,08.12.2026 12:00,-6.90,100.0,,,,,,
+02BAR010,glavna,Bar,08.12.2026 12:20,10.10,63.0,0.00,2.10,20,,341.7,1027.7
+02KOSA30,klimatološka,Kosanica,08.12.2026 12:00,-0.51,79.3,,,,,,
+02KUKO30,klimatološka,Kučka korita,08.12.2026 12:00,5.71,32.3,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,08.12.2026 12:00,3.43,80.2,,,,,,
+02BERA20,glavna,Berane,08.12.2026 12:00,-1.41,65.4,0.00,0.70,24,2.00,,947.27
+02CTNJ10,glavna,Cetinje,08.12.2026 12:10,6.60,41.0,0.00,0.90,8,,414.2,950.6
+02PDGR10,glavna,Podgorica,08.12.2026 12:20,7.50,42.0,0.00,2.40,16,3.00,393.3,1021.9
+02BUDV20,klimatološka,Budva,08.12.2026 12:00,10.61,75.5,,,,,97.95,1026.91
+02SCPO30,klimatološka,Šćepan Polje,08.12.2026 12:00,-2.73,90.8,,,,,,
+02GRAD30,klimatološka,Gradac,08.12.2026 12:00,-1.86,75.6,,,,,,
+02KOLS10,glavna,Kolašin,08.12.2026 12:20,-0.30,61.0,0.00,0.80,6,,42.1,916.9
+02POSC30,klimatološka,Pošćenje,08.12.2026 12:00,1.95,53.9,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,08.12.2026 12:00,5.41,41.3,,,,,,
+02STIT30,klimatološka,Štitarica,08.12.2026 12:00,-2.79,80.7,,,,,,
+02NIKS10,glavna,Nikšić,08.12.2026 12:20,8.50,27.0,0.00,2.60,20,,426.4,949.7
+02BOAN30,klimatološka,Boan,08.12.2026 12:00,2.78,46.4,,,,,,
+02BIST20,klimatološka,Bistrica,08.12.2026 12:00,-3.20,73.0,0.00,1.60,20,2.20,276.9,
