@@ -161866,3 +161866,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,09.12.2026 12:40,2.10,71.0,0.00,0.80,16,,221.4,930.1
 02KOLS10,glavna,Kolašin,09.12.2026 12:40,3.70,60.0,0.00,2.80,4,,201.5,911.7
 02PDGR10,glavna,Podgorica,09.12.2026 12:40,9.70,44.0,0.00,1.80,16,,364.9,1016.3
+02LKOT20,klimatološka,Luka Kotor,09.12.2026 12:31,8.20,73.0,,1.80,,2.40,,1024.7
+02DDOB30,klimatološka,Donja Dobrilovina,09.12.2026 13:00,1.46,84.0,,,,,,
+02PDGR10,glavna,Podgorica,09.12.2026 13:00,10.00,45.0,0.00,1.20,14,,385.7,1016.0
+02ULCN10,glavna,Ulcinj,09.12.2026 13:00,10.70,57.0,0.00,2.80,8,,391.0,1022.0
+02KOSA30,klimatološka,Kosanica,09.12.2026 13:00,2.00,92.6,,,,,,
+02ZBLJ10,glavna,Žabljak,09.12.2026 13:00,2.40,56.0,0.00,1.30,26,,180.1,855.4
+02IVKO30,klimatološka,Ivanova korita,09.12.2026 13:00,1.85,86.7,0.00,,,,,
+02CTNJ10,glavna,Cetinje,09.12.2026 13:00,8.00,55.0,0.00,1.10,8,,248.4,945.7
+02BPLJ20,klimatološka,Bijelo Polje,09.12.2026 13:00,1.01,70.9,,,,,170.41,952.26
+02HNOV10,glavna,Herceg Novi,09.12.2026 13:00,12.00,67.0,0.00,1.30,6,,154.0,1017.0
+02MAMO30,klimatološka,Manastir Morača,09.12.2026 13:00,10.83,41.0,,,,,,
+02GRAD30,klimatološka,Gradac,09.12.2026 13:00,3.36,81.8,,,,,,
+02KOLS10,glavna,Kolašin,09.12.2026 13:00,3.50,62.0,0.00,2.30,4,,162.0,911.5
+02VIRP20,klimatološka,Virpazar,09.12.2026 13:00,7.90,54.0,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,09.12.2026 13:00,4.52,100.0,,,,,,
+02BOAN30,klimatološka,Boan,09.12.2026 13:00,6.46,53.9,,,,,,
+02DANL20,klimatološka,Danilovgrad,09.12.2026 13:00,9.90,,0.00,,,,,
+02NIKS10,glavna,Nikšić,09.12.2026 13:00,7.00,39.0,0.00,3.90,14,,344.5,944.7
+02VELM20,klimatološka,Velimlje,09.12.2026 13:00,6.20,59.0,0.00,2.60,22,3.60,153.6,
+02BERA20,glavna,Berane,09.12.2026 13:00,2.04,66.3,0.00,0.50,22,1.10,,941.04
+02BIST20,klimatološka,Bistrica,09.12.2026 13:00,2.30,66.4,0.00,0.70,14,1.40,185.0,
+02PLJV10,glavna,Pljevlja,09.12.2026 13:00,3.00,68.0,0.00,0.40,8,,187.9,929.8
+02KUKO30,klimatološka,Kučka korita,09.12.2026 13:00,3.96,49.8,0.00,,,,,
+02BAR010,glavna,Bar,09.12.2026 13:00,12.80,62.0,0.00,1.50,18,,342.3,1021.5
+02GOBU30,klimatološka,Gornja Bukovica,09.12.2026 13:00,3.54,61.1,,,,,,
