@@ -162617,3 +162617,14 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02DDOB30,klimatološka,Donja Dobrilovina,10.12.2026 00:00,0.34,100.0,,,,,,
 02GRAD30,klimatološka,Gradac,10.12.2026 00:00,-1.84,100.0,,,,,,
 02DANL20,klimatološka,Danilovgrad,10.12.2026 00:00,3.30,,0.18,,,,,
+02BUDV20,klimatološka,Budva,10.12.2026 00:00,9.41,97.4,,,,,0.0,1015.82
+02LKOT20,klimatološka,Luka Kotor,09.12.2026 23:36,7.10,96.0,,1.00,,2.20,,1020.7
+02MOKR30,klimatološka,Mokro,10.12.2026 00:00,0.85,90.5,,,,,,
+02NJGV30,klimatološka,Njegovuđa,10.12.2026 00:00,0.09,99.4,,,,,,
+02STIT30,klimatološka,Štitarica,10.12.2026 00:00,1.39,98.2,,,,,,
+02VELK30,klimatološka,Velika,10.12.2026 00:00,0.33,95.3,,,,,,
+02STAB30,klimatološka,Stabna,10.12.2026 00:00,3.17,94.2,,,,,,
+02MATE30,klimatološka,Matesevo,10.12.2026 00:00,-0.12,90.4,0.00,,,,,
+02SCPO30,klimatološka,Šćepan Polje,10.12.2026 00:00,-0.09,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,10.12.2026 00:00,-0.60,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,10.12.2026 00:00,2.80,,,,,,,
