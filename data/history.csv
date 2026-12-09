@@ -161931,3 +161931,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,09.12.2026 13:16,8.40,70.0,,1.80,,2.30,,1024.2
 02NIKS10,glavna,Nikšić,09.12.2026 13:40,7.00,43.0,0.00,4.60,14,,207.4,944.3
 02ULCN10,glavna,Ulcinj,09.12.2026 13:40,10.60,61.0,0.00,2.70,8,,126.5,1021.7
+02PLJV10,glavna,Pljevlja,09.12.2026 14:00,3.20,69.0,0.00,1.50,18,,146.4,929.0
+02KUKO30,klimatološka,Kučka korita,09.12.2026 14:00,3.29,51.5,0.00,,,,,
+02BOAN30,klimatološka,Boan,09.12.2026 14:00,5.66,59.1,,,,,,
+02GRAD30,klimatološka,Gradac,09.12.2026 14:00,3.49,85.2,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,09.12.2026 14:00,2.46,80.6,,,,,,
+02PLZN20,klimatološka,Pluzine,09.12.2026 14:00,4.55,79.9,0.00,0.80,4,1.40,223.61,934.17
+02ZBLJ10,glavna,Žabljak,09.12.2026 14:00,3.20,55.0,0.00,2.30,26,,272.6,854.6
+02KOLS10,glavna,Kolašin,09.12.2026 14:00,4.10,62.0,0.00,1.70,6,,133.3,910.8
+02BPLJ20,klimatološka,Bijelo Polje,09.12.2026 14:00,1.58,68.7,,,,,125.76,951.42
+02NIKS10,glavna,Nikšić,09.12.2026 14:00,6.30,45.0,0.00,5.20,14,,187.6,944.2
+02GOBU30,klimatološka,Gornja Bukovica,09.12.2026 14:00,3.57,64.1,,,,,,
+02BERA20,glavna,Berane,09.12.2026 14:00,3.42,61.0,0.00,0.50,22,1.30,,940.17
+02VIRP20,klimatološka,Virpazar,09.12.2026 14:00,8.10,50.0,0.00,,,,,
+02ULCN10,glavna,Ulcinj,09.12.2026 14:00,10.20,62.0,0.00,2.30,8,,105.6,1021.5
+02PDGR10,glavna,Podgorica,09.12.2026 14:00,10.10,45.0,0.00,0.60,18,,255.6,1015.4
+02MAMO30,klimatološka,Manastir Morača,09.12.2026 14:00,9.39,45.3,,,,,,
+02CTNJ10,glavna,Cetinje,09.12.2026 14:00,7.50,61.0,0.00,0.50,2,,103.5,945.1
+02CRKV30,klimatološka,Crkvice,09.12.2026 14:00,3.72,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,09.12.2026 13:31,8.00,72.0,,1.40,,2.20,,1024.1
+02BAR010,glavna,Bar,09.12.2026 14:00,12.60,63.0,0.00,1.90,20,,244.8,1020.9
+02KOSA30,klimatološka,Kosanica,09.12.2026 14:00,3.18,88.2,,,,,,
+02VELM20,klimatološka,Velimlje,09.12.2026 14:00,8.00,59.2,0.00,2.70,24,3.50,369.5,
+02BIST20,klimatološka,Bistrica,09.12.2026 14:00,2.70,64.8,0.00,1.50,16,1.90,104.2,
+02HNOV10,glavna,Herceg Novi,09.12.2026 14:00,11.70,69.0,0.00,1.20,8,,126.5,1016.4
+02IVKO30,klimatološka,Ivanova korita,09.12.2026 14:00,1.42,91.7,0.00,,,,,
