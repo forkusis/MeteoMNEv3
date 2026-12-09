@@ -162195,3 +162195,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02BAR010,glavna,Bar,09.12.2026 17:40,9.40,74.0,0.00,1.40,6,,0.6,1019.5
 02LKOT20,klimatološka,Luka Kotor,09.12.2026 17:16,7.90,77.0,,0.70,,1.20,,1022.8
 02ULCN10,glavna,Ulcinj,09.12.2026 17:40,6.10,80.0,0.00,0.60,30,,0.0,1020.1
+02PDGR10,glavna,Podgorica,09.12.2026 18:00,4.60,74.0,0.00,0.20,30,,0.2,1014.5
+02BAR010,glavna,Bar,09.12.2026 18:00,9.40,75.0,0.00,1.30,8,,1.0,1019.5
+02VELM20,klimatološka,Velimlje,09.12.2026 18:00,1.10,84.1,0.00,0.40,28,0.60,0.0,
+02GOBU30,klimatološka,Gornja Bukovica,09.12.2026 18:00,-1.43,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,09.12.2026 18:00,0.22,100.0,,,,,,
+02PLZN20,klimatološka,Pluzine,09.12.2026 18:00,3.11,100.0,0.00,0.90,14,1.80,0.0,933.0
+02CTNJ10,glavna,Cetinje,09.12.2026 18:00,-0.30,88.0,0.00,0.10,10,,0.2,944.6
+02IVKO30,klimatološka,Ivanova korita,09.12.2026 18:00,0.40,96.3,0.00,,,,,
+02PLJV10,glavna,Pljevlja,09.12.2026 18:00,1.10,83.0,0.00,0.60,30,,0.7,927.1
+02KUKO30,klimatološka,Kučka korita,09.12.2026 18:00,-3.14,85.2,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,09.12.2026 18:00,-0.38,86.6,,,,,0.0,949.46
+02GRAD30,klimatološka,Gradac,09.12.2026 18:00,-0.01,100.0,,,,,,
+02VIRP20,klimatološka,Virpazar,09.12.2026 18:00,3.80,79.0,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,09.12.2026 18:00,0.81,85.5,,,,,,
+02LKOT20,klimatološka,Luka Kotor,09.12.2026 17:31,7.90,82.0,,0.50,,1.40,,1022.5
+02BOAN30,klimatološka,Boan,09.12.2026 18:00,0.15,90.8,,,,,,
+02ULCN10,glavna,Ulcinj,09.12.2026 18:00,5.50,82.0,0.00,1.10,2,,0.2,1020.0
+02DDOB30,klimatološka,Donja Dobrilovina,09.12.2026 18:00,-0.51,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,09.12.2026 18:00,0.47,97.0,,,,,,
+02NIKS10,glavna,Nikšić,09.12.2026 18:00,3.30,60.0,0.00,3.70,12,,0.0,943.5
+02HNOV10,glavna,Herceg Novi,09.12.2026 18:00,9.10,87.0,0.00,0.00,26,,0.0,1014.9
+02BIST20,klimatološka,Bistrica,09.12.2026 18:00,-0.20,84.8,0.00,0.60,24,0.80,0.6,
+02KOLS10,glavna,Kolašin,09.12.2026 18:00,-0.40,78.0,0.00,0.50,20,,0.1,910.0
+02BERA20,glavna,Berane,09.12.2026 18:00,-0.45,82.5,0.00,0.60,8,0.90,,938.6
+02ZBLJ10,glavna,Žabljak,09.12.2026 18:00,-0.60,74.0,0.00,0.60,18,,1.1,853.4
