@@ -161956,3 +161956,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02BIST20,klimatološka,Bistrica,09.12.2026 14:00,2.70,64.8,0.00,1.50,16,1.90,104.2,
 02HNOV10,glavna,Herceg Novi,09.12.2026 14:00,11.70,69.0,0.00,1.20,8,,126.5,1016.4
 02IVKO30,klimatološka,Ivanova korita,09.12.2026 14:00,1.42,91.7,0.00,,,,,
+02NJGV30,klimatološka,Njegovuđa,09.12.2026 14:00,3.74,68.7,,,,,,
+02BUDV20,klimatološka,Budva,09.12.2026 14:00,12.15,72.1,,,,,175.57,1020.12
+02MOKR30,klimatološka,Mokro,09.12.2026 14:00,5.19,51.7,,,,,,
+02CTNJ10,glavna,Cetinje,09.12.2026 14:10,6.80,61.0,0.00,0.30,18,,103.7,945.1
+02POSC30,klimatološka,Pošćenje,09.12.2026 14:00,4.83,58.8,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,09.12.2026 14:00,3.33,80.1,,,,,,
+02KOLS10,glavna,Kolašin,09.12.2026 14:10,3.90,61.0,0.00,1.60,4,,122.6,910.7
+02ULCN10,glavna,Ulcinj,09.12.2026 14:10,10.10,62.0,0.00,1.70,8,,132.2,1021.4
+02UBLI20,klimatološka,Ubli,09.12.2026 14:00,6.93,,,,,,,
+02PDGR10,glavna,Podgorica,09.12.2026 14:10,10.50,45.0,0.00,1.60,10,,242.1,1015.2
+02LKOT20,klimatološka,Luka Kotor,09.12.2026 13:46,8.30,72.0,,0.00,,0.70,,1023.9
+02MATE30,klimatološka,Matesevo,09.12.2026 14:00,5.31,54.5,0.00,,,,,
+02STIT30,klimatološka,Štitarica,09.12.2026 14:00,1.57,79.7,,,,,,
+02DANL20,klimatološka,Danilovgrad,09.12.2026 14:00,9.00,,0.00,,,,,
+02VELK30,klimatološka,Velika,09.12.2026 14:00,3.56,70.0,,,,,,
+02HNOV10,glavna,Herceg Novi,09.12.2026 14:10,11.80,69.0,0.00,1.40,6,,127.7,1016.3
+02BAR010,glavna,Bar,09.12.2026 14:10,12.70,64.0,0.00,1.50,18,,232.6,1020.7
+02NIKS10,glavna,Nikšić,09.12.2026 14:10,5.90,46.0,0.00,5.60,14,,174.4,944.1
+02ZBLJ10,glavna,Žabljak,09.12.2026 14:10,3.30,55.0,0.00,1.20,26,,225.4,854.6
+02PLJV10,glavna,Pljevlja,09.12.2026 14:10,3.20,69.0,0.00,0.90,14,,128.4,929.0
+02STAB30,klimatološka,Stabna,09.12.2026 14:00,3.53,74.7,,,,,,
