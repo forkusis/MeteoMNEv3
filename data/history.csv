@@ -161801,3 +161801,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ZBLJ10,glavna,Žabljak,09.12.2026 11:40,2.40,56.0,0.00,2.30,28,,448.6,855.9
 02CTNJ10,glavna,Cetinje,09.12.2026 11:40,7.00,56.0,0.00,0.70,12,,378.7,946.4
 02ULCN10,glavna,Ulcinj,09.12.2026 11:40,10.60,58.0,0.00,4.40,8,,443.2,1022.8
+02BAR010,glavna,Bar,09.12.2026 12:00,12.20,61.0,0.00,1.80,20,,174.0,1022.0
+02VIRP20,klimatološka,Virpazar,09.12.2026 12:00,9.50,50.0,0.00,,,,,
+02BERA20,glavna,Berane,09.12.2026 12:00,1.18,70.3,0.00,0.60,22,1.80,,941.94
+02BOAN30,klimatološka,Boan,09.12.2026 12:00,6.11,57.7,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,09.12.2026 12:00,0.31,95.6,,,,,,
+02NIKS10,glavna,Nikšić,09.12.2026 12:00,7.20,43.0,0.00,2.10,14,,435.1,945.4
+02BIST20,klimatološka,Bistrica,09.12.2026 12:00,2.00,69.5,0.00,0.80,20,1.40,208.0,
+02KOLS10,glavna,Kolašin,09.12.2026 12:00,2.20,65.0,0.00,1.60,4,,154.8,912.1
+02GOBU30,klimatološka,Gornja Bukovica,09.12.2026 12:00,4.55,58.3,,,,,,
+02KOSA30,klimatološka,Kosanica,09.12.2026 12:00,2.42,87.2,,,,,,
+02CTNJ10,glavna,Cetinje,09.12.2026 12:00,6.80,59.0,0.00,1.40,10,,386.4,946.2
+02PLJV10,glavna,Pljevlja,09.12.2026 12:00,1.90,72.0,0.00,1.60,18,2.10,237.5,930.7
+02BPLJ20,klimatološka,Bijelo Polje,09.12.2026 12:00,0.10,75.2,,,,,161.94,953.28
+02CRKV30,klimatološka,Crkvice,09.12.2026 12:00,4.14,100.0,,,,,,
+02GRAD30,klimatološka,Gradac,09.12.2026 12:00,2.21,81.3,,,,,,
+02MAMO30,klimatološka,Manastir Morača,09.12.2026 12:00,8.87,44.7,,,,,,
+02ULCN10,glavna,Ulcinj,09.12.2026 12:00,10.30,56.0,0.00,3.50,8,,424.0,1022.7
+02VELM20,klimatološka,Velimlje,09.12.2026 12:00,7.70,55.1,0.00,2.30,22,3.40,430.3,
+02LKOT20,klimatološka,Luka Kotor,09.12.2026 11:31,8.80,67.0,,0.40,,1.00,,1025.3
+02DANL20,klimatološka,Danilovgrad,09.12.2026 12:00,11.40,,0.00,,,,,
+02IVKO30,klimatološka,Ivanova korita,09.12.2026 12:00,2.90,76.2,0.00,,,,,
+02KUKO30,klimatološka,Kučka korita,09.12.2026 12:00,4.38,47.9,0.00,,,,,
+02ZBLJ10,glavna,Žabljak,09.12.2026 12:00,2.30,58.0,0.00,2.80,26,,210.1,855.9
+02HNOV10,glavna,Herceg Novi,09.12.2026 12:00,11.40,64.0,0.00,1.00,6,,127.8,1017.5
+02PDGR10,glavna,Podgorica,09.12.2026 12:00,9.30,43.0,0.00,0.50,18,,349.7,1016.8
