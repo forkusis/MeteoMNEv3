@@ -162063,3 +162063,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02KOLS10,glavna,Kolašin,09.12.2026 15:40,2.70,67.0,0.00,0.20,14,,27.6,910.2
 02PLJV10,glavna,Pljevlja,09.12.2026 15:40,2.70,73.0,0.00,0.30,2,,24.9,928.1
 02LKOT20,klimatološka,Luka Kotor,09.12.2026 15:16,8.80,79.0,,0.90,,1.50,,1023.3
+02LKOT20,klimatološka,Luka Kotor,09.12.2026 15:31,8.30,79.0,,1.50,,2.00,,1023.2
+02BAR010,glavna,Bar,09.12.2026 16:00,10.70,72.0,0.00,0.20,16,,7.2,1020.0
+02IVKO30,klimatološka,Ivanova korita,09.12.2026 16:00,0.48,93.9,0.00,,,,,
+02BOAN30,klimatološka,Boan,09.12.2026 16:00,3.77,66.9,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,09.12.2026 16:00,1.35,77.0,,,,,,
+02KOSA30,klimatološka,Kosanica,09.12.2026 16:00,-0.23,100.0,,,,,,
+02PDGR10,glavna,Podgorica,09.12.2026 16:00,6.90,63.0,0.00,0.30,2,,7.8,1014.8
+02GRAD30,klimatološka,Gradac,09.12.2026 16:00,1.44,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,09.12.2026 16:00,10.60,78.0,0.00,0.40,14,,6.1,1015.6
+02PLZN20,klimatološka,Pluzine,09.12.2026 16:00,3.46,89.7,0.00,0.50,10,0.70,2.79,933.6
+02ZBLJ10,glavna,Žabljak,09.12.2026 16:00,1.60,63.0,0.00,0.70,24,,6.1,854.1
+02NIKS10,glavna,Nikšić,09.12.2026 16:00,3.90,56.0,0.00,4.70,12,,8.4,943.9
+02BIST20,klimatološka,Bistrica,09.12.2026 16:00,1.70,76.8,0.00,1.70,18,2.00,3.7,
+02ULCN10,glavna,Ulcinj,09.12.2026 16:00,7.60,74.0,0.00,2.00,6,,10.0,1020.5
+02DDOB30,klimatološka,Donja Dobrilovina,09.12.2026 16:00,0.29,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,09.12.2026 16:00,3.00,74.0,0.00,1.00,12,1.20,9.0,944.8
+02VIRP20,klimatološka,Virpazar,09.12.2026 16:00,7.00,64.0,0.00,,,,,
+02BERA20,glavna,Berane,09.12.2026 16:00,1.36,71.5,0.00,0.50,8,1.20,,939.05
+02VELM20,klimatološka,Velimlje,09.12.2026 16:00,4.70,70.4,0.00,0.90,20,1.80,9.6,
+02CRKV30,klimatološka,Crkvice,09.12.2026 16:00,1.51,100.0,,,,,,
+02PLJV10,glavna,Pljevlja,09.12.2026 16:00,2.40,76.0,0.00,0.60,2,,6.1,928.0
+02DANL20,klimatološka,Danilovgrad,09.12.2026 16:00,5.50,,0.00,,,,,
+02KOLS10,glavna,Kolašin,09.12.2026 16:00,2.10,71.0,0.00,0.30,22,,7.1,910.0
+02KUKO30,klimatološka,Kučka korita,09.12.2026 16:00,-0.61,72.3,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,09.12.2026 16:00,6.56,55.8,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,09.12.2026 16:00,1.33,73.1,,,,,2.49,950.3
