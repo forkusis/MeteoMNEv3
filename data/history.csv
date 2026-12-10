@@ -162942,3 +162942,23 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02KOLS10,glavna,Kolašin,10.12.2026 08:00,0.90,99.0,0.00,0.70,18,,54.1,905.1
 02KUKO30,klimatološka,Kučka korita,10.12.2026 08:00,0.16,99.4,0.00,,,,,
 02VELM20,klimatološka,Velimlje,10.12.2026 08:00,0.70,100.0,0.00,0.80,12,1.30,22.6,
+02MATE30,klimatološka,Matesevo,10.12.2026 08:00,0.77,97.4,0.00,,,,,
+02PDGR10,glavna,Podgorica,10.12.2026 08:10,4.70,96.0,0.00,0.80,30,,20.8,1009.4
+02HNOV10,glavna,Herceg Novi,10.12.2026 08:10,7.80,99.0,0.00,1.30,22,,50.7,1009.9
+02LKOT20,klimatološka,Luka Kotor,10.12.2026 07:46,7.40,97.0,,0.80,,1.40,,1017.3
+02NJGV30,klimatološka,Njegovuđa,10.12.2026 08:00,0.40,99.0,,,,,,
+02PLJV10,glavna,Pljevlja,10.12.2026 08:10,0.20,96.0,0.00,0.40,2,,16.2,923.5
+02POSC30,klimatološka,Pošćenje,10.12.2026 08:00,0.01,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,10.12.2026 08:10,5.50,97.0,0.00,2.40,6,,14.0,1014.7
+02BAR010,glavna,Bar,10.12.2026 08:10,8.50,84.0,0.00,2.00,2,,7.4,1013.8
+02UBLI20,klimatološka,Ubli,10.12.2026 08:00,3.06,,,,,,,
+02BUDV20,klimatološka,Budva,10.12.2026 08:00,8.83,100.0,,,,,5.69,1013.33
+02VELK30,klimatološka,Velika,10.12.2026 08:00,0.60,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,10.12.2026 08:10,1.50,100.0,0.00,0.20,12,,7.2,939.8
+02STAB30,klimatološka,Stabna,10.12.2026 08:00,1.75,100.0,,,,,,
+02STIT30,klimatološka,Štitarica,10.12.2026 08:00,0.99,100.0,,,,,,
+02MOKR30,klimatološka,Mokro,10.12.2026 08:00,0.30,96.7,,,,,,
+02ZBLJ10,glavna,Žabljak,10.12.2026 08:10,-0.80,92.0,0.00,0.50,26,,25.3,849.5
+02KOLS10,glavna,Kolašin,10.12.2026 08:10,1.10,99.0,0.00,0.90,18,,61.2,905.2
+02NIKS10,glavna,Nikšić,10.12.2026 08:10,1.10,98.0,0.00,0.50,4,,29.1,939.2
+02SCPO30,klimatološka,Šćepan Polje,10.12.2026 08:00,1.15,100.0,,,,,,
