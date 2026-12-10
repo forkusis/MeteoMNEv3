@@ -162916,3 +162916,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,10.12.2026 07:40,7.60,99.0,0.00,0.80,10,,13.5,1009.6
 02LKOT20,klimatološka,Luka Kotor,10.12.2026 07:16,7.40,98.0,,1.30,,2.20,,1017.5
 02PDGR10,glavna,Podgorica,10.12.2026 07:40,4.80,96.0,0.00,0.60,4,,7.5,1009.4
+02KOSA30,klimatološka,Kosanica,10.12.2026 08:00,-0.09,100.0,,,,,,
+02BIST20,klimatološka,Bistrica,10.12.2026 08:00,1.40,92.6,0.00,0.50,2,0.90,9.3,
+02HNOV10,glavna,Herceg Novi,10.12.2026 08:00,7.70,99.0,0.00,0.40,6,,45.9,1009.7
+02DDOB30,klimatološka,Donja Dobrilovina,10.12.2026 08:00,1.61,100.0,,,,,,
+02NIKS10,glavna,Nikšić,10.12.2026 08:00,1.10,98.0,0.00,0.80,2,,19.0,939.2
+02MAMO30,klimatološka,Manastir Morača,10.12.2026 08:00,1.86,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,10.12.2026 08:00,1.40,100.0,0.00,0.50,16,,4.3,939.7
+02GOBU30,klimatološka,Gornja Bukovica,10.12.2026 08:00,-0.54,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,10.12.2026 08:00,0.75,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,10.12.2026 07:31,7.40,97.0,,0.60,,1.00,,1017.6
+02BPLJ20,klimatološka,Bijelo Polje,10.12.2026 08:00,-0.33,96.1,,,,,9.69,944.75
+02BOAN30,klimatološka,Boan,10.12.2026 08:00,0.07,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,10.12.2026 08:00,0.42,100.0,0.00,,,,,
+02PLZN20,klimatološka,Pluzine,10.12.2026 08:00,2.60,100.0,0.00,0.40,32,1.20,18.77,928.82
+02PLJV10,glavna,Pljevlja,10.12.2026 08:00,0.20,95.0,0.00,0.20,4,,12.1,923.5
+02PDGR10,glavna,Podgorica,10.12.2026 08:00,4.80,96.0,0.00,0.60,6,,24.8,1009.4
+02ZBLJ10,glavna,Žabljak,10.12.2026 08:00,-0.70,92.0,0.00,0.80,30,,18.5,849.4
+02DANL20,klimatološka,Danilovgrad,10.12.2026 08:00,3.70,,0.00,,,,,
+02GRAD30,klimatološka,Gradac,10.12.2026 08:00,-0.64,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,10.12.2026 08:00,5.50,97.0,0.00,3.20,6,,13.8,1014.7
+02BERA20,glavna,Berane,10.12.2026 08:00,0.80,91.2,0.00,0.90,10,2.40,,933.15
+02VIRP20,klimatološka,Virpazar,10.12.2026 08:00,4.90,100.0,0.00,,,,,
+02BAR010,glavna,Bar,10.12.2026 08:00,8.60,83.0,0.00,2.30,4,,11.1,1013.7
+02KOLS10,glavna,Kolašin,10.12.2026 08:00,0.90,99.0,0.00,0.70,18,,54.1,905.1
+02KUKO30,klimatološka,Kučka korita,10.12.2026 08:00,0.16,99.4,0.00,,,,,
+02VELM20,klimatološka,Velimlje,10.12.2026 08:00,0.70,100.0,0.00,0.80,12,1.30,22.6,
