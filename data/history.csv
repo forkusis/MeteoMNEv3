@@ -164308,3 +164308,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ZBLJ10,glavna,Žabljak,11.12.2026 04:40,0.60,70.0,0.00,0.60,22,,0.0,844.8
 02KOLS10,glavna,Kolašin,11.12.2026 04:40,-2.70,98.0,0.00,0.70,2,,0.0,901.8
 02CTNJ10,glavna,Cetinje,11.12.2026 04:40,-0.40,100.0,0.00,0.40,24,,0.9,936.4
+02BPLJ20,klimatološka,Bijelo Polje,11.12.2026 05:00,-0.23,100.0,,,,,0.06,940.07
+02ZBLJ10,glavna,Žabljak,11.12.2026 05:00,1.50,65.0,0.00,1.40,22,,0.2,844.6
+02PDGR10,glavna,Podgorica,11.12.2026 05:00,4.20,93.0,0.00,0.60,2,,0.7,1005.9
+02BIST20,klimatološka,Bistrica,11.12.2026 05:00,2.50,76.5,0.00,1.50,2,2.90,1.2,
+02HNOV10,glavna,Herceg Novi,11.12.2026 05:00,8.00,97.0,0.00,0.30,24,,0.0,1005.6
+02NIKS10,glavna,Nikšić,11.12.2026 05:00,-0.80,99.0,0.00,0.50,2,,0.1,935.6
+02LKOT20,klimatološka,Luka Kotor,11.12.2026 04:31,7.40,94.0,,1.10,,2.30,,1013.3
+02BERA20,glavna,Berane,11.12.2026 05:00,-1.83,100.0,0.00,1.00,2,2.10,,929.02
+02MAMO30,klimatološka,Manastir Morača,11.12.2026 05:00,-0.16,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,11.12.2026 05:00,-0.70,97.0,0.00,0.30,18,0.50,0.0,
+02BAR010,glavna,Bar,11.12.2026 05:00,7.20,86.0,0.00,1.20,10,,0.6,1010.3
+02KOVR30,klimatološka,Kovren,11.12.2026 05:00,-0.47,100.0,0.00,,,,,
+02KUKO30,klimatološka,Kučka korita,11.12.2026 05:00,-3.25,96.8,0.00,,,,,
+02KOLS10,glavna,Kolašin,11.12.2026 05:00,-2.00,98.0,0.00,0.70,20,,0.0,901.7
+02PLJV10,glavna,Pljevlja,11.12.2026 05:00,-2.50,98.0,0.00,0.80,32,,0.0,918.0
+02BOAN30,klimatološka,Boan,11.12.2026 05:00,-2.73,100.0,,,,,,
+02VIRP20,klimatološka,Virpazar,11.12.2026 05:00,3.60,100.0,0.00,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,11.12.2026 05:00,0.45,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,11.12.2026 05:00,-0.30,100.0,0.00,0.00,32,,0.0,936.3
+02GRAD30,klimatološka,Gradac,11.12.2026 05:00,-1.43,100.0,,,,,,
+02PLZN20,klimatološka,Pluzine,11.12.2026 05:00,1.05,100.0,0.00,1.40,12,2.70,0.02,924.67
+02IVKO30,klimatološka,Ivanova korita,11.12.2026 05:00,1.53,94.7,0.00,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,11.12.2026 05:00,1.46,98.7,,,,,,
+02KOSA30,klimatološka,Kosanica,11.12.2026 05:00,1.44,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,11.12.2026 05:00,4.20,99.0,0.00,5.30,8,,0.1,1011.4
+02CRKV30,klimatološka,Crkvice,11.12.2026 05:00,2.02,100.0,,,,,,
