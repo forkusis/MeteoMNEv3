@@ -1,18 +1,14 @@
 {
-  "updated_at": "2026-12-11T06:01:24.234150+00:00",
-  "mjerenje_labela": "Četvrtak, 10.12.2026. 7h",
+  "updated_at": "2026-12-11T06:16:01.467510+00:00",
+  "mjerenje_labela": "Petak, 11.12.2026. 7h",
   "stations": [
     {
       "naziv": "Kolašin",
-      "vrijednost": 2.0
-    },
-    {
-      "naziv": "Nikšić",
       "vrijednost": 1.0
     },
     {
       "naziv": "Žabljak",
-      "vrijednost": 8.0
+      "vrijednost": 9.0
     }
   ]
 }
