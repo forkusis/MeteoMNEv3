@@ -164041,3 +164041,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,11.12.2026 00:40,-1.60,98.0,0.00,1.70,4,2.40,0.6,920.7
 02ULCN10,glavna,Ulcinj,11.12.2026 00:40,2.60,98.0,0.00,3.40,6,,0.0,1013.1
 02HNOV10,glavna,Herceg Novi,11.12.2026 00:40,6.90,94.0,0.00,0.40,24,,0.2,1007.9
+02KUKO30,klimatološka,Kučka korita,11.12.2026 01:00,-8.28,96.5,0.00,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,11.12.2026 01:00,-3.25,100.0,,,,,,
+02KOLS10,glavna,Kolašin,11.12.2026 01:00,-3.60,97.0,0.00,0.60,14,,0.8,903.6
+02BIST20,klimatološka,Bistrica,11.12.2026 01:00,-1.90,96.3,0.00,2.00,32,3.60,0.6,
+02PDGR10,glavna,Podgorica,11.12.2026 01:00,3.20,96.0,0.00,0.80,20,,0.0,1007.5
+02BOAN30,klimatološka,Boan,11.12.2026 01:00,-3.92,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,11.12.2026 01:00,-4.90,86.0,0.00,2.00,18,,0.4,846.4
+02VELM20,klimatološka,Velimlje,11.12.2026 01:00,-2.80,97.8,0.00,1.20,28,1.50,2.2,
+02BPLJ20,klimatološka,Bijelo Polje,11.12.2026 01:00,0.48,100.0,,,,,0.0,942.27
+02KOVR30,klimatološka,Kovren,11.12.2026 01:00,-2.27,100.0,0.00,,,,,
+02VIRP20,klimatološka,Virpazar,11.12.2026 01:00,1.90,100.0,0.00,,,,,
+02KOSA30,klimatološka,Kosanica,11.12.2026 01:00,-1.58,100.0,,,,,,
+02BERA20,glavna,Berane,11.12.2026 01:00,-1.51,100.0,0.00,0.60,30,1.10,,931.37
+02IVKO30,klimatološka,Ivanova korita,11.12.2026 01:00,0.07,100.0,0.00,,,,,
+02PLJV10,glavna,Pljevlja,11.12.2026 01:00,-1.70,98.0,0.00,1.00,2,,0.0,920.3
+02MAMO30,klimatološka,Manastir Morača,11.12.2026 01:00,-0.74,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,11.12.2026 00:31,7.10,95.0,,1.80,,3.00,,1015.2
+02CRKV30,klimatološka,Crkvice,11.12.2026 01:00,-1.91,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,11.12.2026 01:00,-3.95,100.0,,,,,,
+02GRAD30,klimatološka,Gradac,11.12.2026 01:00,-0.57,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,11.12.2026 01:00,3.30,,0.00,,,,,
+02ULCN10,glavna,Ulcinj,11.12.2026 01:00,3.10,98.0,0.00,4.10,6,,0.0,1013.3
+02PLZN20,klimatološka,Pluzine,11.12.2026 01:00,0.08,100.0,0.00,1.00,14,2.30,0.0,926.61
+02CTNJ10,glavna,Cetinje,11.12.2026 01:00,-1.50,99.0,0.00,0.40,22,,0.8,937.8
+02BAR010,glavna,Bar,11.12.2026 01:00,7.00,81.0,0.00,1.20,6,,0.2,1012.4
+02NIKS10,glavna,Nikšić,11.12.2026 01:00,-2.30,98.0,0.00,0.60,30,,0.6,937.1
+02HNOV10,glavna,Herceg Novi,11.12.2026 01:00,7.20,93.0,0.00,1.10,24,,1.0,1007.7
