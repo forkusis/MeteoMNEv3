@@ -164642,3 +164642,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,11.12.2026 09:16,7.70,97.0,,0.70,,1.60,,1011.9
 02KOLS10,glavna,Kolašin,11.12.2026 09:40,1.60,97.0,0.00,0.60,12,,38.7,901.0
 02PDGR10,glavna,Podgorica,11.12.2026 09:40,5.20,94.0,0.00,2.10,22,2.60,39.7,1004.9
+02ULCN10,glavna,Ulcinj,11.12.2026 10:00,6.40,98.0,0.00,4.00,6,,51.3,1010.2
+02CTNJ10,glavna,Cetinje,11.12.2026 10:00,1.50,100.0,0.00,0.30,12,,31.3,935.2
+02KOLS10,glavna,Kolašin,11.12.2026 10:00,1.70,97.0,0.00,1.30,12,,41.0,900.9
+02LKOT20,klimatološka,Luka Kotor,11.12.2026 09:31,7.70,97.0,,0.70,,1.80,,1012.0
+02DDOB30,klimatološka,Donja Dobrilovina,11.12.2026 10:00,3.09,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,11.12.2026 10:00,1.17,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,11.12.2026 10:00,4.70,,0.45,,,,,
+02VELM20,klimatološka,Velimlje,11.12.2026 10:00,3.60,94.5,0.00,3.20,8,5.90,88.9,
+02KUKO30,klimatološka,Kučka korita,11.12.2026 10:00,0.78,100.0,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,11.12.2026 10:00,1.63,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,11.12.2026 10:00,2.12,100.0,0.42,,,,,
+02VIRP20,klimatološka,Virpazar,11.12.2026 10:00,5.20,100.0,0.40,,,,,
+02BIST20,klimatološka,Bistrica,11.12.2026 10:00,5.20,75.6,0.00,1.80,26,2.60,91.2,
+02BOAN30,klimatološka,Boan,11.12.2026 10:00,0.54,100.0,,,,,,
+02GRAD30,klimatološka,Gradac,11.12.2026 10:00,0.22,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,11.12.2026 10:00,2.71,100.0,,,,,,
+02BAR010,glavna,Bar,11.12.2026 10:00,10.80,79.0,0.00,3.00,12,,25.6,1009.0
+02ZBLJ10,glavna,Žabljak,11.12.2026 10:00,0.20,92.0,0.00,4.60,10,,74.4,844.4
+02PLZN20,klimatološka,Pluzine,11.12.2026 10:00,3.67,100.0,0.00,2.30,26,7.90,68.94,923.46
+02CRKV30,klimatološka,Crkvice,11.12.2026 10:00,4.11,100.0,,,,,,
+02PLJV10,glavna,Pljevlja,11.12.2026 10:00,0.90,99.0,0.00,0.40,2,,93.1,916.6
+02NIKS10,glavna,Nikšić,11.12.2026 10:00,1.20,100.0,0.00,2.00,2,,33.5,934.7
+02BPLJ20,klimatološka,Bijelo Polje,11.12.2026 10:00,0.63,100.0,,,,,61.12,939.04
+02HNOV10,glavna,Herceg Novi,11.12.2026 10:00,10.00,94.0,0.26,1.00,12,,5.6,1004.3
+02PDGR10,glavna,Podgorica,11.12.2026 10:00,5.30,95.0,0.00,1.00,24,,43.1,1004.9
+02BERA20,glavna,Berane,11.12.2026 10:00,2.69,100.0,0.00,0.70,2,1.30,,927.68
