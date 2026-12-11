@@ -164537,3 +164537,21 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02CRKV30,klimatološka,Crkvice,11.12.2026 08:00,3.07,100.0,,,,,,
 02DDOB30,klimatološka,Donja Dobrilovina,11.12.2026 08:00,1.90,100.0,,,,,,
 02BAR010,glavna,Bar,11.12.2026 08:00,9.90,80.0,0.00,1.00,6,,17.7,1009.7
+02PLJV10,glavna,Pljevlja,11.12.2026 08:10,-1.50,98.0,0.00,0.20,16,,25.0,916.9
+02VELK30,klimatološka,Velika,11.12.2026 08:00,-0.53,100.0,,,,,,
+02MOKR30,klimatološka,Mokro,11.12.2026 08:00,0.05,96.8,,,,,,
+02STAB30,klimatološka,Stabna,11.12.2026 08:00,1.12,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,11.12.2026 08:10,4.90,99.0,0.00,3.50,8,,26.9,1010.9
+02ZBLJ10,glavna,Žabljak,11.12.2026 08:10,-0.10,94.0,0.00,5.00,10,,26.5,844.3
+02HNOV10,glavna,Herceg Novi,11.12.2026 08:10,10.40,83.0,0.00,2.00,6,,5.1,1005.0
+02MATE30,klimatološka,Matesevo,11.12.2026 08:00,1.59,92.3,0.00,,,,,
+02NIKS10,glavna,Nikšić,11.12.2026 08:10,-0.10,100.0,0.00,2.30,2,,14.2,935.0
+02BAR010,glavna,Bar,11.12.2026 08:10,10.00,79.0,0.00,1.70,6,,8.7,1009.5
+02CTNJ10,glavna,Cetinje,11.12.2026 08:10,0.30,100.0,0.00,0.00,10,,11.1,935.8
+02SCPO30,klimatološka,Šćepan Polje,11.12.2026 08:00,7.28,84.2,,,,,,
+02PDGR10,glavna,Podgorica,11.12.2026 08:10,4.70,93.0,0.00,1.30,4,,13.6,1005.5
+02POSC30,klimatološka,Pošćenje,11.12.2026 08:00,-0.20,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,11.12.2026 07:46,7.60,98.0,,2.30,,3.30,,1012.5
+02NJGV30,klimatološka,Njegovuđa,11.12.2026 08:00,1.29,100.0,,,,,,
+02STIT30,klimatološka,Štitarica,11.12.2026 08:00,2.69,99.9,,,,,,
+02KOLS10,glavna,Kolašin,11.12.2026 08:10,1.10,98.0,0.06,1.10,14,,11.6,901.0
