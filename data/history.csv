@@ -164601,3 +164601,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02KOLS10,glavna,Kolašin,11.12.2026 09:00,1.70,96.0,0.00,1.70,18,,40.5,900.9
 02NIKS10,glavna,Nikšić,11.12.2026 09:00,0.20,100.0,0.00,1.40,2,,23.5,934.7
 02KUKO30,klimatološka,Kučka korita,11.12.2026 09:00,0.59,97.2,0.06,,,,,
+02PDGR10,glavna,Podgorica,11.12.2026 09:10,4.90,95.0,0.00,0.30,2,,37.7,1005.1
+02PLJV10,glavna,Pljevlja,11.12.2026 09:10,-0.50,98.0,0.00,0.80,2,,58.3,916.7
+02KOLS10,glavna,Kolašin,11.12.2026 09:10,1.70,96.0,0.06,1.00,20,,44.4,901.0
+02POSC30,klimatološka,Pošćenje,11.12.2026 09:00,0.10,100.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,11.12.2026 09:00,7.33,84.6,,,,,,
+02STIT30,klimatološka,Štitarica,11.12.2026 09:00,2.38,100.0,,,,,,
+02MOKR30,klimatološka,Mokro,11.12.2026 09:00,1.74,97.8,,,,,,
+02BUDV20,klimatološka,Budva,11.12.2026 09:00,11.37,85.5,,,,,11.14,1008.71
+02MATE30,klimatološka,Matesevo,11.12.2026 09:00,2.75,87.8,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,11.12.2026 08:46,7.70,97.0,,1.10,,1.90,,1012.1
+02NIKS10,glavna,Nikšić,11.12.2026 09:10,0.40,100.0,0.00,1.20,2,,19.3,934.7
+02HNOV10,glavna,Herceg Novi,11.12.2026 09:10,9.40,95.0,0.00,1.20,10,,6.9,1004.6
+02ULCN10,glavna,Ulcinj,11.12.2026 09:10,5.50,99.0,0.00,3.80,8,,35.5,1010.5
+02VELK30,klimatološka,Velika,11.12.2026 09:00,0.84,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,11.12.2026 09:00,1.49,100.0,,,,,,
+02STAB30,klimatološka,Stabna,11.12.2026 09:00,1.52,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,11.12.2026 09:10,0.70,100.0,0.06,0.40,32,,21.5,935.4
+02DANL20,klimatološka,Danilovgrad,11.12.2026 09:00,4.40,,0.04,,,,,
+02ZBLJ10,glavna,Žabljak,11.12.2026 09:10,1.10,88.0,0.00,3.30,4,,77.2,844.2
+02BAR010,glavna,Bar,11.12.2026 09:10,10.00,83.0,0.11,2.20,6,,14.9,1009.3
+02UBLI20,klimatološka,Ubli,11.12.2026 09:00,3.01,,,,,,,
