@@ -166277,3 +166277,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ZBLJ10,glavna,Žabljak,12.12.2026 10:40,-4.60,78.0,0.00,2.20,30,,42.8,848.4
 02KOLS10,glavna,Kolašin,12.12.2026 10:40,-0.70,77.0,0.00,2.20,2,,289.1,904.2
 02LKOT20,klimatološka,Luka Kotor,12.12.2026 10:16,10.30,35.0,,8.60,,18.80,,1013.2
+02ZBLJ10,glavna,Žabljak,12.12.2026 11:00,-4.40,78.0,0.00,1.30,30,,58.4,848.4
+02CRKV30,klimatološka,Crkvice,12.12.2026 11:00,1.22,65.4,,,,,,
+02IVKO30,klimatološka,Ivanova korita,12.12.2026 11:00,-0.90,72.7,0.00,,,,,
+02VELM20,klimatološka,Velimlje,12.12.2026 11:00,2.90,51.1,0.00,2.40,4,5.40,376.4,
+02KUKO30,klimatološka,Kučka korita,12.12.2026 11:00,-3.41,73.1,0.00,,,,,
+02BAR010,glavna,Bar,12.12.2026 11:00,10.10,31.0,0.00,9.60,2,,355.3,1009.5
+02KOVR30,klimatološka,Kovren,12.12.2026 11:00,-1.93,100.0,0.00,,,,,
+02BERA20,glavna,Berane,12.12.2026 11:00,-0.07,87.3,0.00,0.80,12,2.10,,934.14
+02KOLS10,glavna,Kolašin,12.12.2026 11:00,-1.00,79.0,0.00,1.10,2,,77.2,904.3
+02CTNJ10,glavna,Cetinje,12.12.2026 11:00,4.80,45.0,0.00,3.50,28,,285.7,936.3
+02LKOT20,klimatološka,Luka Kotor,12.12.2026 10:31,10.50,39.0,,7.40,,14.50,,1013.1
+02VIRP20,klimatološka,Virpazar,12.12.2026 11:00,10.20,41.0,0.00,,,,,
+02PLZN20,klimatološka,Pluzine,12.12.2026 11:00,1.46,83.8,0.00,3.20,32,6.60,461.82,927.87
+02BPLJ20,klimatološka,Bijelo Polje,12.12.2026 11:00,1.59,90.9,,,,,634.98,945.02
+02MAMO30,klimatološka,Manastir Morača,12.12.2026 11:00,7.95,51.0,,,,,,
+02ULCN10,glavna,Ulcinj,12.12.2026 11:00,9.10,46.0,0.00,7.00,6,,406.4,1010.0
+02KOSA30,klimatološka,Kosanica,12.12.2026 11:00,-0.65,100.0,,,,,,
+02BOAN30,klimatološka,Boan,12.12.2026 11:00,-1.40,89.3,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,12.12.2026 11:00,-0.42,100.0,,,,,,
+02GRAD30,klimatološka,Gradac,12.12.2026 11:00,0.99,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,12.12.2026 11:00,13.00,29.0,0.00,2.60,22,,424.5,1005.7
+02BIST20,klimatološka,Bistrica,12.12.2026 11:00,-0.40,86.1,0.00,0.50,2,0.70,62.1,
+02GOBU30,klimatološka,Gornja Bukovica,12.12.2026 11:00,-3.65,92.6,,,,,,
+02PDGR10,glavna,Podgorica,12.12.2026 11:00,8.90,40.0,0.00,6.60,2,,404.2,1005.5
+02NIKS10,glavna,Nikšić,12.12.2026 11:00,3.90,43.0,0.00,6.80,2,,331.8,936.4
+02PLJV10,glavna,Pljevlja,12.12.2026 11:00,-0.40,86.0,0.00,0.20,18,,212.9,923.6
