@@ -166758,3 +166758,23 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02BAR010,glavna,Bar,12.12.2026 18:00,8.70,32.0,0.00,12.30,2,,0.4,1013.6
 02BOAN30,klimatološka,Boan,12.12.2026 18:00,-2.95,93.3,,,,,,
 02MAMO30,klimatološka,Manastir Morača,12.12.2026 18:00,5.00,52.4,,,,,,
+02MOKR30,klimatološka,Mokro,12.12.2026 18:00,-2.34,63.7,,,,,,
+02PDGR10,glavna,Podgorica,12.12.2026 18:10,7.40,36.0,0.00,1.30,32,,0.4,1010.3
+02ULCN10,glavna,Ulcinj,12.12.2026 18:10,6.40,50.0,0.00,4.80,6,,0.1,1015.0
+02KOLS10,glavna,Kolašin,12.12.2026 18:10,-1.40,73.0,0.00,3.60,2,,0.0,907.3
+02SCPO30,klimatološka,Šćepan Polje,12.12.2026 18:00,-0.17,100.0,,,,,,
+02STIT30,klimatološka,Štitarica,12.12.2026 18:00,-2.62,99.7,,,,,,
+02LKOT20,klimatološka,Luka Kotor,12.12.2026 17:46,9.00,43.0,,8.70,,16.00,,1018.2
+02UBLI20,klimatološka,Ubli,12.12.2026 18:00,3.36,,,,,,,
+02BUDV20,klimatološka,Budva,12.12.2026 18:00,8.67,32.8,,,,,0.0,1014.21
+02CTNJ10,glavna,Cetinje,12.12.2026 18:10,-0.50,68.0,0.00,0.50,26,,0.6,940.6
+02BAR010,glavna,Bar,12.12.2026 18:10,8.60,33.0,0.00,5.20,2,,0.1,1013.8
+02POSC30,klimatološka,Pošćenje,12.12.2026 18:00,-2.02,71.7,,,,,,
+02STAB30,klimatološka,Stabna,12.12.2026 18:00,0.58,69.8,,,,,,
+02NJGV30,klimatološka,Njegovuđa,12.12.2026 18:00,-5.38,96.1,,,,,,
+02HNOV10,glavna,Herceg Novi,12.12.2026 18:10,4.10,67.0,0.00,0.50,24,,1.2,1011.2
+02MATE30,klimatološka,Matesevo,12.12.2026 18:00,-2.52,85.2,0.00,,,,,
+02ZBLJ10,glavna,Žabljak,12.12.2026 18:10,-5.30,73.0,0.00,2.70,28,,1.4,851.1
+02NIKS10,glavna,Nikšić,12.12.2026 18:10,2.20,45.0,0.05,7.20,2,,0.6,940.2
+02VELK30,klimatološka,Velika,12.12.2026 18:00,-1.54,78.8,,,,,,
+02PLJV10,glavna,Pljevlja,12.12.2026 18:10,-1.70,93.0,0.00,0.50,30,,0.0,926.5
