@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13T03:46:06.050555+00:00",
+  "updated_at": "2026-12-13T04:01:17.196122+00:00",
   "dani": [
     {
       "naslov": "Nedjelja, 13.12.2026.",
-      "azurirano": "12.12.2026. 11:39 CET",
-      "tekst": "Pretežno sunčano, poslijepodne ili krajem dana postepeno naoblačenje. Na sjeveru ujutru magla ili niski oblaci. Vjetar slab do umjeren promjenljivog smjera. Jutarnja temperatura vazduha od -14 do 4, najviša dnevna od -1 do 13 stepeni.",
+      "azurirano": "13.12.2026. 05:00 CET",
+      "tekst": "Pretežno sunčano. Poslijepodne ili krajem dana postepeno povećanje oblčanosti. Na sjeveru, ujutru ponegdje po kotlinama magla ili niski oblaci. Vjetar slab do umjeren promjenljivog smjera. Najviša dnevna temperatura vazduha od -1 do 13 stepeni.",
       "podgorica": "Podgorica: Pretežno sunčano, uz slab do umjeren razvoj oblačnosti. Vjetar uglavnom slab do umjeren, promjenljivog smjera. Jutarnja temperatura vazduha oko 20, najviša dnevna oko 33 stepena."
     },
     {
@@ -16,8 +16,8 @@
   ],
   "pomorci": {
     "naslov": "Za pomorce",
-    "azurirano": "12.12.2026. 05:32 CET",
-    "tekst": "UPOZORENJE: Udari N i NE vjetra, 30-45 čvorova. More umjereno talasasto do talasasto. SINOPTIČKA SITUACIJA: Plitka visinska dolina se premješta istočnije, a sa sjeverozapada jača polje vazdušnog pritiska. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar N i NE 10-20 čvorova, sa udarima od 30-45 čvorova, tokom noći će oslabiti. More 3-4. Vidljivost 20 km. Vedro uz povremeno slabu do umjerenu oblačnost. Najviša dnevna temperatura vazduha od 11 do 13 stepeni.",
+    "azurirano": "13.12.2026. 05:01 CET",
+    "tekst": "UPOZORENJE: SINOPTIČKA SITUACIJA: U prizemlju polje povišenog vazdušnog pritiska, a na visini sa sjeverozapada se postepeno približava plitka dolina. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar NE, na otvorenom i NW, 2-12 čvorova, poslijepodne ili krajem dana S i SE, 4-16 čvorova. More 2-3. Vidljivost 20 km. Pretežno sunčano, poslijepodne postepeno povećanje oblačnosti. Najviša dnevna temperatura vazduha od 11 do 13 stepeni.",
     "podgorica": ""
   }
 }
