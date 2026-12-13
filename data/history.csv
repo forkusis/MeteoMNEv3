@@ -168046,3 +168046,23 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02DDOB30,klimatološka,Donja Dobrilovina,13.12.2026 14:00,-3.48,100.0,,,,,,
 02BIST20,klimatološka,Bistrica,13.12.2026 14:00,-2.40,85.8,0.00,1.70,18,2.20,57.2,
 02KOLS10,glavna,Kolašin,13.12.2026 14:00,0.00,75.0,0.00,0.70,4,,47.9,911.0
+02BUDV20,klimatološka,Budva,13.12.2026 14:00,12.46,35.0,,,,,413.38,1020.4
+02NJGV30,klimatološka,Njegovuđa,13.12.2026 14:00,-1.38,72.6,,,,,,
+02MOKR30,klimatološka,Mokro,13.12.2026 14:00,-1.76,77.0,,,,,,
+02ZBLJ10,glavna,Žabljak,13.12.2026 14:10,-0.90,55.0,0.00,1.60,6,,164.8,853.8
+02LKOT20,klimatološka,Luka Kotor,13.12.2026 13:46,11.00,44.0,,0.30,,1.20,,1024.5
+02SCPO30,klimatološka,Šćepan Polje,13.12.2026 14:00,0.81,96.0,,,,,,
+02NIKS10,glavna,Nikšić,13.12.2026 14:10,5.70,39.0,0.00,0.60,10,,115.4,944.7
+02MATE30,klimatološka,Matesevo,13.12.2026 14:00,-3.13,86.7,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,13.12.2026 14:00,0.64,71.9,,,,,,
+02UBLI20,klimatološka,Ubli,13.12.2026 14:00,6.17,,,,,,,
+02HNOV10,glavna,Herceg Novi,13.12.2026 14:10,11.20,37.0,0.00,2.30,22,,85.9,1016.5
+02BAR010,glavna,Bar,13.12.2026 14:10,12.00,37.0,0.00,2.60,24,,309.1,1021.4
+02PDGR10,glavna,Podgorica,13.12.2026 14:10,10.00,38.0,0.00,1.70,14,,189.6,1015.6
+02ULCN10,glavna,Ulcinj,13.12.2026 14:10,11.50,40.0,0.00,2.00,22,,335.8,1021.8
+02STIT30,klimatološka,Štitarica,13.12.2026 14:00,-3.56,100.0,,,,,,
+02PLJV10,glavna,Pljevlja,13.12.2026 14:10,-0.10,78.0,0.00,1.30,16,2.20,242.3,928.4
+02KOLS10,glavna,Kolašin,13.12.2026 14:10,0.00,72.0,0.00,0.60,6,,128.0,910.9
+02STAB30,klimatološka,Stabna,13.12.2026 14:00,0.52,90.4,,,,,,
+02VELK30,klimatološka,Velika,13.12.2026 14:00,2.12,68.6,,,,,,
+02CTNJ10,glavna,Cetinje,13.12.2026 14:10,6.30,44.0,0.00,1.10,28,,132.6,945.4
