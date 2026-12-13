@@ -167169,3 +167169,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02NIKS10,glavna,Nikšić,13.12.2026 00:40,-1.10,62.0,0.00,0.70,32,,0.5,943.3
 02ULCN10,glavna,Ulcinj,13.12.2026 00:40,1.10,79.0,0.00,0.60,14,,0.0,1019.6
 02BAR010,glavna,Bar,13.12.2026 00:40,7.60,35.0,0.00,2.60,4,,0.2,1018.9
+02BIST20,klimatološka,Bistrica,13.12.2026 01:00,-4.10,93.1,0.00,0.90,22,1.10,0.6,
+02BOAN30,klimatološka,Boan,13.12.2026 01:00,-6.57,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,13.12.2026 01:00,-15.41,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,13.12.2026 01:00,-5.10,92.0,0.00,0.30,32,,0.7,944.0
+02BPLJ20,klimatološka,Bijelo Polje,13.12.2026 01:00,-1.03,99.9,,,,,0.18,951.05
+02CRKV30,klimatološka,Crkvice,13.12.2026 01:00,-1.33,69.2,,,,,,
+02GRAD30,klimatološka,Gradac,13.12.2026 01:00,-2.78,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,13.12.2026 00:31,7.00,47.0,,0.90,,2.60,,1022.9
+02MAMO30,klimatološka,Manastir Morača,13.12.2026 01:00,1.15,75.8,,,,,,
+02NIKS10,glavna,Nikšić,13.12.2026 01:00,-0.50,63.0,0.00,1.70,2,,0.1,943.5
+02PDGR10,glavna,Podgorica,13.12.2026 01:00,4.80,47.0,0.00,2.40,28,,0.2,1013.6
+02DDOB30,klimatološka,Donja Dobrilovina,13.12.2026 01:00,-3.90,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,13.12.2026 01:00,-4.63,68.2,0.00,,,,,
+02IVKO30,klimatološka,Ivanova korita,13.12.2026 01:00,-4.10,72.1,0.00,,,,,
+02ULCN10,glavna,Ulcinj,13.12.2026 01:00,0.60,73.0,0.00,0.90,32,,0.6,1019.6
+02VIRP20,klimatološka,Virpazar,13.12.2026 01:00,0.80,86.0,0.00,,,,,
+02KOLS10,glavna,Kolašin,13.12.2026 01:00,-3.10,87.0,0.00,0.30,6,,0.8,910.1
+02GOBU30,klimatološka,Gornja Bukovica,13.12.2026 01:00,-8.40,100.0,,,,,,
+02BERA20,glavna,Berane,13.12.2026 01:00,-2.08,94.6,0.00,1.60,8,2.50,,939.84
+02PLJV10,glavna,Pljevlja,13.12.2026 01:00,-3.80,93.0,0.00,0.40,14,,0.0,929.4
+02HNOV10,glavna,Herceg Novi,13.12.2026 01:00,2.60,67.0,0.00,0.30,24,,0.0,1015.6
+02BAR010,glavna,Bar,13.12.2026 01:00,7.70,35.0,0.00,3.40,6,,0.0,1019.2
+02VELM20,klimatološka,Velimlje,13.12.2026 01:00,-5.00,83.8,0.00,0.50,20,0.80,0.9,
+02DANL20,klimatološka,Danilovgrad,13.12.2026 01:00,-1.10,,0.00,,,,,
+02ZBLJ10,glavna,Žabljak,13.12.2026 01:00,-9.10,90.0,0.00,0.90,22,,0.6,853.7
