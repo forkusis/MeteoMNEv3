@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T06:01:22.234557+00:00",
-  "mjerenje_labela": "Subota, 12.12.2026. 7h",
+  "updated_at": "2026-12-13T06:16:03.923783+00:00",
+  "mjerenje_labela": "Nedjelja, 13.12.2026. 7h",
   "stations": [
     {
       "naziv": "Andrijevica",
@@ -12,19 +12,19 @@
     },
     {
       "naziv": "Gusinje",
-      "vrijednost": 4.0
+      "vrijednost": 3.0
     },
     {
       "naziv": "Kolašin",
       "vrijednost": 8.0
     },
     {
-      "naziv": "Plužine",
+      "naziv": "Pljevlja",
       "vrijednost": 3.0
     },
     {
       "naziv": "Rožaje",
-      "vrijednost": 7.0
+      "vrijednost": 6.0
     },
     {
       "naziv": "Žabljak",
