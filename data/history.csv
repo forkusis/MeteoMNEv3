@@ -167753,3 +167753,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,13.12.2026 09:40,-5.10,82.0,0.00,1.70,14,,306.6,931.5
 02PDGR10,glavna,Podgorica,13.12.2026 09:40,6.20,51.0,0.00,1.10,18,,299.9,1017.2
 02ULCN10,glavna,Ulcinj,13.12.2026 09:40,6.60,56.0,0.00,3.70,6,,340.5,1022.8
+02KUKO30,klimatološka,Kučka korita,13.12.2026 10:00,-3.55,60.2,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,13.12.2026 10:00,-2.28,88.0,,,,,112.79,953.98
+02HNOV10,glavna,Herceg Novi,13.12.2026 10:00,9.40,42.0,0.00,0.60,22,,300.8,1018.1
+02ULCN10,glavna,Ulcinj,13.12.2026 10:00,7.20,54.0,0.00,5.20,6,,375.1,1022.9
+02KOVR30,klimatološka,Kovren,13.12.2026 10:00,-7.52,100.0,0.00,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,13.12.2026 10:00,-6.65,91.8,,,,,,
+02BAR010,glavna,Bar,13.12.2026 10:00,9.90,34.0,0.00,1.20,30,,342.5,1022.4
+02VIRP20,klimatološka,Virpazar,13.12.2026 10:00,5.30,64.0,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,13.12.2026 10:00,3.42,70.3,,,,,,
+02PLJV10,glavna,Pljevlja,13.12.2026 10:00,-4.50,79.0,0.00,1.20,10,,339.3,931.6
+02LKOT20,klimatološka,Luka Kotor,13.12.2026 09:31,8.00,49.0,,0.90,,2.10,,1025.4
+02CTNJ10,glavna,Cetinje,13.12.2026 10:00,2.30,60.0,0.00,1.00,10,,292.2,946.6
+02ZBLJ10,glavna,Žabljak,13.12.2026 10:00,-4.00,62.0,0.00,1.70,14,,68.9,855.3
+02IVKO30,klimatološka,Ivanova korita,13.12.2026 10:00,0.45,53.7,0.00,,,,,
+02BERA20,glavna,Berane,13.12.2026 10:00,-2.80,79.9,0.00,1.00,10,2.20,,942.82
+02PLZN20,klimatološka,Pluzine,13.12.2026 10:00,-2.85,100.0,0.00,0.50,18,1.40,37.43,936.74
+02DANL20,klimatološka,Danilovgrad,13.12.2026 10:00,6.40,,0.00,,,,,
+02KOLS10,glavna,Kolašin,13.12.2026 10:00,-6.20,91.0,0.00,0.60,4,,65.5,912.9
+02NIKS10,glavna,Nikšić,13.12.2026 10:00,1.40,53.0,0.00,1.30,26,,347.5,946.2
+02CRKV30,klimatološka,Crkvice,13.12.2026 10:00,-1.20,76.8,,,,,,
+02BOAN30,klimatološka,Boan,13.12.2026 10:00,-5.46,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,13.12.2026 10:00,-2.00,77.9,0.00,0.40,2,0.50,246.7,
+02KOSA30,klimatološka,Kosanica,13.12.2026 10:00,-11.37,100.0,,,,,,
+02GRAD30,klimatološka,Gradac,13.12.2026 10:00,-4.38,100.0,,,,,,
+02BIST20,klimatološka,Bistrica,13.12.2026 10:00,-5.70,90.6,0.00,1.10,18,1.40,511.6,
+02DDOB30,klimatološka,Donja Dobrilovina,13.12.2026 10:00,-5.82,100.0,,,,,,
+02PDGR10,glavna,Podgorica,13.12.2026 10:00,6.00,48.0,0.00,1.20,18,,328.9,1017.3
