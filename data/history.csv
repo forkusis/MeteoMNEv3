@@ -168287,3 +168287,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02CTNJ10,glavna,Cetinje,13.12.2026 17:40,-0.70,84.0,0.00,0.50,16,1.00,0.3,945.2
 02KOLS10,glavna,Kolašin,13.12.2026 17:40,-2.80,92.0,0.00,0.60,18,,0.5,910.7
 02LKOT20,klimatološka,Luka Kotor,13.12.2026 17:16,6.80,62.0,,0.00,,1.10,,1023.5
+02IVKO30,klimatološka,Ivanova korita,13.12.2026 18:00,-2.98,88.3,0.00,,,,,
+02PDGR10,glavna,Podgorica,13.12.2026 18:00,4.80,64.0,0.00,0.90,4,,1.7,1015.3
+02HNOV10,glavna,Herceg Novi,13.12.2026 18:00,6.20,62.0,0.00,0.70,14,,0.0,1016.2
+02DDOB30,klimatološka,Donja Dobrilovina,13.12.2026 18:00,-3.61,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,13.12.2026 18:00,2.60,,0.00,,,,,
+02BOAN30,klimatološka,Boan,13.12.2026 18:00,-4.49,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,13.12.2026 18:00,-2.66,94.1,,,,,0.0,950.48
+02CRKV30,klimatološka,Crkvice,13.12.2026 18:00,-1.98,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,13.12.2026 18:00,2.80,80.0,0.00,1.60,4,,0.5,1021.0
+02ZBLJ10,glavna,Žabljak,13.12.2026 18:00,-6.10,90.0,0.00,1.50,18,,0.8,853.6
+02CTNJ10,glavna,Cetinje,13.12.2026 18:00,-0.90,86.0,0.00,0.40,32,,0.0,945.2
+02PLJV10,glavna,Pljevlja,13.12.2026 18:00,-3.20,94.0,0.00,0.10,12,,0.0,928.2
+02NIKS10,glavna,Nikšić,13.12.2026 18:00,2.60,58.0,0.00,1.20,10,,0.0,944.3
+02KOVR30,klimatološka,Kovren,13.12.2026 18:00,-4.58,100.0,0.00,,,,,
+02BIST20,klimatološka,Bistrica,13.12.2026 18:00,-3.60,93.1,0.00,1.10,2,1.70,0.6,
+02KOSA30,klimatološka,Kosanica,13.12.2026 18:00,-2.58,97.3,,,,,,
+02KUKO30,klimatološka,Kučka korita,13.12.2026 18:00,-5.44,88.1,0.00,,,,,
+02KOLS10,glavna,Kolašin,13.12.2026 18:00,-3.00,92.0,0.00,0.40,22,,0.1,910.8
+02GRAD30,klimatološka,Gradac,13.12.2026 18:00,-4.01,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,13.12.2026 18:00,-3.36,98.6,,,,,,
+02MAMO30,klimatološka,Manastir Morača,13.12.2026 18:00,0.18,91.2,,,,,,
+02VIRP20,klimatološka,Virpazar,13.12.2026 18:00,2.90,84.0,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,13.12.2026 17:31,7.00,70.0,,0.70,,1.30,,1023.6
+02BAR010,glavna,Bar,13.12.2026 18:00,7.50,54.0,0.00,1.10,6,,0.4,1020.7
+02PLZN20,klimatološka,Pluzine,13.12.2026 18:00,3.51,77.7,0.00,2.20,18,5.30,0.0,933.88
+02VELM20,klimatološka,Velimlje,13.12.2026 18:00,1.20,67.8,0.00,0.20,4,0.50,0.0,
+02BERA20,glavna,Berane,13.12.2026 18:00,-2.19,94.3,0.00,0.80,2,2.00,,939.09
