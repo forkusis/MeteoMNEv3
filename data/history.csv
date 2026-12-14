@@ -169363,3 +169363,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02CTNJ10,glavna,Cetinje,14.12.2026 10:50,4.50,76.0,0.00,0.20,18,,220.1,943.8
 02KOLS10,glavna,Kolašin,14.12.2026 10:50,0.90,86.0,0.00,1.30,4,,157.0,909.7
 02ZBLJ10,glavna,Žabljak,14.12.2026 10:50,1.00,79.0,0.00,0.40,2,,254.4,853.3
+02DANL20,klimatološka,Danilovgrad,14.12.2026 11:00,8.00,,0.00,,,,,
+02HNOV10,glavna,Herceg Novi,14.12.2026 11:00,11.10,68.0,0.00,1.10,18,,237.0,1014.5
+02CTNJ10,glavna,Cetinje,14.12.2026 11:00,5.20,73.0,0.00,0.20,16,,215.9,943.6
+02MAMO30,klimatološka,Manastir Morača,14.12.2026 11:00,4.67,73.5,,,,,,
+02ULCN10,glavna,Ulcinj,14.12.2026 11:00,8.00,64.0,0.00,2.70,4,4.10,175.9,1019.5
+02KUKO30,klimatološka,Kučka korita,14.12.2026 11:00,0.44,80.5,0.00,,,,,
+02BOAN30,klimatološka,Boan,14.12.2026 11:00,2.35,100.0,,,,,,
+02PDGR10,glavna,Podgorica,14.12.2026 11:00,7.80,52.0,0.00,0.80,12,,367.8,1013.7
+02VELM20,klimatološka,Velimlje,14.12.2026 11:00,3.90,79.7,0.00,0.90,18,1.20,514.2,
+02PLJV10,glavna,Pljevlja,14.12.2026 11:00,0.20,87.0,0.00,1.20,18,,343.0,928.1
+02ZBLJ10,glavna,Žabljak,14.12.2026 11:00,1.20,81.0,0.00,1.20,12,,183.8,853.2
+02PLZN20,klimatološka,Pluzine,14.12.2026 11:00,3.86,100.0,0.00,0.00,32,0.90,217.07,933.2
+02BIST20,klimatološka,Bistrica,14.12.2026 11:00,1.50,88.5,0.00,0.20,4,0.30,148.0,
+02GRAD30,klimatološka,Gradac,14.12.2026 11:00,0.17,100.0,,,,,,
+02KOVR30,klimatološka,Kovren,14.12.2026 11:00,-0.36,100.0,0.00,,,,,
+02KOSA30,klimatološka,Kosanica,14.12.2026 11:00,2.82,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,14.12.2026 11:00,0.13,100.0,,,,,,
+02VIRP20,klimatološka,Virpazar,14.12.2026 11:00,8.60,66.0,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,14.12.2026 10:31,8.50,66.0,,0.60,,1.20,,1022.2
+02NIKS10,glavna,Nikšić,14.12.2026 11:00,5.00,67.0,0.00,1.50,26,,400.2,943.1
+02DDOB30,klimatološka,Donja Dobrilovina,14.12.2026 11:00,1.43,100.0,,,,,,
+02BAR010,glavna,Bar,14.12.2026 11:00,10.90,62.0,0.00,1.40,12,,294.2,1018.9
+02IVKO30,klimatološka,Ivanova korita,14.12.2026 11:00,2.78,78.5,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,14.12.2026 11:00,3.03,100.0,,,,,,
+02KOLS10,glavna,Kolašin,14.12.2026 11:00,0.90,84.0,0.00,0.80,4,,157.2,909.6
+02BPLJ20,klimatološka,Bijelo Polje,14.12.2026 11:00,-0.42,90.4,,,,,156.83,950.15
