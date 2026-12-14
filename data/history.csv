@@ -168798,3 +168798,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ZBLJ10,glavna,Žabljak,14.12.2026 01:40,-4.00,86.0,0.00,1.10,6,,0.1,853.1
 02PDGR10,glavna,Podgorica,14.12.2026 01:40,2.10,80.0,0.00,0.60,26,,0.4,1015.3
 02HNOV10,glavna,Herceg Novi,14.12.2026 01:40,4.80,81.0,0.00,1.30,24,,0.2,1016.0
+02PDGR10,glavna,Podgorica,14.12.2026 02:00,1.90,81.0,0.00,0.90,2,,0.2,1015.2
+02CRKV30,klimatološka,Crkvice,14.12.2026 02:00,-1.47,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,14.12.2026 02:00,-0.86,98.0,0.00,,,,,
+02BAR010,glavna,Bar,14.12.2026 02:00,6.60,68.0,0.00,0.90,10,,0.2,1020.2
+02KOVR30,klimatološka,Kovren,14.12.2026 02:00,-2.73,100.0,0.00,,,,,
+02VELM20,klimatološka,Velimlje,14.12.2026 02:00,-0.80,89.6,0.00,1.00,10,1.20,0.0,
+02VIRP20,klimatološka,Virpazar,14.12.2026 02:00,0.80,98.0,0.00,,,,,
+02GRAD30,klimatološka,Gradac,14.12.2026 02:00,-5.03,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,14.12.2026 02:00,-0.98,100.0,,,,,,
+02BIST20,klimatološka,Bistrica,14.12.2026 02:00,-0.70,89.1,0.00,0.80,2,1.20,0.6,
+02ULCN10,glavna,Ulcinj,14.12.2026 02:00,1.60,84.0,0.00,3.30,6,3.50,0.0,1020.9
+02KOSA30,klimatološka,Kosanica,14.12.2026 02:00,-0.45,,,,,,,
+02LKOT20,klimatološka,Luka Kotor,14.12.2026 01:31,5.30,78.0,,0.40,,1.10,,1023.4
+02CTNJ10,glavna,Cetinje,14.12.2026 02:00,-2.80,96.0,0.00,0.30,20,,0.0,945.1
+02BOAN30,klimatološka,Boan,14.12.2026 02:00,-2.04,100.0,,,,,,
+02NIKS10,glavna,Nikšić,14.12.2026 02:00,1.20,76.0,0.00,1.30,32,,0.0,944.2
+02BERA20,glavna,Berane,14.12.2026 02:00,-2.82,93.2,0.00,0.30,32,0.80,,938.52
+02ZBLJ10,glavna,Žabljak,14.12.2026 02:00,-3.50,85.0,0.00,0.00,20,,0.6,853.2
+02HNOV10,glavna,Herceg Novi,14.12.2026 02:00,4.80,81.0,0.00,0.40,24,,0.0,1015.9
+02KOLS10,glavna,Kolašin,14.12.2026 02:00,-2.40,93.0,0.00,0.20,18,,0.0,910.2
+02DANL20,klimatološka,Danilovgrad,14.12.2026 02:00,1.00,,0.00,,,,,
+02PLJV10,glavna,Pljevlja,14.12.2026 02:00,-4.50,95.0,0.00,0.70,10,1.20,0.0,928.0
+02BPLJ20,klimatološka,Bijelo Polje,14.12.2026 02:00,-3.78,99.5,,,,,0.0,950.2
+02KUKO30,klimatološka,Kučka korita,14.12.2026 02:00,-2.16,91.0,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,14.12.2026 02:00,-0.46,98.2,,,,,,
+02PLZN20,klimatološka,Pluzine,14.12.2026 02:00,3.01,100.0,0.00,0.80,8,1.60,0.86,933.53
