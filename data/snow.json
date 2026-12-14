@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T06:01:21.784069+00:00",
-  "mjerenje_labela": "Nedjelja, 13.12.2026. 7h",
+  "updated_at": "2026-12-14T06:16:01.971042+00:00",
+  "mjerenje_labela": "Ponedjeljak, 14.12.2026. 7h",
   "stations": [
     {
       "naziv": "Andrijevica",
@@ -8,15 +8,15 @@
     },
     {
       "naziv": "Berane",
-      "vrijednost": 2.0
+      "vrijednost": 1.0
     },
     {
       "naziv": "Gusinje",
-      "vrijednost": 3.0
+      "vrijednost": 1.0
     },
     {
       "naziv": "Kolašin",
-      "vrijednost": 8.0
+      "vrijednost": 6.0
     },
     {
       "naziv": "Pljevlja",
@@ -24,11 +24,7 @@
     },
     {
       "naziv": "Rožaje",
-      "vrijednost": 6.0
-    },
-    {
-      "naziv": "Žabljak",
-      "vrijednost": 17.0
+      "vrijednost": 5.0
     }
   ]
 }
