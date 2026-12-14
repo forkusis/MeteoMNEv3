@@ -170164,3 +170164,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PDGR10,glavna,Podgorica,14.12.2026 22:40,4.60,79.0,0.00,0.50,6,,0.1,1014.4
 02ZBLJ10,glavna,Žabljak,14.12.2026 22:40,-1.30,84.0,0.00,1.30,26,,0.1,855.8
 02CTNJ10,glavna,Cetinje,14.12.2026 22:40,2.90,79.0,0.00,0.00,32,,0.8,945.1
+02VELM20,klimatološka,Velimlje,14.12.2026 23:00,-0.10,96.5,0.00,0.40,12,1.00,0.8,
+02MAMO30,klimatološka,Manastir Morača,14.12.2026 23:00,1.36,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,14.12.2026 23:00,-0.07,100.0,,,,,0.0,952.37
+02KOSA30,klimatološka,Kosanica,14.12.2026 23:00,-1.27,100.0,,,,,,
+02KOLS10,glavna,Kolašin,14.12.2026 23:00,0.30,97.0,0.00,0.50,24,,0.4,911.7
+02HNOV10,glavna,Herceg Novi,14.12.2026 23:00,7.20,75.0,0.00,0.80,24,,0.7,1015.6
+02PDGR10,glavna,Podgorica,14.12.2026 23:00,4.10,82.0,0.00,0.20,24,,0.0,1014.3
+02GOBU30,klimatološka,Gornja Bukovica,14.12.2026 23:00,-0.24,100.0,,,,,,
+02BIST20,klimatološka,Bistrica,14.12.2026 23:00,0.50,98.3,0.00,1.50,18,1.80,0.6,
+02IVKO30,klimatološka,Ivanova korita,14.12.2026 23:00,0.63,,0.00,,,,,
+02VIRP20,klimatološka,Virpazar,14.12.2026 23:00,3.20,97.0,0.00,,,,,
+02BERA20,glavna,Berane,14.12.2026 23:00,0.09,100.0,0.00,0.40,2,0.90,,941.21
+02PLZN20,klimatološka,Pluzine,14.12.2026 23:00,2.24,100.0,0.00,1.30,14,2.70,0.04,935.84
+02KOVR30,klimatološka,Kovren,14.12.2026 23:00,-0.10,100.0,0.00,,,,,
+02BAR010,glavna,Bar,14.12.2026 23:00,12.10,44.0,0.00,1.00,10,,0.3,1019.3
+02PLJV10,glavna,Pljevlja,14.12.2026 23:00,0.40,98.0,0.00,0.00,22,,0.0,930.7
+02LKOT20,klimatološka,Luka Kotor,14.12.2026 22:31,12.30,51.0,,3.60,,7.50,,1023.1
+02GRAD30,klimatološka,Gradac,14.12.2026 23:00,0.02,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,14.12.2026 23:00,-1.30,87.0,0.00,2.20,26,,0.9,856.0
+02DANL20,klimatološka,Danilovgrad,14.12.2026 23:00,1.90,,0.00,,,,,
+02NIKS10,glavna,Nikšić,14.12.2026 23:00,4.50,67.0,0.00,1.50,2,,0.0,944.8
+02CTNJ10,glavna,Cetinje,14.12.2026 23:00,2.80,70.0,0.00,2.00,26,,0.5,945.1
+02DDOB30,klimatološka,Donja Dobrilovina,14.12.2026 23:00,-0.04,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,14.12.2026 23:00,5.20,80.0,0.00,3.30,6,,0.0,1020.2
+02BOAN30,klimatološka,Boan,14.12.2026 23:00,-0.90,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,14.12.2026 23:00,3.13,79.9,,,,,,
+02KUKO30,klimatološka,Kučka korita,14.12.2026 23:00,-1.11,83.2,0.00,,,,,
