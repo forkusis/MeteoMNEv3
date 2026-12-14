@@ -169924,3 +169924,23 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ZBLJ10,glavna,Žabljak,14.12.2026 19:00,-1.20,94.0,0.00,1.30,24,,0.6,854.8
 02BPLJ20,klimatološka,Bijelo Polje,14.12.2026 19:00,0.25,100.0,,,,,0.0,951.25
 02CRKV30,klimatološka,Crkvice,14.12.2026 19:00,0.26,100.0,,,,,,
+02MOKR30,klimatološka,Mokro,14.12.2026 19:00,-0.03,95.7,,,,,,
+02MATE30,klimatološka,Matesevo,14.12.2026 19:00,-0.08,98.2,0.00,,,,,
+02STAB30,klimatološka,Stabna,14.12.2026 19:00,1.79,100.0,,,,,,
+02BAR010,glavna,Bar,14.12.2026 19:10,7.60,69.0,0.00,1.50,8,,0.3,1018.9
+02ZBLJ10,glavna,Žabljak,14.12.2026 19:10,-1.30,94.0,0.00,0.50,24,,0.3,854.9
+02UBLI20,klimatološka,Ubli,14.12.2026 19:00,3.73,,,,,,,
+02POSC30,klimatološka,Pošćenje,14.12.2026 19:00,0.10,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,14.12.2026 19:00,-0.77,100.0,,,,,,
+02KOLS10,glavna,Kolašin,14.12.2026 19:10,0.10,98.0,0.00,0.30,4,,0.2,910.6
+02NIKS10,glavna,Nikšić,14.12.2026 19:10,4.80,79.0,0.00,1.00,2,,0.0,943.6
+02SCPO30,klimatološka,Šćepan Polje,14.12.2026 19:00,2.96,100.0,,,,,,
+02VELK30,klimatološka,Velika,14.12.2026 19:00,-0.63,100.0,,,,,,
+02STIT30,klimatološka,Štitarica,14.12.2026 19:00,-0.05,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,14.12.2026 19:10,3.40,85.0,0.00,1.10,30,,0.7,1019.1
+02PLJV10,glavna,Pljevlja,14.12.2026 19:10,0.30,97.0,0.00,0.20,30,,0.6,929.6
+02PDGR10,glavna,Podgorica,14.12.2026 19:10,4.70,81.0,0.00,0.10,2,,0.2,1013.6
+02BUDV20,klimatološka,Budva,14.12.2026 19:00,8.43,85.5,,,,,0.0,1018.12
+02LKOT20,klimatološka,Luka Kotor,14.12.2026 18:46,7.50,83.0,,0.50,,1.20,,1022.5
+02CTNJ10,glavna,Cetinje,14.12.2026 19:10,0.00,96.0,0.00,0.20,4,,0.0,944.2
+02HNOV10,glavna,Herceg Novi,14.12.2026 19:10,7.80,77.0,0.00,0.40,24,,0.7,1014.8
