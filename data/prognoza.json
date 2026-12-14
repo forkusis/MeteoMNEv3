@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-14T11:45:59.253055+00:00",
+  "updated_at": "2026-12-14T12:01:23.508630+00:00",
   "dani": [
     {
-      "naslov": "Ponedjeljak, 14.12.2026.",
-      "azurirano": "14.12.2026. 06:02 CET",
-      "tekst": "Promjenljivo oblačno sa uslovima za rijetku pojavu slabih padavina. U višim predjelima na sjeveru mjestimično moguć slab snijeg a u nižim slaba susnježica i kiša. U južnim i centralnim oblastima u prvom dijelu dana tek ponegdje moguća slaba kratkotrajna kiša. Vjetar uglavnom slab, promjenljivog smjera, tokom noći sjeverni u pojačanju. Najviša dnevna temperatura vazduha od 0 do 12 stepeni.",
+      "naslov": "Utorak, 15.12.2026.",
+      "azurirano": "14.12.2026. 13:00 CET",
+      "tekst": "U južnim i centralnim predjelima pretežno sunčano, uz malu do umjerenu mjestimičnu oblačnost tokom prijepodneva. U sjevernim oblastima pretežno oblačno i uglavnom suvo. Vjetar mjestimično umjeren do jak, sjeverni i sjeveroistočni. Jutarnja temperatura vazduha od -5 do 9, najviša dnevna od -2 do 15 stepeni.",
       "podgorica": "Podgorica: Pretežno sunčano, uz slab do umjeren razvoj oblačnosti. Vjetar uglavnom slab do umjeren, promjenljivog smjera. Jutarnja temperatura vazduha oko 20, najviša dnevna oko 33 stepena."
     },
     {
-      "naslov": "Utorak, 15.12.2026.",
-      "azurirano": "13.12.2026. 11:38 CET",
-      "tekst": "U južnim i centralnim predjelima, ujutru ili prijepodne malo do umjereno oblačno, tokom dana pretežno sunčano. Na sjever umjereno do potpuno oblačno, prijepodne ponegdje slab snijeg ili susnježica. Vjetar umjeren do jak sjeverni. Jutarnja temperatura vazduha od -3 do 9, najviša dnevna od -2 do 15 stepeni.",
-      "podgorica": "Podgorica: Malo do umjereno oblačno, tokom dana dosta sunčanih perioda. Vjetar uglavnom umjeren do pojačan sjeverni. Jutarnja temperatura vazduha oko 6, najviša dnevna oko 13 stepeni."
+      "naslov": "Srijeda, 16.12.2026.",
+      "azurirano": "14.12.2026. 13:01 CET",
+      "tekst": "Pretežno sunčano. U kontinentalnim oblastima ujutru slab do umjeren mraz a u nižim predjelima na sjeveru ponegdje moguća magla ili povećana niska oblačnost. Vjetar uglavnom slab, promjenljivog smjera. Jutarnja temperatura vazduha od -8 do 6, najviša dnevna od 5 do 15 stepeni.",
+      "podgorica": "Podgorica: Sunčano. Jutarnja temperatura vazduha oko 0, najviša dnevna oko 13 stepeni."
     }
   ],
   "pomorci": {
     "naslov": "Za pomorce",
-    "azurirano": "14.12.2026. 07:03 CET",
-    "tekst": "UPOZORENJE: Krajem prognostičkog perioda udari Bure 25 do 35 čvorova. SINOPTIČKA SITUACIJA: Tokom prognostičkog perioda se očekuje premještanje plitkog ciklona iz Tirenskog mora na istok. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar na otvorenom moru uglavnom SE i E, 6 do 16 čvorova. Tokom noći vjetar će skrenuti na N i NE i biće u pojačanju na 12 do 22 čvora, sa udarima 25 do 35 čvorova. More 2 do 3, krajem prognostičkog perioda na otvorenom 3 do 4. Vidljivost 10 do 20 km. Promjenljivo oblačno i uglavnom suvo uz razvedravanje u drugom dijelu prognostičkog perioda. Najviša dnevna temperatura vazduha od 10 do 12 stepeni.",
+    "azurirano": "14.12.2026. 12:59 CET",
+    "tekst": "UPOZORENJE: Krajem prognostičkog perioda udari Bure 30 do 40 čvorova. SINOPTIČKA SITUACIJA: Tokom prognostičkog perioda se očekuje premještanje plitkog ciklona iz Tirenskog mora na istok. Tokom noći porast vazdušnog pritiska. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar na otvorenom moru uglavnom SE i E, 6 do 16 čvorova. Tokom noći vjetar će skrenuti na N i NE, i do kraja prognostičkog perioda biće u pojačanju na 12 do 22 čvora, ponegdje i do 26 čvorova, sa udarima 30 do 40 čvorova. More 2 do 3, sjutra prijepodne na otvorenom 3 do 4. Vidljivost 10 do 20 km. Promjenljivo oblačno uz razvedravanje u drugom dijelu prognostičkog perioda. Jutarnja temperatura vazduha od 7 do 9 stepeni, a najviša dnevna od 13 do 15 stepeni.",
     "podgorica": ""
   }
 }
