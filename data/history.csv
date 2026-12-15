@@ -170525,3 +170525,23 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02DDOB30,klimatološka,Donja Dobrilovina,15.12.2026 04:00,2.86,87.2,,,,,,
 02ZBLJ10,glavna,Žabljak,15.12.2026 04:00,-2.00,84.0,0.00,3.20,30,,0.6,857.2
 02GRAD30,klimatološka,Gradac,15.12.2026 04:00,-0.01,100.0,,,,,,
+02PLJV10,glavna,Pljevlja,15.12.2026 04:10,0.60,98.0,0.00,0.90,2,,0.2,932.1
+02MATE30,klimatološka,Matesevo,15.12.2026 04:00,-0.17,97.6,0.00,,,,,
+02SCPO30,klimatološka,Šćepan Polje,15.12.2026 04:00,2.42,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,15.12.2026 04:00,6.53,,,,,,,
+02NJGV30,klimatološka,Njegovuđa,15.12.2026 04:00,-1.38,100.0,,,,,,
+02NIKS10,glavna,Nikšić,15.12.2026 04:10,3.70,66.0,0.00,2.30,32,,0.1,945.7
+02STAB30,klimatološka,Stabna,15.12.2026 04:00,1.40,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,15.12.2026 04:10,6.10,74.0,0.00,0.30,22,,1.0,1016.9
+02CTNJ10,glavna,Cetinje,15.12.2026 04:10,0.30,73.0,0.00,1.20,10,,0.5,946.0
+02ZBLJ10,glavna,Žabljak,15.12.2026 04:10,-2.00,85.0,0.00,3.90,30,,0.7,857.3
+02PDGR10,glavna,Podgorica,15.12.2026 04:10,2.10,86.0,0.00,0.50,4,,0.0,1015.2
+02BUDV20,klimatološka,Budva,15.12.2026 04:00,11.34,42.0,,,,,0.0,1019.76
+02ULCN10,glavna,Ulcinj,15.12.2026 04:10,3.10,83.0,0.00,3.80,6,,0.2,1020.6
+02KOLS10,glavna,Kolašin,15.12.2026 04:10,1.30,84.0,0.00,1.30,2,8.30,1.0,912.5
+02BAR010,glavna,Bar,15.12.2026 04:10,10.10,49.0,0.00,2.50,30,,0.4,1020.3
+02MOKR30,klimatološka,Mokro,15.12.2026 04:00,2.07,71.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,15.12.2026 03:46,10.90,49.0,,1.80,,5.20,,1024.2
+02VELK30,klimatološka,Velika,15.12.2026 04:00,1.06,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,15.12.2026 04:00,2.03,81.9,,,,,,
+02STIT30,klimatološka,Štitarica,15.12.2026 04:00,0.35,100.0,,,,,,
