@@ -171683,3 +171683,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02DDOB30,klimatološka,Donja Dobrilovina,15.12.2026 22:00,0.48,100.0,,,,,,
 02PLZN20,klimatološka,Pluzine,15.12.2026 22:00,3.11,100.0,0.00,3.10,4,6.30,0.0,943.92
 02BPLJ20,klimatološka,Bijelo Polje,15.12.2026 22:00,0.55,91.2,,,,,0.0,961.68
+02ULCN10,glavna,Ulcinj,15.12.2026 22:10,5.20,58.0,0.00,2.90,10,8.50,0.0,1029.1
+02BAR010,glavna,Bar,15.12.2026 22:10,10.50,41.0,0.00,4.80,6,,0.4,1027.9
+02ZBLJ10,glavna,Žabljak,15.12.2026 22:10,-3.20,92.0,0.00,0.40,22,,0.0,863.8
+02BUDV20,klimatološka,Budva,15.12.2026 22:00,9.54,46.2,,,,,0.0,1027.02
+02SCPO30,klimatološka,Šćepan Polje,15.12.2026 22:00,2.46,100.0,,,,,,
+02NIKS10,glavna,Nikšić,15.12.2026 22:10,4.50,61.0,0.00,3.80,2,6.60,0.5,953.1
+02LKOT20,klimatološka,Luka Kotor,15.12.2026 21:46,11.30,46.0,,2.90,,6.00,,1031.6
+02UBLI20,klimatološka,Ubli,15.12.2026 22:00,2.78,,,,,,,
+02KOLS10,glavna,Kolašin,15.12.2026 22:10,0.90,81.0,0.00,0.80,32,,0.0,920.6
+02STAB30,klimatološka,Stabna,15.12.2026 22:00,1.48,99.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,15.12.2026 22:00,1.40,,0.00,,,,,
+02STIT30,klimatološka,Štitarica,15.12.2026 22:00,0.13,95.9,,,,,,
+02MATE30,klimatološka,Matesevo,15.12.2026 22:00,-0.59,78.5,0.00,,,,,
+02PDGR10,glavna,Podgorica,15.12.2026 22:10,9.00,46.0,0.00,3.00,32,,0.1,1023.7
+02HNOV10,glavna,Herceg Novi,15.12.2026 22:10,6.30,61.0,0.00,0.30,6,,0.0,1024.2
+02POSC30,klimatološka,Pošćenje,15.12.2026 22:00,1.39,85.5,,,,,,
+02PLJV10,glavna,Pljevlja,15.12.2026 22:10,0.70,96.0,0.00,0.30,16,,0.8,939.5
+02NJGV30,klimatološka,Njegovuđa,15.12.2026 22:00,-3.17,100.0,,,,,,
+02VELK30,klimatološka,Velika,15.12.2026 22:00,-4.51,99.2,,,,,,
+02CTNJ10,glavna,Cetinje,15.12.2026 22:10,-0.70,82.0,0.00,0.80,24,,0.5,953.7
+02MOKR30,klimatološka,Mokro,15.12.2026 22:00,1.71,73.0,,,,,,
