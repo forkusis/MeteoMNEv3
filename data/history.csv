@@ -171166,3 +171166,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,15.12.2026 13:16,14.00,37.0,,5.10,,10.40,,1027.3
 02PLJV10,glavna,Pljevlja,15.12.2026 13:40,3.00,76.0,0.00,1.20,2,,255.2,936.3
 02PDGR10,glavna,Podgorica,15.12.2026 13:40,11.90,32.0,0.00,5.20,32,,118.3,1019.0
+02BAR010,glavna,Bar,15.12.2026 14:00,13.50,31.0,0.00,3.60,4,,138.2,1024.0
+02MAMO30,klimatološka,Manastir Morača,15.12.2026 14:00,9.00,48.4,,,,,,
+02ZBLJ10,glavna,Žabljak,15.12.2026 14:00,-1.20,80.0,0.00,3.40,28,,157.3,861.1
+02GRAD30,klimatološka,Gradac,15.12.2026 14:00,2.48,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,15.12.2026 14:00,5.60,58.8,0.00,5.50,2,8.90,287.4,
+02BIST20,klimatološka,Bistrica,15.12.2026 14:00,3.20,64.8,0.00,3.20,2,4.70,94.3,
+02ULCN10,glavna,Ulcinj,15.12.2026 14:00,11.20,47.0,0.00,6.40,8,,121.9,1024.6
+02NIKS10,glavna,Nikšić,15.12.2026 14:00,7.00,45.0,0.00,3.90,2,,285.2,949.7
+02KOLS10,glavna,Kolašin,15.12.2026 14:00,2.20,64.0,0.00,2.90,2,,52.2,916.8
+02PLZN20,klimatološka,Pluzine,15.12.2026 14:00,3.96,98.6,0.00,7.70,32,12.00,78.23,940.96
+02GOBU30,klimatološka,Gornja Bukovica,15.12.2026 14:00,-1.19,98.8,,,,,,
+02PDGR10,glavna,Podgorica,15.12.2026 14:00,11.60,32.0,0.00,4.30,32,,145.2,1019.1
+02KOVR30,klimatološka,Kovren,15.12.2026 14:00,0.77,98.8,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,15.12.2026 14:00,3.95,69.3,,,,,,
+02BOAN30,klimatološka,Boan,15.12.2026 14:00,2.47,74.9,,,,,,
+02LKOT20,klimatološka,Luka Kotor,15.12.2026 13:31,13.60,42.0,,3.90,,6.60,,1027.4
+02CTNJ10,glavna,Cetinje,15.12.2026 14:00,8.10,37.0,0.00,1.70,26,,168.6,949.5
+02BERA20,glavna,Berane,15.12.2026 14:00,3.38,71.6,0.00,1.00,32,2.80,,946.79
+02IVKO30,klimatološka,Ivanova korita,15.12.2026 14:00,2.45,55.2,0.00,,,,,
+02PLJV10,glavna,Pljevlja,15.12.2026 14:00,3.50,73.0,0.00,2.60,6,3.30,174.3,936.5
+02KUKO30,klimatološka,Kučka korita,15.12.2026 14:00,-0.75,54.5,0.00,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,15.12.2026 14:00,2.61,77.7,,,,,,
+02VIRP20,klimatološka,Virpazar,15.12.2026 14:00,12.50,36.0,0.00,,,,,
+02KOSA30,klimatološka,Kosanica,15.12.2026 14:00,-0.81,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,15.12.2026 14:00,13.30,45.0,0.00,0.90,10,,96.5,1019.9
