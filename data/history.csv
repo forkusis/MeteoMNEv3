@@ -170498,3 +170498,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02CTNJ10,glavna,Cetinje,15.12.2026 03:40,0.10,84.0,0.00,0.80,24,,0.7,946.0
 02ZBLJ10,glavna,Žabljak,15.12.2026 03:40,-1.70,84.0,0.00,5.70,28,,1.0,856.9
 02BAR010,glavna,Bar,15.12.2026 03:40,10.70,46.0,0.00,0.30,2,,0.1,1020.2
+02KOSA30,klimatološka,Kosanica,15.12.2026 04:00,-1.22,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,15.12.2026 03:31,9.80,51.0,,1.10,,3.20,,1024.1
+02BPLJ20,klimatološka,Bijelo Polje,15.12.2026 04:00,0.20,100.0,,,,,0.0,953.7
+02GOBU30,klimatološka,Gornja Bukovica,15.12.2026 04:00,-0.97,100.0,,,,,,
+02BIST20,klimatološka,Bistrica,15.12.2026 04:00,3.00,74.1,0.00,0.90,8,1.40,0.6,
+02BOAN30,klimatološka,Boan,15.12.2026 04:00,0.47,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,15.12.2026 04:00,2.60,,0.00,,,,,
+02KOLS10,glavna,Kolašin,15.12.2026 04:00,1.20,87.0,0.00,2.60,2,,0.1,912.4
+02PDGR10,glavna,Podgorica,15.12.2026 04:00,1.90,86.0,0.00,0.40,4,,0.0,1015.1
+02HNOV10,glavna,Herceg Novi,15.12.2026 04:00,6.10,69.0,0.00,0.90,24,,0.0,1017.0
+02BERA20,glavna,Berane,15.12.2026 04:00,-0.61,100.0,0.00,0.90,8,2.00,,942.57
+02KUKO30,klimatološka,Kučka korita,15.12.2026 04:00,-2.05,84.0,0.00,,,,,
+02VELM20,klimatološka,Velimlje,15.12.2026 04:00,-3.40,98.8,0.00,1.20,12,2.00,1.9,
+02PLZN20,klimatološka,Pluzine,15.12.2026 04:00,2.86,100.0,0.00,3.30,32,7.10,0.0,937.04
+02CRKV30,klimatološka,Crkvice,15.12.2026 04:00,1.72,82.3,,,,,,
+02PLJV10,glavna,Pljevlja,15.12.2026 04:00,0.60,98.0,0.00,0.90,2,,0.4,932.1
+02MAMO30,klimatološka,Manastir Morača,15.12.2026 04:00,2.02,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,15.12.2026 04:00,-0.69,79.4,0.00,,,,,
+02VIRP20,klimatološka,Virpazar,15.12.2026 04:00,0.80,100.0,0.00,,,,,
+02BAR010,glavna,Bar,15.12.2026 04:00,10.00,46.0,0.00,1.90,30,,0.4,1020.2
+02CTNJ10,glavna,Cetinje,15.12.2026 04:00,0.00,83.0,0.00,0.30,4,,1.0,945.9
+02ULCN10,glavna,Ulcinj,15.12.2026 04:00,2.50,82.0,0.00,1.80,30,,0.5,1020.7
+02NIKS10,glavna,Nikšić,15.12.2026 04:00,3.40,67.0,0.00,2.30,32,,0.3,945.6
+02KOVR30,klimatološka,Kovren,15.12.2026 04:00,-0.46,100.0,0.00,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,15.12.2026 04:00,2.86,87.2,,,,,,
+02ZBLJ10,glavna,Žabljak,15.12.2026 04:00,-2.00,84.0,0.00,3.20,30,,0.6,857.2
+02GRAD30,klimatološka,Gradac,15.12.2026 04:00,-0.01,100.0,,,,,,
