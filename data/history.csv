@@ -171618,3 +171618,23 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ULCN10,glavna,Ulcinj,15.12.2026 21:00,5.50,58.0,0.00,4.20,8,,0.0,1028.9
 02STIT30,klimatološka,Štitarica,15.12.2026 20:00,-0.13,96.1,,,,,,
 02POSC30,klimatološka,Pošćenje,15.12.2026 20:00,1.44,87.5,,,,,,
+02POSC30,klimatološka,Pošćenje,15.12.2026 21:00,1.84,84.7,,,,,,
+02KOLS10,glavna,Kolašin,15.12.2026 21:10,1.00,81.0,0.00,2.30,32,6.60,0.2,920.4
+02VELK30,klimatološka,Velika,15.12.2026 21:00,-4.43,97.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,15.12.2026 21:00,2.83,100.0,,,,,,
+02PDGR10,glavna,Podgorica,15.12.2026 21:10,8.60,48.0,0.00,4.00,32,6.20,0.5,1023.7
+02ULCN10,glavna,Ulcinj,15.12.2026 21:10,5.30,56.0,0.00,4.50,8,,0.1,1028.9
+02STIT30,klimatološka,Štitarica,15.12.2026 21:00,0.04,96.1,,,,,,
+02ZBLJ10,glavna,Žabljak,15.12.2026 21:10,-1.90,89.0,0.00,1.40,22,,0.0,863.8
+02BAR010,glavna,Bar,15.12.2026 21:10,10.70,39.0,0.00,10.00,4,,0.5,1027.6
+02HNOV10,glavna,Herceg Novi,15.12.2026 21:10,6.20,65.0,0.00,0.50,24,,0.8,1023.7
+02NJGV30,klimatološka,Njegovuđa,15.12.2026 21:00,-1.98,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,15.12.2026 21:10,-0.50,81.0,0.00,0.70,6,,0.7,953.8
+02STAB30,klimatološka,Stabna,15.12.2026 21:00,3.89,79.1,,,,,,
+02MOKR30,klimatološka,Mokro,15.12.2026 21:00,1.58,74.9,,,,,,
+02BUDV20,klimatološka,Budva,15.12.2026 21:00,10.02,43.6,,,,,0.0,1026.78
+02UBLI20,klimatološka,Ubli,15.12.2026 21:00,1.59,,,,,,,
+02LKOT20,klimatološka,Luka Kotor,15.12.2026 20:46,11.50,52.0,,4.50,,10.10,,1031.4
+02PLJV10,glavna,Pljevlja,15.12.2026 21:10,0.50,96.0,0.00,0.30,2,,0.0,939.3
+02MATE30,klimatološka,Matesevo,15.12.2026 21:00,-0.81,78.1,0.00,,,,,
+02NIKS10,glavna,Nikšić,15.12.2026 21:10,4.90,60.0,0.00,5.60,4,10.70,0.9,953.1
