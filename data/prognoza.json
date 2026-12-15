@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-15T11:46:06.884710+00:00",
+  "updated_at": "2026-12-15T12:01:21.509336+00:00",
   "dani": [
     {
-      "naslov": "Utorak, 15.12.2026.",
-      "azurirano": "15.12.2026. 06:48 CET",
-      "tekst": "U južnim i centralnim predjelima pretežno sunčano, uz malu do umjerenu mjestimičnu oblačnost tokom prijepodneva. U sjevernim oblastima pretežno oblačno i uglavnom suvo. Vjetar mjestimično umjeren do jak, sjeverni i sjeveroistočni. Najviša dnevna temperatura vazduha od -1 do 15 stepeni.",
+      "naslov": "Srijeda, 16.12.2026.",
+      "azurirano": "15.12.2026. 12:59 CET",
+      "tekst": "Pretežno sunčano. U kontinentalnim oblastima ujutru slab do umjeren mraz a u nižim predjelima na sjeveru ponegdje moguća magla ili povećana niska oblačnost. Vjetar uglavnom slab, promjenljivog smjera. Jutarnja temperatura vazduha od -8 do 6, najviša dnevna od 5 do 15 stepeni.",
       "podgorica": "Podgorica: Pretežno sunčano, uz slab do umjeren razvoj oblačnosti. Vjetar uglavnom slab do umjeren, promjenljivog smjera. Jutarnja temperatura vazduha oko 20, najviša dnevna oko 33 stepena."
     },
     {
-      "naslov": "Srijeda, 16.12.2026.",
+      "naslov": "Četvrtak, 17.12.2026.",
       "azurirano": "14.12.2026. 13:01 CET",
       "tekst": "Pretežno sunčano. U kontinentalnim oblastima ujutru slab do umjeren mraz a u nižim predjelima na sjeveru ponegdje moguća magla ili povećana niska oblačnost. Vjetar uglavnom slab, promjenljivog smjera. Jutarnja temperatura vazduha od -8 do 6, najviša dnevna od 5 do 15 stepeni.",
       "podgorica": "Podgorica: Sunčano. Jutarnja temperatura vazduha oko 0, najviša dnevna oko 13 stepeni."
@@ -16,8 +16,8 @@
   ],
   "pomorci": {
     "naslov": "Za pomorce",
-    "azurirano": "15.12.2026. 06:45 CET",
-    "tekst": "UPOZORENJE: Tokom dana udari Bure 25 do 35 čvorova. SINOPTIČKA SITUACIJA: Iznad Jadranskog mora jača anticiklon sa zapada. Osa visinskog grebena nalazi se iznad zapadne Evrope. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar na otvorenom moru uglavnom N i NE, tokom dana u pojačanju na 10 do 20 čvorova, ponegdje i do 25 čvorova, sa udarima 25 do 35 čvorova. Tokom noći će N i NE vjetar slabiti, do kraja prognostičkog perioda na 5 do 15 čvorova. More uz obalu 2 do 3, na otvorenom 3 do 4. Vidljivost oko 20 km. Pretežno vedro. Najviša dnevna temperatura vazduha od 13 do 15 stepeni.",
+    "azurirano": "15.12.2026. 12:58 CET",
+    "tekst": "UPOZORENJE: Tokom dana udari Bure 25 do 35 čvorova. SINOPTIČKA SITUACIJA: Iznad Jadranskog mora jača anticiklon sa zapada. Osa visinskog grebena nalazi se iznad zapadne Evrope. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar na otvorenom moru uglavnom N i NE, 10 do 20 čvorova, ponegdje i do 25 čvorova, sa udarima 25 do 35 čvorova. Tokom noći će N i NE vjetar oslabiti na 5 do 15 čvorova. Sjutra prijepodne vjetar na otvorenom moru promjenljivog smjera 2 do 12 čvorova. More uz obalu 2 do 3, na otvorenom 3 do 4. U drugom dijelu prognostičkog perioda more u smirivanju, uz obalu na 1 do 2 a na otvorenom na 2 do 3. Vidljivost oko 20 km ili veća. Pretežno vedro. Jutarnja temperatura vazduha od 5 do 8 stepeni, a najviša dnevna od 13 do 15 stepeni.",
     "podgorica": ""
   }
 }
