@@ -172057,3 +172057,30 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,16.12.2026 03:40,0.20,97.0,0.00,0.60,28,,0.3,940.2
 02LKOT20,klimatološka,Luka Kotor,16.12.2026 03:16,7.60,58.0,,0.80,,1.60,,1032.7
 02KOLS10,glavna,Kolašin,16.12.2026 03:40,-4.00,93.0,0.00,0.70,18,,0.1,921.1
+02KOVR30,klimatološka,Kovren,16.12.2026 04:00,-2.31,100.0,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,16.12.2026 03:31,7.30,61.0,,0.60,,1.50,,1032.8
+02BOAN30,klimatološka,Boan,16.12.2026 04:00,-3.94,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,16.12.2026 04:00,0.60,,0.00,,,,,
+02KOSA30,klimatološka,Kosanica,16.12.2026 04:00,-5.82,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,16.12.2026 04:00,-5.50,94.0,0.00,1.20,22,,0.0,864.5
+02DDOB30,klimatološka,Donja Dobrilovina,16.12.2026 04:00,-1.83,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,16.12.2026 04:00,-6.71,100.0,,,,,,
+02BAR010,glavna,Bar,16.12.2026 04:00,7.80,45.0,0.00,2.40,10,,1.2,1029.5
+02PLZN20,klimatološka,Pluzine,16.12.2026 04:00,0.55,100.0,0.00,0.00,32,0.90,0.0,944.9
+02PDGR10,glavna,Podgorica,16.12.2026 04:00,2.70,70.0,0.00,0.80,6,,0.3,1024.8
+02GRAD30,klimatološka,Gradac,16.12.2026 04:00,-0.25,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,16.12.2026 04:00,-5.23,75.6,0.00,,,,,
+02VELM20,klimatološka,Velimlje,16.12.2026 04:00,-2.30,88.9,0.00,0.40,32,0.60,0.0,
+02MAMO30,klimatološka,Manastir Morača,16.12.2026 04:00,-1.71,100.0,,,,,,
+02KOLS10,glavna,Kolašin,16.12.2026 04:00,-4.20,93.0,0.00,0.40,16,,0.1,921.3
+02CTNJ10,glavna,Cetinje,16.12.2026 04:00,-3.60,95.0,0.00,0.20,28,,0.4,954.2
+02HNOV10,glavna,Herceg Novi,16.12.2026 04:00,6.50,67.0,0.00,0.40,26,,0.0,1025.1
+02NIKS10,glavna,Nikšić,16.12.2026 04:00,0.40,75.0,0.00,1.60,2,,0.0,953.6
+02ULCN10,glavna,Ulcinj,16.12.2026 04:00,2.30,72.0,0.00,1.80,30,2.10,0.0,1030.4
+02CRKV30,klimatološka,Crkvice,16.12.2026 04:00,-3.58,100.0,,,,,,
+02VIRP20,klimatološka,Virpazar,16.12.2026 04:00,-0.40,98.0,0.00,,,,,
+02IVKO30,klimatološka,Ivanova korita,16.12.2026 04:00,-1.81,73.9,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,16.12.2026 04:00,-0.02,95.9,,,,,0.0,962.47
+02BIST20,klimatološka,Bistrica,16.12.2026 04:00,-2.30,95.4,0.00,0.50,18,0.60,0.6,
+02BERA20,glavna,Berane,16.12.2026 04:00,-1.28,90.2,0.00,0.50,32,1.30,,951.45
+02PLJV10,glavna,Pljevlja,16.12.2026 04:00,0.20,97.0,0.00,0.80,12,1.00,0.0,940.2
