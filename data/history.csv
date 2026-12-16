@@ -172626,3 +172626,27 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ULCN10,glavna,Ulcinj,16.12.2026 12:40,12.90,45.0,0.00,2.20,6,,428.3,1029.5
 02PDGR10,glavna,Podgorica,16.12.2026 12:40,11.90,43.0,0.00,1.00,18,,365.1,1023.6
 02LKOT20,klimatološka,Luka Kotor,16.12.2026 12:16,10.80,60.0,,1.10,,1.60,,1032.2
+02HNOV10,glavna,Herceg Novi,16.12.2026 13:00,13.10,63.0,0.00,1.10,8,,47.4,1024.5
+02KOLS10,glavna,Kolašin,16.12.2026 13:00,4.30,69.0,0.00,1.40,32,,43.3,919.7
+02VELM20,klimatološka,Velimlje,16.12.2026 13:00,10.70,48.2,0.00,0.70,12,1.20,364.9,
+02GOBU30,klimatološka,Gornja Bukovica,16.12.2026 13:00,4.36,80.3,,,,,,
+02DANL20,klimatološka,Danilovgrad,16.12.2026 13:00,12.20,,0.00,,,,,
+02BIST20,klimatološka,Bistrica,16.12.2026 13:00,3.50,74.8,0.00,1.40,20,1.90,379.1,
+02BERA20,glavna,Berane,16.12.2026 13:00,5.49,58.4,0.00,1.10,14,2.20,,949.44
+02MAMO30,klimatološka,Manastir Morača,16.12.2026 13:00,13.33,47.9,,,,,,
+02ZBLJ10,glavna,Žabljak,16.12.2026 13:00,5.00,75.0,0.00,0.20,24,,391.0,863.6
+02NIKS10,glavna,Nikšić,16.12.2026 13:00,12.00,43.0,0.00,1.20,16,,365.4,952.3
+02GRAD30,klimatološka,Gradac,16.12.2026 13:00,1.54,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,16.12.2026 13:00,2.92,97.9,,,,,,
+02ULCN10,glavna,Ulcinj,16.12.2026 13:00,13.30,41.0,0.00,3.80,6,,409.9,1029.3
+02VIRP20,klimatološka,Virpazar,16.12.2026 13:00,9.20,56.0,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,16.12.2026 12:31,11.30,56.0,,1.00,,2.10,,1032.2
+02PLJV10,glavna,Pljevlja,16.12.2026 13:00,4.30,74.0,0.00,2.30,18,,329.6,938.3
+02BOAN30,klimatološka,Boan,16.12.2026 13:00,5.80,73.0,,,,,,
+02BAR010,glavna,Bar,16.12.2026 13:00,13.20,55.0,0.00,0.50,20,,360.9,1028.9
+02KUKO30,klimatološka,Kučka korita,16.12.2026 13:00,5.35,52.3,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,16.12.2026 13:00,5.67,64.2,,,,,248.99,960.39
+02CTNJ10,glavna,Cetinje,16.12.2026 13:00,10.80,48.0,0.00,1.10,12,,357.3,953.0
+02PDGR10,glavna,Podgorica,16.12.2026 13:00,12.30,41.0,0.00,0.80,4,,346.2,1023.3
+02CRKV30,klimatološka,Crkvice,16.12.2026 13:00,5.35,85.7,,,,,,
+02IVKO30,klimatološka,Ivanova korita,16.12.2026 13:00,7.23,56.3,0.00,,,,,
