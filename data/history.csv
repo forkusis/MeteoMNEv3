@@ -173203,3 +173203,28 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,16.12.2026 21:40,-1.50,98.0,0.00,0.20,18,,0.0,937.4
 02LKOT20,klimatološka,Luka Kotor,16.12.2026 21:16,6.60,89.0,,0.70,,1.30,,1032.0
 02CTNJ10,glavna,Cetinje,16.12.2026 21:40,-1.90,96.0,0.00,0.40,20,,0.7,953.5
+02KOVR30,klimatološka,Kovren,16.12.2026 22:00,0.04,100.0,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,16.12.2026 21:31,6.30,90.0,,0.90,,1.80,,1031.8
+02GOBU30,klimatološka,Gornja Bukovica,16.12.2026 22:00,-5.50,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,16.12.2026 22:00,-3.90,85.9,0.00,,,,,
+02IVKO30,klimatološka,Ivanova korita,16.12.2026 22:00,-0.05,86.7,0.00,,,,,
+02PDGR10,glavna,Podgorica,16.12.2026 22:00,4.10,77.0,0.00,1.00,2,,0.2,1023.1
+02KOSA30,klimatološka,Kosanica,16.12.2026 22:00,-10.53,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,16.12.2026 22:00,-0.48,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,16.12.2026 22:00,6.90,88.0,0.00,0.60,30,,0.3,1024.2
+02BAR010,glavna,Bar,16.12.2026 22:00,6.80,78.0,0.00,1.40,6,,0.3,1028.6
+02PLZN20,klimatološka,Pluzine,16.12.2026 22:00,-0.03,100.0,0.00,0.50,16,1.10,0.0,943.4
+02PLJV10,glavna,Pljevlja,16.12.2026 22:00,-1.30,98.0,0.00,0.60,18,,1.1,937.3
+02NIKS10,glavna,Nikšić,16.12.2026 22:00,0.90,83.0,0.00,2.00,2,,0.5,952.7
+02KOLS10,glavna,Kolašin,16.12.2026 22:00,-3.20,97.0,0.00,0.00,6,,0.0,919.5
+02BPLJ20,klimatološka,Bijelo Polje,16.12.2026 22:00,-1.64,100.0,,,,,0.0,959.68
+02BIST20,klimatološka,Bistrica,16.12.2026 22:00,-2.70,96.4,0.00,0.20,24,0.40,0.8,
+02GRAD30,klimatološka,Gradac,16.12.2026 22:00,-0.73,100.0,,,,,,
+02VIRP20,klimatološka,Virpazar,16.12.2026 22:00,1.20,97.0,0.00,,,,,
+02ULCN10,glavna,Ulcinj,16.12.2026 22:00,2.40,88.0,0.00,1.90,2,,0.5,1028.9
+02ZBLJ10,glavna,Žabljak,16.12.2026 22:00,-1.50,98.0,0.00,1.10,22,,0.6,862.9
+02VELM20,klimatološka,Velimlje,16.12.2026 22:00,-0.10,94.0,0.00,0.30,6,0.90,3.5,
+02BERA20,glavna,Berane,16.12.2026 22:00,-2.51,99.2,0.00,0.00,32,0.40,,948.48
+02BOAN30,klimatološka,Boan,16.12.2026 22:00,-3.34,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,16.12.2026 22:00,-2.00,97.0,0.00,0.10,6,,0.7,953.5
+02MAMO30,klimatološka,Manastir Morača,16.12.2026 22:00,-0.91,100.0,,,,,,
