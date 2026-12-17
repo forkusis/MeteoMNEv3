@@ -174796,3 +174796,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ULCN10,glavna,Ulcinj,17.12.2026 23:40,3.40,88.0,0.00,1.70,2,,0.2,1024.6
 02HNOV10,glavna,Herceg Novi,17.12.2026 23:40,7.30,96.0,0.00,0.20,28,,0.5,1019.6
 02LKOT20,klimatološka,Luka Kotor,17.12.2026 23:16,6.30,96.0,,0.90,,2.00,,1027.3
+02ZBLJ10,glavna,Žabljak,18.12.2026 00:00,-1.50,97.0,0.00,0.80,22,,0.3,858.3
+02VIRP20,klimatološka,Virpazar,18.12.2026 00:00,1.00,100.0,0.00,,,,,
+02PLZN20,klimatološka,Pluzine,18.12.2026 00:00,0.60,100.0,0.00,0.30,32,1.20,1979.31,938.2
+02BERA20,glavna,Berane,18.12.2026 00:00,-1.94,100.0,0.00,0.40,32,1.00,,943.11
+02BOAN30,klimatološka,Boan,18.12.2026 00:00,-2.85,100.0,,,,,,
+02KOLS10,glavna,Kolašin,18.12.2026 00:00,-1.30,96.0,0.00,0.30,20,,0.0,915.2
+02DANL20,klimatološka,Danilovgrad,18.12.2026 00:00,-0.10,,0.00,,,,,
+02KUKO30,klimatološka,Kučka korita,18.12.2026 00:00,-0.67,68.1,0.00,,,,,
+02GRAD30,klimatološka,Gradac,18.12.2026 00:00,-0.85,100.0,,,,,,
+02PLJV10,glavna,Pljevlja,18.12.2026 00:00,-1.00,99.0,0.00,0.30,6,,0.0,932.1
+02PDGR10,glavna,Podgorica,18.12.2026 00:00,3.50,84.0,0.00,0.70,4,,0.5,1018.7
+02CTNJ10,glavna,Cetinje,18.12.2026 00:00,-2.70,97.0,0.00,0.00,20,,0.0,949.5
+02MAMO30,klimatološka,Manastir Morača,18.12.2026 00:00,-1.23,100.0,0.00,,,,,
+02BAR010,glavna,Bar,18.12.2026 00:00,6.00,67.0,0.00,1.70,8,2.20,0.9,1024.0
+02HNOV10,glavna,Herceg Novi,18.12.2026 00:00,6.70,96.0,0.00,0.70,24,,0.8,1019.7
+02LKOT20,klimatološka,Luka Kotor,17.12.2026 23:31,5.90,96.0,,0.70,,1.80,,1027.2
+02BPLJ20,klimatološka,Bijelo Polje,18.12.2026 00:00,-1.29,100.0,,,,,0.0,954.18
+02KOSA30,klimatološka,Kosanica,18.12.2026 00:00,-4.19,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,18.12.2026 00:00,3.10,89.0,0.00,2.10,2,,0.3,1024.5
+02KOVR30,klimatološka,Kovren,18.12.2026 00:00,3.62,88.9,0.00,,,,,
+02BIST20,klimatološka,Bistrica,18.12.2026 00:00,-1.10,97.7,0.00,0.80,24,1.00,0.6,
+02GOBU30,klimatološka,Gornja Bukovica,18.12.2026 00:00,-2.70,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,18.12.2026 00:00,-0.72,88.3,0.00,,,,,
+02CRKV30,klimatološka,Crkvice,18.12.2026 00:00,-0.74,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,18.12.2026 00:00,-1.90,95.9,0.00,0.70,26,0.90,0.0,
+02NIKS10,glavna,Nikšić,18.12.2026 00:00,-0.30,91.0,0.00,0.40,18,,0.4,948.5
