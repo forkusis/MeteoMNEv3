@@ -174664,3 +174664,37 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02PLJV10,glavna,Pljevlja,17.12.2026 21:40,-0.50,99.0,0.00,0.90,12,,1.4,932.3
 02PDGR10,glavna,Podgorica,17.12.2026 21:40,4.50,83.0,0.00,0.30,32,,0.0,1018.9
 02HNOV10,glavna,Herceg Novi,17.12.2026 21:40,8.10,95.0,0.00,0.10,26,,0.9,1019.9
+02PDGR10,glavna,Podgorica,17.12.2026 22:00,4.00,85.0,0.00,0.40,32,,0.4,1018.9
+02STIT30,klimatološka,Štitarica,17.12.2026 22:00,-1.21,100.0,,,,,,
+02BAR010,glavna,Bar,17.12.2026 22:00,7.30,64.0,0.00,0.80,6,,0.2,1024.1
+02MATE30,klimatološka,Matesevo,17.12.2026 22:00,-3.23,98.1,0.00,,,,,
+02VELM20,klimatološka,Velimlje,17.12.2026 22:00,-0.80,96.9,0.00,1.00,10,1.50,2.5,
+02LKOT20,klimatološka,Luka Kotor,17.12.2026 21:31,6.70,95.0,,0.70,,1.40,,1027.5
+02HNOV10,glavna,Herceg Novi,17.12.2026 22:00,7.70,95.0,0.00,0.90,24,,1.7,1019.8
+02DANL20,klimatološka,Danilovgrad,17.12.2026 22:00,1.10,,0.00,,,,,
+02KOLS10,glavna,Kolašin,17.12.2026 22:00,-1.30,97.0,0.00,0.80,22,,0.2,915.3
+02GOBU30,klimatološka,Gornja Bukovica,17.12.2026 22:00,-2.94,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,17.12.2026 22:00,0.41,81.5,0.00,,,,,
+02GRAD30,klimatološka,Gradac,17.12.2026 22:00,-0.73,100.0,,,,,,
+02PLJV10,glavna,Pljevlja,17.12.2026 22:00,-0.60,99.0,0.00,0.60,28,,0.0,932.3
+02BIST20,klimatološka,Bistrica,17.12.2026 22:00,-1.40,97.6,0.00,1.00,18,1.20,0.6,
+02STAB30,klimatološka,Stabna,17.12.2026 22:00,0.20,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,17.12.2026 22:00,-1.10,97.0,0.00,0.30,22,,0.0,858.6
+02NIKS10,glavna,Nikšić,17.12.2026 22:00,0.70,87.0,0.00,0.50,4,,0.0,948.6
+02ULCN10,glavna,Ulcinj,17.12.2026 22:00,3.30,91.0,0.00,1.40,2,,0.0,1024.6
+02SCPO30,klimatološka,Šćepan Polje,17.12.2026 22:00,0.85,100.0,,,,,,
+02PLZN20,klimatološka,Pluzine,17.12.2026 22:00,1.46,100.0,0.00,0.00,32,0.50,1979.31,938.31
+02NJGV30,klimatološka,Njegovuđa,17.12.2026 22:00,6.54,60.8,,,,,,
+02BERA20,glavna,Berane,17.12.2026 22:00,-1.41,100.0,0.00,0.00,32,0.80,,943.25
+02KOVR30,klimatološka,Kovren,17.12.2026 22:00,3.53,100.0,0.00,,,,,
+02MOKR30,klimatološka,Mokro,17.12.2026 22:00,-2.81,96.8,,,,,,
+02CTNJ10,glavna,Cetinje,17.12.2026 22:00,-1.70,96.0,0.00,0.00,32,,0.1,949.5
+02CRKV30,klimatološka,Crkvice,17.12.2026 22:00,-0.40,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,17.12.2026 22:00,-1.17,85.1,0.00,,,,,
+02VELK30,klimatološka,Velika,17.12.2026 22:00,0.72,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,17.12.2026 22:00,-0.95,100.0,,,,,0.0,954.38
+02MAMO30,klimatološka,Manastir Morača,17.12.2026 22:00,-0.83,100.0,,,,,,
+02BOAN30,klimatološka,Boan,17.12.2026 22:00,-1.96,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,17.12.2026 22:00,-2.26,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,17.12.2026 22:00,-8.40,100.0,,,,,,
+02VIRP20,klimatološka,Virpazar,17.12.2026 22:00,2.10,100.0,0.00,,,,,
