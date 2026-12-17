@@ -1,34 +1,22 @@
 {
-  "updated_at": "2026-12-17T06:01:17.077138+00:00",
-  "mjerenje_labela": "Srijeda, 16.12.2026. Visina snijega u    7h (cm)",
+  "updated_at": "2026-12-17T06:15:55.288502+00:00",
+  "mjerenje_labela": "Četvrtak, 17.12.2026. 7h",
   "stations": [
     {
       "naziv": "Andrijevica",
       "vrijednost": 5.0
     },
     {
-      "naziv": "Berane",
-      "vrijednost": 1.0
-    },
-    {
-      "naziv": "Gusinje",
-      "vrijednost": 1.0
-    },
-    {
       "naziv": "Kolašin",
       "vrijednost": 6.0
     },
     {
-      "naziv": "Pljevlja",
-      "vrijednost": 2.0
-    },
-    {
       "naziv": "Rožaje",
-      "vrijednost": 7.0
+      "vrijednost": 6.0
     },
     {
       "naziv": "Žabljak",
-      "vrijednost": 18.0
+      "vrijednost": 16.0
     }
   ]
 }
