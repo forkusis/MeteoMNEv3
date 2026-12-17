@@ -174578,3 +174578,23 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02BPLJ20,klimatološka,Bijelo Polje,17.12.2026 20:00,-0.96,100.0,,,,,0.0,954.51
 02MAMO30,klimatološka,Manastir Morača,17.12.2026 20:00,0.47,100.0,,,,,,
 02KOLS10,glavna,Kolašin,17.12.2026 20:00,-0.70,97.0,0.00,0.80,20,,0.6,915.5
+02VELK30,klimatološka,Velika,17.12.2026 20:00,1.36,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,17.12.2026 20:00,-0.99,100.0,,,,,,
+02NIKS10,glavna,Nikšić,17.12.2026 20:30,1.50,83.0,0.00,1.70,32,,0.8,948.8
+02HNOV10,glavna,Herceg Novi,17.12.2026 20:30,8.50,92.0,0.00,0.10,24,,1.2,1019.9
+02UBLI20,klimatološka,Ubli,17.12.2026 20:00,5.38,,,,,,,
+02ULCN10,glavna,Ulcinj,17.12.2026 20:30,4.20,91.0,0.00,1.00,2,,0.0,1024.6
+02BUDV20,klimatološka,Budva,17.12.2026 20:00,8.11,100.0,,,,,0.0,1023.48
+02SCPO30,klimatološka,Šćepan Polje,17.12.2026 20:00,1.72,100.0,,,,,,
+02KOLS10,glavna,Kolašin,17.12.2026 20:30,-0.70,97.0,0.00,0.00,16,,0.2,915.5
+02STIT30,klimatološka,Štitarica,17.12.2026 20:00,0.24,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,17.12.2026 20:06,7.20,95.0,,1.20,,2.10,,1027.7
+02BAR010,glavna,Bar,17.12.2026 20:30,7.60,80.0,0.00,1.60,8,,0.7,1024.2
+02STAB30,klimatološka,Stabna,17.12.2026 20:00,1.23,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,17.12.2026 20:30,-0.80,98.0,0.00,1.20,22,,0.1,859.0
+02NJGV30,klimatološka,Njegovuđa,17.12.2026 20:00,-2.10,100.0,,,,,,
+02PDGR10,glavna,Podgorica,17.12.2026 20:30,4.20,84.0,0.00,0.80,4,1.20,1.2,1019.0
+02MOKR30,klimatološka,Mokro,17.12.2026 20:00,-2.53,95.3,,,,,,
+02MATE30,klimatološka,Matesevo,17.12.2026 20:00,-1.98,98.1,0.00,,,,,
+02PLJV10,glavna,Pljevlja,17.12.2026 20:30,-0.40,99.0,0.00,0.20,4,,0.0,932.7
+02CTNJ10,glavna,Cetinje,17.12.2026 20:30,-1.70,96.0,0.00,0.00,32,,0.6,949.7
