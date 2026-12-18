@@ -175748,3 +175748,14 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02UBLI20,klimatološka,Ubli,18.12.2026 16:00,9.22,,,,,,,
 02CTNJ10,glavna,Cetinje,18.12.2026 16:10,5.80,93.0,0.00,,12,,0.8,947.2
 02DDOB30,klimatološka,Donja Dobrilovina,18.12.2026 16:00,5.80,87.8,,,,,,
+02BAR010,glavna,Bar,18.12.2026 16:50,14.90,60.0,0.00,0.70,10,,0.1,1021.1
+02PLJV10,glavna,Pljevlja,18.12.2026 16:50,8.60,60.0,0.00,2.80,16,,0.1,928.3
+02MAMO30,klimatološka,Manastir Morača,18.12.2026 17:00,4.79,94.0,,,,,,
+02KOLS10,glavna,Kolašin,18.12.2026 16:50,5.60,86.0,0.00,1.90,14,,0.3,912.4
+02PDGR10,glavna,Podgorica,18.12.2026 16:50,8.70,69.0,0.00,0.40,32,,0.0,1016.4
+02HNOV10,glavna,Herceg Novi,18.12.2026 16:50,14.30,69.0,0.00,4.10,8,,0.6,1016.5
+02ULCN10,glavna,Ulcinj,18.12.2026 16:50,9.00,76.0,0.00,4.20,8,,0.1,1021.8
+02LKOT20,klimatološka,Luka Kotor,18.12.2026 16:21,16.00,58.0,,,,,,1023.8
+02NIKS10,glavna,Nikšić,18.12.2026 16:50,5.50,81.0,0.00,2.10,12,,0.0,946.3
+02ZBLJ10,glavna,Žabljak,18.12.2026 16:50,3.60,67.0,0.00,1.40,10,,0.4,854.8
+02CTNJ10,glavna,Cetinje,18.12.2026 16:50,5.50,94.0,0.00,0.30,32,,0.0,947.2
