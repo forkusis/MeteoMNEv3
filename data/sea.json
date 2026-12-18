@@ -1,18 +1,14 @@
 {
-  "updated_at": "2026-12-18T12:01:17.407207+00:00",
-  "mjerenje_labela": "Petak, 18.12.2026. u    7h",
+  "updated_at": "2026-12-18T12:16:05.714692+00:00",
+  "mjerenje_labela": "Petak, 18.12.2026. u   13h",
   "stations": [
-    {
-      "naziv": "Herceg Novi",
-      "vrijednost": 15.0
-    },
     {
       "naziv": "Bar",
       "vrijednost": 15.0
     },
     {
       "naziv": "Ulcinj",
-      "vrijednost": 12.0
+      "vrijednost": 13.0
     }
   ]
 }
