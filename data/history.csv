@@ -175481,3 +175481,20 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02UBLI20,klimatološka,Ubli,18.12.2026 11:00,8.56,,,,,,,
 02LKOT20,klimatološka,Luka Kotor,18.12.2026 11:01,9.60,87.0,,2.10,,3.00,,1026.1
 02LKOT20,klimatološka,Luka Kotor,18.12.2026 11:16,9.60,82.0,,1.10,,1.70,,1025.8
+02VELM20,klimatološka,Velimlje,18.12.2026 12:00,6.90,85.0,0.00,2.70,10,6.30,93.0,
+02KOVR30,klimatološka,Kovren,18.12.2026 12:00,5.72,100.0,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,18.12.2026 11:31,9.90,81.0,,0.60,,1.40,,1025.6
+02VIRP20,klimatološka,Virpazar,18.12.2026 12:00,8.30,81.0,0.00,,,,,
+02BERA20,glavna,Berane,18.12.2026 12:00,2.89,100.0,0.00,0.50,32,1.50,,941.18
+02CRKV30,klimatološka,Crkvice,18.12.2026 12:00,6.33,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,18.12.2026 12:00,4.17,100.0,0.00,,,,,
+02KUKO30,klimatološka,Kučka korita,18.12.2026 12:00,3.73,95.0,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,18.12.2026 12:00,0.90,100.0,,,,,149.67,952.46
+02KOSA30,klimatološka,Kosanica,18.12.2026 12:00,5.72,90.9,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,18.12.2026 12:00,7.07,100.0,,,,,,
+02MAMO30,klimatološka,Manastir Morača,18.12.2026 12:00,3.68,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,18.12.2026 12:00,4.06,100.0,,,,,,
+02BOAN30,klimatološka,Boan,18.12.2026 12:00,8.67,81.7,,,,,,
+02BIST20,klimatološka,Bistrica,18.12.2026 12:00,11.40,61.2,0.00,0.80,4,1.60,539.9,
+02GRAD30,klimatološka,Gradac,18.12.2026 12:00,0.48,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,18.12.2026 12:00,7.00,,0.00,,,,,
