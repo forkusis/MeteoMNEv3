@@ -174989,3 +174989,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02VIRP20,klimatološka,Virpazar,18.12.2026 03:00,1.10,100.0,0.00,,,,,
 02LKOT20,klimatološka,Luka Kotor,18.12.2026 02:31,6.10,97.0,,0.50,,1.20,,1026.5
 02NIKS10,glavna,Nikšić,18.12.2026 03:00,-1.30,93.0,0.00,0.20,18,,0.0,948.0
+02BAR010,glavna,Bar,18.12.2026 03:30,11.90,62.0,0.00,2.00,6,,0.0,1022.5
+02NIKS10,glavna,Nikšić,18.12.2026 03:30,-1.40,94.0,0.00,0.60,26,,0.2,948.2
+02HNOV10,glavna,Herceg Novi,18.12.2026 03:30,8.00,88.0,0.00,0.20,24,,0.0,1018.3
+02ULCN10,glavna,Ulcinj,18.12.2026 03:30,5.10,83.0,0.00,4.30,6,,0.3,1023.7
+02NJGV30,klimatološka,Njegovuđa,18.12.2026 03:00,4.02,77.9,,,,,,
+02KOLS10,glavna,Kolašin,18.12.2026 03:30,-1.70,96.0,0.00,1.00,18,,0.2,914.4
+02MOKR30,klimatološka,Mokro,18.12.2026 03:00,-4.42,95.9,,,,,,
+02UBLI20,klimatološka,Ubli,18.12.2026 03:00,3.91,,,,,,,
+02VELK30,klimatološka,Velika,18.12.2026 03:00,0.35,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,18.12.2026 03:30,-1.30,97.0,0.00,0.40,4,,0.6,948.8
+02MATE30,klimatološka,Matesevo,18.12.2026 03:00,-4.00,98.2,0.00,,,,,
+02DANL20,klimatološka,Danilovgrad,18.12.2026 03:00,-0.70,,0.00,,,,,
+02STAB30,klimatološka,Stabna,18.12.2026 03:00,-0.43,100.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,18.12.2026 03:00,-0.07,100.0,,,,,,
+02BUDV20,klimatološka,Budva,18.12.2026 03:00,8.82,81.1,,,,,0.46,1022.05
+02LKOT20,klimatološka,Luka Kotor,18.12.2026 03:06,6.60,95.0,,0.80,,1.80,,1026.3
+02ZBLJ10,glavna,Žabljak,18.12.2026 03:30,1.30,78.0,0.00,3.30,22,,0.6,857.2
+02PLJV10,glavna,Pljevlja,18.12.2026 03:30,-1.30,99.0,0.00,0.30,2,,0.0,931.2
+02PDGR10,glavna,Podgorica,18.12.2026 03:30,2.50,81.0,0.00,2.50,4,,2.2,1018.4
+02STIT30,klimatološka,Štitarica,18.12.2026 03:00,-0.76,100.0,,,,,,
+02POSC30,klimatološka,Pošćenje,18.12.2026 03:00,-3.79,100.0,,,,,,
