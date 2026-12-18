@@ -175904,3 +175904,38 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02CTNJ10,glavna,Cetinje,18.12.2026 19:00,5.00,97.0,0.00,0.10,12,,0.1,946.6
 02ZBLJ10,glavna,Žabljak,18.12.2026 19:00,4.20,70.0,0.00,4.70,12,,0.0,855.0
 02BAR010,glavna,Bar,18.12.2026 19:00,15.10,61.0,0.00,1.20,12,,1.0,1020.7
+02CTNJ10,glavna,Cetinje,18.12.2026 19:10,5.00,97.0,0.00,0.20,8,,0.2,946.5
+02BERA20,glavna,Berane,18.12.2026 19:00,6.03,69.9,0.00,0.80,32,2.40,,939.41
+02BIST20,klimatološka,Bistrica,18.12.2026 19:00,8.70,57.3,0.00,3.60,30,4.90,0.5,
+02MOKR30,klimatološka,Mokro,18.12.2026 19:00,5.95,76.6,,,,,,
+02PLZN20,klimatološka,Pluzine,18.12.2026 19:00,7.97,100.0,0.00,1.80,24,6.70,,935.12
+02IVKO30,klimatološka,Ivanova korita,18.12.2026 19:00,4.44,100.0,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,18.12.2026 19:00,2.00,98.5,,,,,0.0,950.06
+02CRKV30,klimatološka,Crkvice,18.12.2026 19:00,6.62,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,18.12.2026 19:00,6.40,88.8,0.00,3.60,12,7.70,0.0,
+02ULCN10,glavna,Ulcinj,18.12.2026 19:10,10.00,71.0,0.00,2.70,8,,0.0,1021.2
+02PLJV10,glavna,Pljevlja,18.12.2026 19:10,8.30,62.0,0.00,3.80,14,,0.2,927.9
+02UBLI20,klimatološka,Ubli,18.12.2026 19:00,10.53,,,,,,,
+02KUKO30,klimatološka,Kučka korita,18.12.2026 19:00,3.43,89.6,0.00,,,,,
+02GRAD30,klimatološka,Gradac,18.12.2026 19:00,0.05,100.0,,,,,,
+02BUDV20,klimatološka,Budva,18.12.2026 19:00,14.56,75.2,,,,,0.0,1020.05
+02STAB30,klimatološka,Stabna,18.12.2026 19:00,5.86,95.9,,,,,,
+02ZBLJ10,glavna,Žabljak,18.12.2026 19:10,4.30,71.0,0.00,6.10,14,,0.7,855.0
+02HNOV10,glavna,Herceg Novi,18.12.2026 19:10,13.20,79.0,0.00,2.10,6,,0.3,1015.9
+02BAR010,glavna,Bar,18.12.2026 19:20,15.30,61.0,0.00,1.60,12,,0.4,1020.6
+02SCPO30,klimatološka,Šćepan Polje,18.12.2026 19:00,5.51,100.0,,,,,,
+02KOVR30,klimatološka,Kovren,18.12.2026 19:00,4.08,100.0,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,18.12.2026 19:00,5.95,87.6,,,,,,
+02KOSA30,klimatološka,Kosanica,18.12.2026 19:00,4.29,96.1,,,,,,
+02MATE30,klimatološka,Matesevo,18.12.2026 19:00,6.06,79.4,0.00,,,,,
+02BOAN30,klimatološka,Boan,18.12.2026 19:00,4.12,100.0,,,,,,
+02VELK30,klimatološka,Velika,18.12.2026 19:00,2.97,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,18.12.2026 18:46,15.60,66.0,,3.30,,9.70,,1023.1
+02STIT30,klimatološka,Štitarica,18.12.2026 19:00,6.44,88.5,,,,,,
+02KOLS10,glavna,Kolašin,18.12.2026 19:10,5.30,89.0,0.00,0.70,20,,0.1,911.9
+02GOBU30,klimatološka,Gornja Bukovica,18.12.2026 19:00,3.77,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,18.12.2026 19:00,4.09,89.2,,,,,,
+02NIKS10,glavna,Nikšić,18.12.2026 19:10,6.20,85.0,0.00,2.70,12,,1.0,945.8
+02MAMO30,klimatološka,Manastir Morača,18.12.2026 19:00,4.51,96.6,,,,,,
+02DDOB30,klimatološka,Donja Dobrilovina,18.12.2026 19:00,6.17,82.8,,,,,,
+02PDGR10,glavna,Podgorica,18.12.2026 19:10,8.10,78.0,0.00,0.70,18,,0.9,1015.8
