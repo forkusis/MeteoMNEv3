@@ -175086,3 +175086,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,18.12.2026 04:40,8.90,83.0,0.00,0.20,8,,0.0,1018.0
 02KOLS10,glavna,Kolašin,18.12.2026 04:40,-2.30,96.0,0.00,0.80,22,,0.7,914.3
 02CTNJ10,glavna,Cetinje,18.12.2026 04:40,-0.30,96.0,0.00,0.30,32,,0.0,948.6
+02BPLJ20,klimatološka,Bijelo Polje,18.12.2026 05:00,-2.01,100.0,,,,,0.08,953.26
+02KOVR30,klimatološka,Kovren,18.12.2026 05:00,2.93,70.8,0.00,,,,,
+02VELM20,klimatološka,Velimlje,18.12.2026 05:00,-0.40,86.4,0.00,0.60,12,1.20,0.0,
+02HNOV10,glavna,Herceg Novi,18.12.2026 05:00,8.60,85.0,0.00,0.80,24,,0.6,1017.8
+02BERA20,glavna,Berane,18.12.2026 05:00,-2.73,100.0,0.00,0.90,8,1.50,,942.2
+02IVKO30,klimatološka,Ivanova korita,18.12.2026 05:00,3.45,98.9,0.00,,,,,
+02PLZN20,klimatološka,Pluzine,18.12.2026 05:00,0.04,100.0,0.00,0.60,32,1.90,1979.31,937.47
+02BOAN30,klimatološka,Boan,18.12.2026 05:00,-3.89,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,18.12.2026 05:00,0.40,,0.00,,,,,
+02ULCN10,glavna,Ulcinj,18.12.2026 05:00,5.60,84.0,0.00,4.60,8,,0.0,1023.4
+02BIST20,klimatološka,Bistrica,18.12.2026 05:00,-1.30,97.2,0.00,0.80,22,1.00,0.9,
+02MAMO30,klimatološka,Manastir Morača,18.12.2026 05:00,-1.96,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,18.12.2026 05:00,2.40,67.0,0.00,3.00,14,,0.3,856.9
+02KOSA30,klimatološka,Kosanica,18.12.2026 05:00,3.14,89.0,,,,,,
+02CTNJ10,glavna,Cetinje,18.12.2026 05:00,-0.20,95.0,0.00,0.50,8,,0.4,948.5
+02BAR010,glavna,Bar,18.12.2026 05:00,11.00,67.0,0.00,1.00,6,,0.0,1022.2
+02VIRP20,klimatološka,Virpazar,18.12.2026 05:00,2.80,100.0,0.00,,,,,
+02KOLS10,glavna,Kolašin,18.12.2026 05:00,-1.90,95.0,0.00,1.30,24,,0.3,914.2
+02NIKS10,glavna,Nikšić,18.12.2026 05:00,-1.00,92.0,0.00,0.40,32,,0.0,948.1
+02PDGR10,glavna,Podgorica,18.12.2026 05:00,2.80,85.0,0.00,0.50,22,,0.0,1018.2
+02LKOT20,klimatološka,Luka Kotor,18.12.2026 04:31,7.40,91.0,,0.40,,1.60,,1025.5
+02CRKV30,klimatološka,Crkvice,18.12.2026 05:00,3.17,98.8,,,,,,
+02PLJV10,glavna,Pljevlja,18.12.2026 05:00,-1.50,99.0,0.00,0.30,24,,0.0,930.8
+02GRAD30,klimatološka,Gradac,18.12.2026 05:00,-1.27,100.0,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,18.12.2026 05:00,2.01,76.1,,,,,,
+02KUKO30,klimatološka,Kučka korita,18.12.2026 05:00,1.49,72.5,0.00,,,,,
