@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18T06:09:40.032432+00:00",
-  "mjerenje_labela": "Četvrtak, 17.12.2026. 7h",
+  "updated_at": "2026-12-18T06:39:49.614861+00:00",
+  "mjerenje_labela": "Petak, 18.12.2026. 7h",
   "stations": [
     {
       "naziv": "Andrijevica",
-      "vrijednost": 5.0
+      "vrijednost": 4.0
     },
     {
       "naziv": "Kolašin",
@@ -12,7 +12,7 @@
     },
     {
       "naziv": "Rožaje",
-      "vrijednost": 6.0
+      "vrijednost": 5.0
     },
     {
       "naziv": "Žabljak",
