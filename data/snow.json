@@ -1,10 +1,14 @@
 {
-  "updated_at": "2026-12-20T06:02:43.197600+00:00",
-  "mjerenje_labela": "Subota, 19.12.2026. Visina snijega u    7h (cm)",
+  "updated_at": "2026-12-20T06:40:01.086163+00:00",
+  "mjerenje_labela": "Nedjelja, 20.12.2026. 7h",
   "stations": [
     {
+      "naziv": "Rožaje",
+      "vrijednost": 1.0
+    },
+    {
       "naziv": "Žabljak",
-      "vrijednost": 11.0
+      "vrijednost": 4.0
     }
   ]
 }
