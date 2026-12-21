@@ -179761,3 +179761,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02SCPO30,klimatološka,Šćepan Polje,21.12.2026 10:00,11.58,93.5,,,,,,
 02NJGV30,klimatološka,Njegovuđa,21.12.2026 10:00,6.19,99.8,,,,,,
 02CTNJ10,glavna,Cetinje,21.12.2026 10:40,10.80,94.0,0.07,3.50,12,,11.7,936.4
+02CTNJ10,glavna,Cetinje,21.12.2026 11:00,10.80,93.0,0.17,3.80,14,,6.9,936.0
+02VIRP20,klimatološka,Virpazar,21.12.2026 11:00,16.30,77.0,0.56,,,,,
+02ULCN10,glavna,Ulcinj,21.12.2026 11:00,16.30,70.0,0.00,1.90,14,,71.2,1010.5
+02BAR010,glavna,Bar,21.12.2026 11:00,17.50,60.0,0.00,5.00,12,,44.9,1010.0
+02MOKR30,klimatološka,Mokro,21.12.2026 11:00,8.38,84.6,,,,,,
+02NIKS10,glavna,Nikšić,21.12.2026 11:00,8.60,98.0,0.00,13.10,16,20.20,30.1,934.4
+02MATE30,klimatološka,Matesevo,21.12.2026 11:00,8.66,84.3,0.00,,,,,
+02ZBLJ10,glavna,Žabljak,21.12.2026 11:00,4.50,94.0,0.10,1.80,12,,3.3,847.3
+02HNOV10,glavna,Herceg Novi,21.12.2026 11:00,15.70,94.0,0.00,5.10,10,12.70,25.2,1005.5
+02NJGV30,klimatološka,Njegovuđa,21.12.2026 11:00,5.39,100.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,21.12.2026 11:00,11.80,88.0,,,,,,
+02PLJV10,glavna,Pljevlja,21.12.2026 11:00,10.70,76.0,0.17,1.00,20,,8.4,919.1
+02DANL20,klimatološka,Danilovgrad,21.12.2026 11:00,11.40,,0.32,,,,,
+02MAMO30,klimatološka,Manastir Morača,21.12.2026 11:00,11.03,100.0,0.07,,,,,
+02STIT30,klimatološka,Štitarica,21.12.2026 11:00,9.10,90.5,,,,,,
+02STAB30,klimatološka,Stabna,21.12.2026 11:00,7.51,100.0,,,,,,
+02VELK30,klimatološka,Velika,21.12.2026 11:00,9.90,88.6,,,,,,
+02LKOT20,klimatološka,Luka Kotor,21.12.2026 10:31,15.50,90.0,,8.00,,17.70,,1012.6
+02PDGR10,glavna,Podgorica,21.12.2026 11:00,16.30,58.0,0.00,4.80,14,,14.5,1003.5
+02KOLS10,glavna,Kolašin,21.12.2026 11:00,8.80,90.0,0.00,2.70,18,8.90,53.0,901.8
+02POSC30,klimatološka,Pošćenje,21.12.2026 11:00,7.63,100.0,,,,,,
