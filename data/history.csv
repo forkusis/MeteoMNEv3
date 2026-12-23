@@ -183597,3 +183597,37 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02BAR010,glavna,Bar,24.12.2026 00:00,13.50,46.0,0.00,3.60,6,11.00,0.2,1015.9
 02NIKS10,glavna,Nikšić,24.12.2026 00:00,7.00,67.0,0.00,3.40,30,,0.3,942.7
 02ULCN10,glavna,Ulcinj,24.12.2026 00:00,7.00,82.0,0.00,1.90,2,,0.1,1016.4
+02MAMO30,klimatološka,Manastir Morača,24.12.2026 00:00,5.25,100.0,0.00,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,24.12.2026 00:00,4.89,100.0,,,,,0.0,951.14
+02POSC30,klimatološka,Pošćenje,24.12.2026 00:00,3.55,98.3,,,,,,
+02STAB30,klimatološka,Stabna,24.12.2026 00:00,2.05,100.0,,,,,,
+02GRAD30,klimatološka,Gradac,24.12.2026 00:00,3.06,100.0,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,24.12.2026 00:00,4.39,100.0,,,,,,
+02BOAN30,klimatološka,Boan,24.12.2026 00:00,3.23,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,24.12.2026 00:00,4.06,90.4,,,,,,
+02MOKR30,klimatološka,Mokro,24.12.2026 00:00,3.72,82.7,,,,,,
+02PLJV10,glavna,Pljevlja,24.12.2026 00:10,3.30,97.0,0.00,0.80,22,,0.0,929.9
+02KOVR30,klimatološka,Kovren,24.12.2026 00:00,2.19,100.0,0.00,,,,,
+02BIST20,klimatološka,Bistrica,24.12.2026 00:00,4.20,94.7,0.00,0.20,6,0.40,0.6,
+02HNOV10,glavna,Herceg Novi,24.12.2026 00:10,8.00,71.0,0.00,0.90,24,,0.4,1012.1
+02NIKS10,glavna,Nikšić,24.12.2026 00:10,7.00,67.0,0.00,5.70,30,,0.6,942.7
+02KOSA30,klimatološka,Kosanica,24.12.2026 00:00,0.89,100.0,,,,,,
+02KUKO30,klimatološka,Kučka korita,24.12.2026 00:00,1.75,81.7,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,23.12.2026 23:46,13.40,50.0,,3.30,,7.10,,1020.0
+02KOLS10,glavna,Kolašin,24.12.2026 00:10,4.20,85.0,0.00,5.70,2,,0.6,910.7
+02STIT30,klimatološka,Štitarica,24.12.2026 00:00,3.25,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,24.12.2026 00:00,0.40,100.0,,,,,,
+02DANL20,klimatološka,Danilovgrad,24.12.2026 00:00,10.80,,0.00,,,,,
+02BERA20,glavna,Berane,24.12.2026 00:00,5.35,85.6,0.00,0.90,6,2.20,,939.9
+02PDGR10,glavna,Podgorica,24.12.2026 00:10,11.30,56.0,0.00,2.30,24,,0.2,1011.1
+02PLZN20,klimatološka,Pluzine,24.12.2026 00:00,4.85,100.0,0.00,4.10,2,7.10,58.68,934.65
+02BAR010,glavna,Bar,24.12.2026 00:10,13.60,46.0,0.00,5.00,6,,0.6,1015.9
+02ULCN10,glavna,Ulcinj,24.12.2026 00:10,7.30,84.0,0.00,1.80,4,,0.7,1016.4
+02BUDV20,klimatološka,Budva,24.12.2026 00:00,10.63,71.2,,,,,0.0,1015.43
+02UBLI20,klimatološka,Ubli,24.12.2026 00:00,5.96,,,,,,,
+02IVKO30,klimatološka,Ivanova korita,24.12.2026 00:00,-0.66,99.6,0.00,,,,,
+02CTNJ10,glavna,Cetinje,24.12.2026 00:10,-0.10,100.0,0.00,0.70,2,0.80,0.3,943.2
+02MATE30,klimatološka,Matesevo,24.12.2026 00:00,1.56,98.7,0.00,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,24.12.2026 00:00,0.84,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,24.12.2026 00:00,-1.00,98.5,0.00,0.90,12,1.40,0.0,
+02ZBLJ10,glavna,Žabljak,24.12.2026 00:10,-0.10,99.0,0.00,1.90,2,,1.4,855.6
