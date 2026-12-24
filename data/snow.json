@@ -1,5 +1,10 @@
 {
-  "updated_at": "2026-12-24T06:01:21.850298+00:00",
-  "mjerenje_labela": "",
-  "stations": []
+  "updated_at": "2026-12-24T06:16:23.131310+00:00",
+  "mjerenje_labela": "Četvrtak, 24.12.2026. 7h",
+  "stations": [
+    {
+      "naziv": "Žabljak",
+      "vrijednost": 1.0
+    }
+  ]
 }
