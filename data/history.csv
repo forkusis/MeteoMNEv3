@@ -186136,3 +186136,36 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02HNOV10,glavna,Herceg Novi,25.12.2026 17:00,10.80,45.0,0.00,2.90,10,,0.0,1009.7
 02BAR010,glavna,Bar,25.12.2026 17:00,12.60,36.0,0.00,1.10,2,,0.5,1013.2
 02NIKS10,glavna,Nikšić,25.12.2026 17:00,6.00,57.0,0.00,5.30,2,,0.0,940.1
+02CTNJ10,glavna,Cetinje,25.12.2026 17:10,5.30,57.0,0.00,0.30,10,,0.7,940.1
+02KOSA30,klimatološka,Kosanica,25.12.2026 17:00,-0.83,100.0,,,,,,
+02LKOT20,klimatološka,Luka Kotor,25.12.2026 16:46,12.40,44.0,,7.70,,13.70,,1017.2
+02BPLJ20,klimatološka,Bijelo Polje,25.12.2026 17:00,3.90,88.3,,,,,0.0,948.14
+02PLZN20,klimatološka,Pluzine,25.12.2026 17:00,3.92,99.6,0.00,6.40,30,11.00,3.92,931.71
+02PDGR10,glavna,Podgorica,25.12.2026 17:10,11.60,39.0,0.00,3.20,30,,0.1,1008.5
+02STIT30,klimatološka,Štitarica,25.12.2026 17:00,1.47,99.8,,,,,,
+02ZBLJ10,glavna,Žabljak,25.12.2026 17:10,-2.10,90.0,0.00,2.90,30,,0.0,852.6
+02BUDV20,klimatološka,Budva,25.12.2026 17:00,12.74,37.9,,,,,0.0,1012.92
+02BERA20,glavna,Berane,25.12.2026 17:00,3.67,85.8,0.00,1.30,32,3.10,,937.05
+02GRAD30,klimatološka,Gradac,25.12.2026 17:00,2.03,100.0,,,,,,
+02UBLI20,klimatološka,Ubli,25.12.2026 17:00,7.45,,,,,,,
+02CRKV30,klimatološka,Crkvice,25.12.2026 17:00,3.28,77.8,,,,,,
+02BOAN30,klimatološka,Boan,25.12.2026 17:00,0.74,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,25.12.2026 17:00,4.00,64.0,0.00,1.80,2,3.10,0.0,
+02NIKS10,glavna,Nikšić,25.12.2026 17:10,6.00,56.0,0.00,4.30,2,,0.1,940.0
+02ULCN10,glavna,Ulcinj,25.12.2026 17:10,9.60,64.0,0.00,4.20,6,,0.1,1013.7
+02KUKO30,klimatološka,Kučka korita,25.12.2026 17:00,-0.06,69.1,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,25.12.2026 17:00,1.85,87.2,,,,,,
+02KOVR30,klimatološka,Kovren,25.12.2026 17:00,0.39,100.0,0.00,,,,,
+02MATE30,klimatološka,Matesevo,25.12.2026 17:00,2.31,72.9,0.00,,,,,
+02BAR010,glavna,Bar,25.12.2026 17:10,12.50,37.0,0.00,6.60,2,,0.1,1013.2
+02MOKR30,klimatološka,Mokro,25.12.2026 17:00,1.84,75.1,,,,,,
+02PLJV10,glavna,Pljevlja,25.12.2026 17:10,2.10,93.0,0.00,0.30,4,,0.5,927.2
+02STAB30,klimatološka,Stabna,25.12.2026 17:00,4.34,71.6,,,,,,
+02HNOV10,glavna,Herceg Novi,25.12.2026 17:10,11.30,45.0,0.00,1.60,8,,0.5,1009.8
+02VELK30,klimatološka,Velika,25.12.2026 17:00,1.04,100.0,,,,,,
+02KOLS10,glavna,Kolašin,25.12.2026 17:10,2.00,81.0,0.00,3.40,4,,0.0,907.7
+02SCPO30,klimatološka,Šćepan Polje,25.12.2026 17:00,4.27,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,25.12.2026 17:00,-1.45,100.0,,,,,,
+02MAMO30,klimatološka,Manastir Morača,25.12.2026 17:00,7.52,72.9,,,,,,
+02IVKO30,klimatološka,Ivanova korita,25.12.2026 17:00,0.30,73.6,0.00,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,25.12.2026 17:00,-1.12,100.0,,,,,,
