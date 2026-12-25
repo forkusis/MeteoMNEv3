@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-25T06:01:30.838082+00:00",
-  "mjerenje_labela": "Četvrtak, 24.12.2026. 7h",
+  "updated_at": "2026-12-25T06:16:14.279929+00:00",
+  "mjerenje_labela": "Petak, 25.12.2026. 7h",
   "stations": [
     {
-      "naziv": "Žabljak",
+      "naziv": "Pljevlja",
       "vrijednost": 1.0
+    },
+    {
+      "naziv": "Rožaje",
+      "vrijednost": 1.0
+    },
+    {
+      "naziv": "Žabljak",
+      "vrijednost": 2.0
     }
   ]
 }
