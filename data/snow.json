@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T06:01:35.870090+00:00",
-  "mjerenje_labela": "Petak, 25.12.2026. 7h",
+  "updated_at": "2026-12-26T06:16:05.386967+00:00",
+  "mjerenje_labela": "Subota, 26.12.2026. 7h",
   "stations": [
     {
-      "naziv": "Pljevlja",
+      "naziv": "Kolašin",
       "vrijednost": 1.0
     },
     {
@@ -12,7 +12,7 @@
     },
     {
       "naziv": "Žabljak",
-      "vrijednost": 2.0
+      "vrijednost": 7.0
     }
   ]
 }
