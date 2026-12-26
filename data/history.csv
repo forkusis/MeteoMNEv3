@@ -187107,3 +187107,6 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ULCN10,glavna,Ulcinj,26.12.2026 08:10,9.30,51.0,0.00,5.40,4,6.60,80.1,1021.1
 02BERA20,glavna,Berane,26.12.2026 08:00,2.40,82.8,0.00,2.50,32,6.10,,945.58
 02VELK30,klimatološka,Velika,26.12.2026 08:00,1.60,82.6,,,,,,
+02UBLI20,klimatološka,Ubli,26.12.2026 08:00,5.99,,,,,,,
+02LKOT20,klimatološka,Luka Kotor,26.12.2026 07:46,11.20,45.0,,6.40,,13.70,,1024.3
+02BUDV20,klimatološka,Budva,26.12.2026 08:00,11.83,37.2,,,,,85.25,1019.64
