@@ -187435,3 +187435,29 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,26.12.2026 13:31,12.80,41.0,,10.40,,15.60,,1024.4
 02NIKS10,glavna,Nikšić,26.12.2026 14:00,6.70,50.0,0.00,4.40,2,,303.8,948.4
 02MOKR30,klimatološka,Mokro,26.12.2026 14:00,1.48,71.9,,,,,,
+02KOLS10,glavna,Kolašin,26.12.2026 14:10,1.70,77.0,0.00,3.50,2,,42.7,916.5
+02ULCN10,glavna,Ulcinj,26.12.2026 14:10,12.40,44.0,0.00,6.70,4,,200.2,1021.5
+02VELM20,klimatološka,Velimlje,26.12.2026 14:00,5.90,56.6,0.00,4.30,30,6.50,292.1,
+02BOAN30,klimatološka,Boan,26.12.2026 14:00,1.28,86.7,,,,,,
+02PLJV10,glavna,Pljevlja,26.12.2026 14:10,2.70,80.0,0.00,0.30,4,,81.7,935.6
+02GRAD30,klimatološka,Gradac,26.12.2026 14:00,2.15,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,26.12.2026 14:10,14.00,34.0,0.00,0.70,16,,42.7,1017.1
+02PLZN20,klimatološka,Pluzine,26.12.2026 14:00,3.05,100.0,0.00,4.70,2,8.50,1084.93,940.75
+02BPLJ20,klimatološka,Bijelo Polje,26.12.2026 14:00,3.95,79.3,,,,,62.06,957.19
+02LKOT20,klimatološka,Luka Kotor,26.12.2026 13:46,12.70,42.0,,9.00,,11.60,,1024.5
+02KOVR30,klimatološka,Kovren,26.12.2026 14:00,-0.08,100.0,0.00,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,26.12.2026 14:00,-1.61,100.0,,,,,,
+02IVKO30,klimatološka,Ivanova korita,26.12.2026 14:00,2.43,61.0,0.00,,,,,
+02MAMO30,klimatološka,Manastir Morača,26.12.2026 14:00,9.13,52.7,,,,,,
+02CTNJ10,glavna,Cetinje,26.12.2026 14:10,9.10,41.0,0.00,0.90,32,,172.8,947.3
+02PDGR10,glavna,Podgorica,26.12.2026 14:10,11.60,39.0,0.00,6.90,32,,254.2,1017.0
+02BIST20,klimatološka,Bistrica,26.12.2026 14:00,2.50,75.1,0.00,2.90,6,3.90,30.9,
+02BERA20,glavna,Berane,26.12.2026 14:00,3.98,68.6,0.00,2.00,30,4.70,,945.83
+02BAR010,glavna,Bar,26.12.2026 14:10,12.50,36.0,0.00,,6,,244.8,1021.3
+02NIKS10,glavna,Nikšić,26.12.2026 14:10,6.70,50.0,0.00,2.20,32,,274.3,948.3
+02KUKO30,klimatološka,Kučka korita,26.12.2026 14:00,0.30,70.1,0.00,,,,,
+02UBLI20,klimatološka,Ubli,26.12.2026 14:00,7.79,,,,,,,
+02KOSA30,klimatološka,Kosanica,26.12.2026 14:00,-1.15,100.0,,,,,,
+02CRKV30,klimatološka,Crkvice,26.12.2026 14:00,3.87,65.2,,,,,,
+02BUDV20,klimatološka,Budva,26.12.2026 14:00,14.69,35.2,,,,,304.67,1020.48
+02ZBLJ10,glavna,Žabljak,26.12.2026 14:10,-2.60,89.0,0.00,3.00,2,,70.3,860.4
