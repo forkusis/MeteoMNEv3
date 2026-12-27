@@ -1,15 +1,7 @@
 {
-  "updated_at": "2026-12-27T06:01:24.219232+00:00",
-  "mjerenje_labela": "Subota, 26.12.2026. 7h",
+  "updated_at": "2026-12-27T06:16:22.171088+00:00",
+  "mjerenje_labela": "Nedjelja, 27.12.2026. 7h",
   "stations": [
-    {
-      "naziv": "Kolašin",
-      "vrijednost": 1.0
-    },
-    {
-      "naziv": "Rožaje",
-      "vrijednost": 1.0
-    },
     {
       "naziv": "Žabljak",
       "vrijednost": 7.0
