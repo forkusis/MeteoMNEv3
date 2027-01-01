@@ -196860,3 +196860,24 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,01.01.2027 16:16,12.60,72.0,,1.10,,2.40,,1013.8
 02CTNJ10,glavna,Cetinje,01.01.2027 16:40,6.80,93.0,0.00,0.20,32,,1.4,936.6
 02PDGR10,glavna,Podgorica,01.01.2027 16:40,11.20,87.0,0.00,1.30,18,,0.9,1004.6
+02NIKS10,glavna,Nikšić,01.01.2027 17:00,4.60,98.0,0.00,0.80,10,,0.1,935.7
+02DANL20,klimatološka,Danilovgrad,01.01.2027 17:00,10.90,,0.00,,,,,
+02PDGR10,glavna,Podgorica,01.01.2027 17:00,10.80,87.0,0.00,0.50,16,,0.0,1004.8
+02VIRP20,klimatološka,Virpazar,01.01.2027 17:00,12.00,85.0,0.00,,,,,
+02POSC30,klimatološka,Pošćenje,01.01.2027 17:00,1.72,100.0,,,,,,
+02HNOV10,glavna,Herceg Novi,01.01.2027 17:00,10.80,88.0,0.00,0.30,26,,0.7,1006.3
+02STIT30,klimatološka,Štitarica,01.01.2027 17:00,4.29,100.0,,,,,,
+02NJGV30,klimatološka,Njegovuđa,01.01.2027 17:00,1.20,100.0,,,,,,
+02MOKR30,klimatološka,Mokro,01.01.2027 17:00,1.92,93.8,,,,,,
+02LKOT20,klimatološka,Luka Kotor,01.01.2027 16:31,12.80,70.0,,1.60,,4.20,,1013.8
+02KOLS10,glavna,Kolašin,01.01.2027 17:00,4.60,97.0,0.00,1.00,18,,0.2,902.1
+02VELK30,klimatološka,Velika,01.01.2027 17:00,4.17,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,01.01.2027 17:00,12.90,76.0,0.00,2.10,24,,0.0,1011.3
+02MAMO30,klimatološka,Manastir Morača,01.01.2027 17:00,8.34,100.0,,,,,,
+02STAB30,klimatološka,Stabna,01.01.2027 17:00,4.34,100.0,,,,,,
+02CTNJ10,glavna,Cetinje,01.01.2027 17:00,5.70,95.0,0.00,0.30,32,,0.0,936.7
+02BAR010,glavna,Bar,01.01.2027 17:00,13.10,84.0,0.00,0.60,22,,0.0,1011.0
+02MATE30,klimatološka,Matesevo,01.01.2027 17:00,4.52,87.2,0.00,,,,,
+02PLJV10,glavna,Pljevlja,01.01.2027 17:00,5.70,81.0,0.00,1.50,18,,1.1,919.0
+02SCPO30,klimatološka,Šćepan Polje,01.01.2027 17:00,4.99,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,01.01.2027 17:00,0.80,88.0,0.00,2.90,12,,1.5,846.6
