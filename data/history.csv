@@ -197067,3 +197067,36 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02LKOT20,klimatološka,Luka Kotor,01.01.2027 19:31,10.00,90.0,,1.20,,2.00,,1015.2
 02PLJV10,glavna,Pljevlja,01.01.2027 20:00,2.10,93.0,0.00,0.60,30,,0.0,919.9
 02ZBLJ10,glavna,Žabljak,01.01.2027 20:00,0.80,70.0,0.00,2.00,12,,0.0,847.0
+02GRAD30,klimatološka,Gradac,01.01.2027 20:00,2.28,100.0,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,01.01.2027 20:00,4.90,100.0,,,,,0.04,941.3
+02PLZN20,klimatološka,Pluzine,01.01.2027 20:00,6.47,87.8,0.00,3.60,18,7.30,0.0,926.12
+02MATE30,klimatološka,Matesevo,01.01.2027 20:00,4.28,86.7,0.00,,,,,
+02MOKR30,klimatološka,Mokro,01.01.2027 20:00,4.14,81.7,,,,,,
+02PLJV10,glavna,Pljevlja,01.01.2027 20:10,1.90,94.0,0.00,1.40,6,,0.9,919.7
+02POSC30,klimatološka,Pošćenje,01.01.2027 20:00,2.09,100.0,,,,,,
+02MAMO30,klimatološka,Manastir Morača,01.01.2027 20:00,7.42,100.0,0.06,,,,,
+02BAR010,glavna,Bar,01.01.2027 20:10,9.80,89.0,0.00,1.20,8,1.90,0.4,1012.3
+02CRKV30,klimatološka,Crkvice,01.01.2027 20:00,1.08,100.0,,,,,,
+02ULCN10,glavna,Ulcinj,01.01.2027 20:10,7.40,97.0,0.00,1.00,30,,0.0,1012.7
+02KOLS10,glavna,Kolašin,01.01.2027 20:10,3.10,96.0,0.06,0.60,12,,0.1,903.2
+02BIST20,klimatološka,Bistrica,01.01.2027 20:00,4.30,83.8,0.00,2.20,18,3.60,1.0,
+02NIKS10,glavna,Nikšić,01.01.2027 20:10,4.90,95.0,0.00,2.40,14,,1.7,937.1
+02IVKO30,klimatološka,Ivanova korita,01.01.2027 20:00,1.28,100.0,0.00,,,,,
+02PDGR10,glavna,Podgorica,01.01.2027 20:10,9.80,94.0,0.00,1.30,22,,0.6,1006.6
+02ZBLJ10,glavna,Žabljak,01.01.2027 20:10,1.00,69.0,0.00,0.60,10,,0.4,846.7
+02BERA20,glavna,Berane,01.01.2027 20:00,4.69,87.6,0.00,0.80,2,2.10,,930.43
+02UBLI20,klimatološka,Ubli,01.01.2027 20:00,7.73,,,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,01.01.2027 20:00,1.55,100.0,,,,,,
+02STIT30,klimatološka,Štitarica,01.01.2027 20:00,4.30,94.5,,,,,,
+02HNOV10,glavna,Herceg Novi,01.01.2027 20:10,7.40,94.0,0.00,0.40,26,,0.3,1007.6
+02BUDV20,klimatološka,Budva,01.01.2027 20:00,10.35,96.5,,,,,0.04,1011.54
+02NJGV30,klimatološka,Njegovuđa,01.01.2027 20:00,1.42,88.6,,,,,,
+02LKOT20,klimatološka,Luka Kotor,01.01.2027 19:46,9.80,90.0,,0.70,,3.00,,1015.2
+02SCPO30,klimatološka,Šćepan Polje,01.01.2027 20:00,2.37,100.0,,,,,,
+02VELM20,klimatološka,Velimlje,01.01.2027 20:00,3.40,90.0,0.00,0.50,10,1.40,0.0,
+02KOVR30,klimatološka,Kovren,01.01.2027 20:00,3.30,100.0,0.00,,,,,
+02STAB30,klimatološka,Stabna,01.01.2027 20:00,4.00,100.0,,,,,,
+02BOAN30,klimatološka,Boan,01.01.2027 20:00,2.11,100.0,,,,,,
+02VELK30,klimatološka,Velika,01.01.2027 20:00,3.61,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,01.01.2027 20:00,2.19,91.7,,,,,,
+02CTNJ10,glavna,Cetinje,01.01.2027 20:10,4.70,99.0,0.00,0.00,32,,0.0,938.0
