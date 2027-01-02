@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-02T12:01:32.241615+00:00",
+  "updated_at": "2027-01-02T12:16:21.399192+00:00",
   "dani": [
     {
-      "naslov": "Nedjelja, 03.01.2027.",
-      "azurirano": "02.01.2027. 12:21 CET",
-      "tekst": "Pretežno oblačno, povremeno sa kišom, pljuskovima i grmljavinom, naročito tokom prijepodneva. Mjestimično se očekuju umjerene i obilne padavine, a ponegdje su moguće i kratkotrajne vremenske nepogode. U kasnim popodnevnim satima i tokom noći u planinama, na sjeveru, umjeren do jak snijeg, koji će se postepeno proširiti i na niže predjele. Vjetar umjeren do jak, na udare ponegdje veoma jak i olujne jačine, južnih smjerova, u popodnevnim satima će oslabiti. Jutarnja temperatura vazduha od 2 do 14, najviša dnevna od 4 do 15 stepeni.",
+      "naslov": "Subota, 02.01.2027.",
+      "azurirano": "02.01.2027. 13:15 CET",
+      "tekst": "Pretežno oblačno, povremeno sa kišom, pljuskovima i grmljavinom, naročito tokom prvog dijela dana. Mjestimično se očekuju umjerene i obilne padavine, a ponegdje su moguće i kratkotrajne vremenske nepogode. U kasnim popodnevnim satima i tokom noći u planinama, na sjeveru, umjeren do jak snijeg, koji će se postepeno proširiti i na niže predjele. Vjetar umjeren do jak, na udare ponegdje veoma jak i olujne jačine, južnih smjerova, u popodnevnim satima će oslabiti. Jutarnja temperatura vazduha od 2 do 14, najviša dnevna od 4 do 15 stepeni.",
       "podgorica": "Podgorica: Pretežno sunčano, uz slab do umjeren razvoj oblačnosti. Vjetar uglavnom slab do umjeren, promjenljivog smjera. Jutarnja temperatura vazduha oko 20, najviša dnevna oko 33 stepena."
     },
     {
-      "naslov": "Ponedjeljak, 04.01.2027.",
+      "naslov": "Nedjelja, 03.01.2027.",
       "azurirano": "02.01.2027. 12:21 CET",
       "tekst": "Umjereno do potpuno oblačno, povremeno kiša, ponegdje i pljusak praćen grmljavinom, a u sjevernim i višim centralnim predjelima uglavnom snijeg. Sniježne padavine očekuju se i u planinskim predjelima na jugu. Vjetar mjestimično umjeren do pojačan, sjevernih smjerova. Jutarnja temperatura vazduha od -5 do 7, najviša dnevna od -4 do 10 stepeni.",
       "podgorica": "Podgorica: Umjereno do oblačno, povremeno sa kišom, a moguć i pljusak praćen grmljavinom. Vjetar povremeno umjeren, na udare pojačan, sjevernih smjerova. Jutarnja temperatura vazduha oko 6, najviša dnevna oko 8 stepeni."
@@ -16,8 +16,8 @@
   ],
   "pomorci": {
     "naslov": "Za pomorce",
-    "azurirano": "01.01.2027. 13:56 CET",
-    "tekst": "UPOZORENJE: Povremeno udari SW, S, ponegdje i SE vjetra, 25-40 čvorova. More umjereno talasasto do talasasto, u noćnim satima i sjutra ponegdje i jače talasasto. SINOPTIČKA SITUACIJA: Jadran je pod uticajem prostrane doline u sklopu visinskog ciklona sa centrom u Sjevernom moru. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar u skretanju na W i NW, ponegdje i dalje SW, 8-18 čvorova. Krajem dana vjetar SW i S, ponegdje i SE u jačanju, 10-26 čvorova, na udare od 25 do 35, sjutra do 40 čvorova, krajem prognostičkog perioda u jačanju. More 3-4, tokom noći i sjutra ponegdje 5. Vidljivost 10-15km, pri jačoj kiši ili pljusku ispod 10km. Promjenljivo oblačno, ponegdje kiša. Mogući i pljuskovi i grmljavina, više uslova sjutra. Jutarnja temperatura vazduha od 9 do 11 stepeni, a najviša dnevna od 13 do 15 stepeni.",
+    "azurirano": "02.01.2027. 13:07 CET",
+    "tekst": "UPOZORENJE: Mjestimično udari S i SW, uz obalu ponegdje i SE vjetra, 30-50 čvorova. More u jačanju na talasasto do jače talasasto. SINOPTIČKA SITUACIJA: Jadran je pod uticajem prostrane doline u sklopu visinskog ciklona sa sjevera Evrope. U prizemlju ciklon u oblasti Đenovskog zaliva i sjevernog Jadrana. PROGNOZA VREMENA ZA JUŽNI JADRAN ZA NAREDNA 24 ČASA: Vjetar SW i S, ponegdje uz obalu i SE, u jačanju, 12-26, ponegdje do 30 čvorova, mjestimično na udare od 30 do 50 čvorova. More 3-4, u jačanju na 4-5. Vidljivost 10-15km, pri jačoj kiši ili pljusku ispod 10km. Pretežno oblačno, povremeno kiša. Krajem dana, tokom noći i sjutra kišovito, povremeno pljuskovi i grmljavina. Mjestimično se očekuju umjerene ili obilne padavine, a ponegdje su moguće i kratkotrajne vremenske nepogode. Jutarnja temperatura vazduha od 12 do 14 stepeni, a najviša dnevna od 13 do 15 stepeni.",
     "podgorica": ""
   }
 }
