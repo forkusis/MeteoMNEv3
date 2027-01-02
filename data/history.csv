@@ -197959,3 +197959,36 @@ sifra,tip,stanica,datum_vrijeme,T,vlaga,RR,vjetar,smjer_kod,udar,insolacija,prit
 02ULCN10,glavna,Ulcinj,02.01.2027 10:00,13.70,73.0,0.00,3.40,18,,153.7,1010.4
 02KOLS10,glavna,Kolašin,02.01.2027 10:00,4.40,93.0,0.00,1.10,18,,36.6,900.7
 02CTNJ10,glavna,Cetinje,02.01.2027 10:00,7.90,80.0,0.00,1.90,12,,40.2,935.6
+02LKOT20,klimatološka,Luka Kotor,02.01.2027 09:46,14.40,61.0,,7.00,,15.20,,1012.2
+02MOKR30,klimatološka,Mokro,02.01.2027 10:00,4.17,82.6,,,,,,
+02BERA20,glavna,Berane,02.01.2027 10:00,9.48,54.7,0.00,2.40,20,6.30,,927.96
+02GRAD30,klimatološka,Gradac,02.01.2027 10:00,9.78,62.1,,,,,,
+02POSC30,klimatološka,Pošćenje,02.01.2027 10:00,4.01,100.0,,,,,,
+02ZBLJ10,glavna,Žabljak,02.01.2027 10:10,2.50,77.0,0.00,5.30,14,,116.8,844.4
+02VELK30,klimatološka,Velika,02.01.2027 10:00,6.91,70.5,,,,,,
+02STIT30,klimatološka,Štitarica,02.01.2027 10:00,4.30,98.4,,,,,,
+02MAMO30,klimatološka,Manastir Morača,02.01.2027 10:00,7.93,100.0,,,,,,
+02BAR010,glavna,Bar,02.01.2027 10:20,14.40,62.0,0.00,2.90,16,,184.4,1009.9
+02PDGR10,glavna,Podgorica,02.01.2027 10:10,11.00,84.0,0.00,1.40,12,,46.6,1004.2
+02BIST20,klimatološka,Bistrica,02.01.2027 10:00,7.90,60.8,0.00,4.50,28,7.50,56.6,
+02PLZN20,klimatološka,Pluzine,02.01.2027 10:00,6.12,100.0,0.00,3.20,26,7.50,25.81,923.52
+02NIKS10,glavna,Nikšić,02.01.2027 10:10,5.90,100.0,0.00,6.20,16,,35.7,934.5
+02BPLJ20,klimatološka,Bijelo Polje,02.01.2027 10:00,8.14,75.0,,,,,98.75,938.55
+02MATE30,klimatološka,Matesevo,02.01.2027 10:00,4.77,80.6,0.00,,,,,
+02VELM20,klimatološka,Velimlje,02.01.2027 10:00,6.80,78.6,0.00,4.80,12,7.00,53.0,
+02BOAN30,klimatološka,Boan,02.01.2027 10:00,5.44,84.7,,,,,,
+02ULCN10,glavna,Ulcinj,02.01.2027 10:10,14.00,66.0,0.00,5.60,18,,208.8,1010.3
+02GOBU30,klimatološka,Gornja Bukovica,02.01.2027 10:00,1.43,100.0,,,,,,
+02KOLS10,glavna,Kolašin,02.01.2027 10:10,4.40,94.0,0.05,1.70,18,,36.8,900.7
+02BUDV20,klimatološka,Budva,02.01.2027 10:00,14.19,70.6,,,,,103.39,1009.17
+02DANL20,klimatološka,Danilovgrad,02.01.2027 10:00,9.30,,0.37,,,,,
+02STAB30,klimatološka,Stabna,02.01.2027 10:00,6.08,97.6,,,,,,
+02IVKO30,klimatološka,Ivanova korita,02.01.2027 10:00,2.74,99.7,0.00,,,,,
+02PLJV10,glavna,Pljevlja,02.01.2027 10:10,8.10,61.0,0.00,5.60,14,,98.7,916.5
+02KOVR30,klimatološka,Kovren,02.01.2027 10:00,5.09,96.9,0.00,,,,,
+02CTNJ10,glavna,Cetinje,02.01.2027 10:10,8.00,79.0,0.00,2.40,10,,37.3,935.7
+02SCPO30,klimatološka,Šćepan Polje,02.01.2027 10:00,9.75,73.1,,,,,,
+02UBLI20,klimatološka,Ubli,02.01.2027 10:00,8.07,,,,,,,
+02HNOV10,glavna,Herceg Novi,02.01.2027 10:10,13.60,69.0,0.00,2.30,10,,49.4,1004.8
+02NJGV30,klimatološka,Njegovuđa,02.01.2027 10:00,1.60,100.0,,,,,,
+02KOSA30,klimatološka,Kosanica,02.01.2027 10:00,3.29,100.0,,,,,,
